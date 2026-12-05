@@ -1,0 +1,46 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { breadcrumbs } from '../lib/seo';
+import { SMIERCI, UPDATED } from '../data/smierci-bitcoina';
+
+const ile = SMIERCI.length;
+const pierwszy = SMIERCI[0].rok;
+const ostatni = SMIERCI[SMIERCI.length - 1].rok;
+const aktualizacja = new Date(UPDATED).toLocaleDateString('pl-PL', { day: 'numeric', month: 'long', year: 'numeric' });
+const opis = `Bitcoin „umierał” już co najmniej ${ile} razy: od krachu w ${pierwszy} po strach przed komputerami kwantowymi. Kalendarium i psychologia tłumu, który za każdym razem był pewny.`;
+---
+<BaseLayout title={`Ile razy umarł Bitcoin? Kalendarium ${pierwszy}–${ostatni}`} seoTitle={`Ile razy umarł Bitcoin? Kalendarium ${pierwszy}–${ostatni}`} description={opis} jsonLd={breadcrumbs([['Strona główna', '/'], ['Ile razy umarł Bitcoin']], Astro.site)}>
+  <section class="about-page wrap smierci">
+    <a class="back-link" href="/">← STRONA GŁÓWNA</a>
+    <span class="eyebrow">KALENDARIUM / AKTUALIZACJA: {aktualizacja.toUpperCase()}</span>
+    <h1>Bitcoin umarł już<br /><em>co najmniej {ile} razy.</em></h1>
+    <p class="listing-intro">Za każdym razem tłum był pewny, że to koniec. Poniżej najgłośniejsze „śmierci” Bitcoina — tylko prawdziwe wydarzenia, z datą i źródłem. Lista rośnie przy każdej kolejnej.</p>
+
+    <ol class="smierci-lista">
+      {SMIERCI.map((s, i) => (
+        <li class="smierc">
+          <div class="smierc-rok"><span>{s.rok}</span><small>#{String(i + 1).padStart(2, '0')}</small></div>
+          <div class="smierc-tresc">
+            <p class="smierc-haslo">„{s.haslo}”</p>
+            <p>{s.co}</p>
+            <p class="smierc-meta"><time>{s.kiedy}</time> · źródło: {s.zrodlo}{s.artykul && <> · <a href={s.artykul}>nasza analiza ↗</a></>}</p>
+          </div>
+        </li>
+      ))}
+    </ol>
+
+    <div class="about-copy">
+      <h2>Dlaczego za każdym razem wierzymy, że to koniec?</h2>
+      <p>Każda z tych historii wyglądała w swoim czasie na ostateczną. Zakaz największego państwa świata. Upadek giełdy, przez którą szła większość obrotu. Słowa najbardziej szanowanych inwestorów. Nie były to głupie obawy — były to prawdziwe ciosy. A jednak schemat powtarza się tak regularnie, że warto zapytać, co dzieje się wtedy w naszych głowach.</p>
+      <p><strong>Pierwszy mechanizm to dostępność.</strong> Oceniamy, jak prawdopodobne jest zdarzenie, po tym, jak łatwo przychodzi nam do głowy. Gdy wszystkie nagłówki krzyczą o krachu, „koniec” staje się najłatwiejszą do wyobrażenia przyszłością. Spokojne lata, w których nic się nie działo, nie trafiają na pierwsze strony i nie zostają w pamięci.</p>
+      <p><strong>Drugi to niechęć do strat.</strong> Strata boli mniej więcej dwa razy mocniej, niż cieszy zysk tej samej wielkości. Kiedy kurs leci w dół, mózg szuka opowieści, która usprawiedliwi ucieczkę. „Bitcoin umiera” to taka opowieść: zamienia panikę w rozsądną decyzję.</p>
+      <p><strong>Trzeci to zaraźliwość narracji.</strong> Historia o końcu jest prosta, dramatyczna i łatwo ją powtórzyć. Rozchodzi się szybciej niż nudne wyjaśnienie, że rynek właśnie przecenia ryzyko. Im więcej osób ją powtarza, tym bardziej wygląda na prawdę — bo przecież „wszyscy tak mówią”.</p>
+      <p><strong>Czwarty to strach przed niewiadomą.</strong> Najmocniejsze spadki często wywołują nie konkretne złe wiadomości, ale sytuacje, w których nie wiadomo, jak duży jest problem. Konkretną stratę da się policzyć. Niewiadomej — nie. Dlatego mgliste ostrzeżenie potrafi przestraszyć bardziej niż twarde dane.</p>
+
+      <h2>Czego ta lista NIE mówi</h2>
+      <p>To, że Bitcoin przetrwał dotąd każdą „śmierć”, nie znaczy, że przetrwa następną. To byłby błąd przetrwania w czystej postaci: patrzymy na tego, kto przeżył, i zapominamy o tysiącach projektów kryptowalutowych, które naprawdę zniknęły. Ta lista nie jest prognozą ani zachętą do kupna czy sprzedaży.</p>
+      <p>Mówi coś innego: że w chwili paniki pewność tłumu jest najwyższa wtedy, kiedy informacji jest najmniej. Kiedy następnym razem przeczytasz, że „tym razem to naprawdę koniec”, zadaj sobie trzy pytania: co dokładnie się stało, co jest tylko opowieścią o tym, co się stało, i czy decyzję podejmujesz na podstawie pierwszego, czy drugiego.</p>
+      <p class="disclaimer">Treści na stronie mają charakter edukacyjny i publicystyczny. Nie stanowią porady inwestycyjnej, rekomendacji ani oferty nabycia instrumentów finansowych.</p>
+    </div>
+  </section>
+</BaseLayout>

@@ -40,3 +40,16 @@
 .feature-art.has-cover,.article-cover.has-cover{background-size:cover;background-position:center}
 .feature-art.has-cover .feature-lines{display:none}
 .feature-art.has-cover{background-position:88% center}
+/* --- Kalendarium: Ile razy umarł Bitcoin --- */
+.smierci-lista{list-style:none;margin:10px 0 0;padding:0;border-top:1px solid var(--line);max-width:900px}
+.smierc{display:grid;grid-template-columns:130px 1fr;gap:28px;padding:26px 0;border-bottom:1px solid var(--line)}
+.smierc-rok span{display:block;font-size:40px;font-weight:800;letter-spacing:-.05em;line-height:1;color:var(--orange)}
+.smierc-rok small{font:9px 'DM Mono',monospace;letter-spacing:.14em;color:#68768a}
+.smierc-haslo{font:24px/1.35 Georgia,serif;color:#eef2f8;margin:0 0 10px}
+.smierc-tresc p{margin:0 0 10px;color:#aab5c4}
+.smierc-meta{font:10px 'DM Mono',monospace;letter-spacing:.06em;color:#76859a!important}
+.smierc-meta a{color:var(--accent)}
+.smierc:last-child .smierc-rok span{color:var(--accent)}
+.footer-links{display:flex;gap:20px;margin:-18px 0 30px;font-size:11px}.footer-links a{color:#aab4c3}.footer-links a:hover{color:var(--accent)}
+@media(max-width:620px){.smierc{grid-template-columns:1fr;gap:10px}.smierc-rok span{font-size:32px}.smierc-haslo{font-size:20px}}
+.smierci .eyebrow{display:block}
