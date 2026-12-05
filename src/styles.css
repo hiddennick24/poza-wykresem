@@ -37,3 +37,6 @@
 .art-icon{position:absolute;right:14px;top:10px;font:20px Georgia,serif;color:var(--c);opacity:.75}
 .card-chart-art .art-index{z-index:1}
 .art-icon-dol{top:auto;bottom:8px}
+.feature-art.has-cover,.article-cover.has-cover{background-size:cover;background-position:center}
+.feature-art.has-cover .feature-lines{display:none}
+.feature-art.has-cover{background-position:88% center}

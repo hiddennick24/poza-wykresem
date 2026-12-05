@@ -10,6 +10,8 @@ tags:
 publishedAt: 2026-12-03
 readTime: "6 min"
 featured: true
+cover: "/okladki/fomo-mechanizm.jpg"
+coverAlt: "Tłum ludzi na ulicy w 1912 roku, nad nim dwa wielkie szyldy w kształcie oka"
 xPosts:
   - "FOMO nie zaczyna się na wykresie. Zaczyna się wtedy, gdy widzisz, że inni zarobili, a ty jeszcze nie."
   - "Najpierw widzisz cudze zyski. Potem czujesz presję. Na końcu kupujesz bez własnego planu. Tak działa FOMO."
