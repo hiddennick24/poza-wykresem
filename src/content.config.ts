@@ -22,6 +22,9 @@ const articles = defineCollection({
     readTime: z.string().optional(), // puste = liczone automatycznie
     cover: z.string().optional(),
     coverAlt: z.string().optional(),
+    // Kluczowa liczba na kafelku (np. "-13%"), tylko sprawdzona w źródle. Ujemna = linia wykresu wybija się w dół.
+    keyNumber: z.string().max(10, 'Kluczowa liczba: maks. 10 znaków.').optional(),
+    keyNumberLabel: z.string().max(32, 'Podpis liczby: maks. 32 znaki.').optional(), // np. "w 9 godzin"
     author: z.string().default(`Redakcja ${SITE_NAME}`),
     // xPosts: wewnętrzne propozycje wpisów do X — NIE są wyświetlane na stronie.
     xPosts: z.array(z.string()).default([]),

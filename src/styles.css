@@ -26,3 +26,14 @@
 .text-link{display:inline-block;padding-block:12px;margin-block:-12px}
 @media(max-width:620px){.tag-list a,.tag-list span{padding:10px 11px}.article-aside a{padding-block:8px}}
 .article-card h2{font-size:18px;line-height:1.35;letter-spacing:-.03em;margin:12px 0 8px}
+/* --- Kafelki: wykres + kluczowa liczba (grafika liczona z adresu artykułu) --- */
+.card-art.card-chart-art{display:block;background:linear-gradient(180deg,#121a28,#0d131e);border:1px solid #1a2433}
+.card-chart{position:absolute;inset:0;width:100%;height:100%;background-image:linear-gradient(90deg,#26364b40 1px,transparent 1px);background-size:12.5% 100%}
+.chart-frame{stroke:#3a4a61;stroke-width:1;stroke-dasharray:3 4;vector-effect:non-scaling-stroke}
+.chart-dot{position:absolute;width:9px;height:9px;margin:-4.5px 0 0 -4.5px;border-radius:50%;background:var(--c);box-shadow:0 0 0 4px color-mix(in srgb,var(--c) 22%,transparent),0 0 18px var(--c)}
+.card-number{position:absolute;left:14px;top:12px;display:flex;flex-direction:column;z-index:1}
+.card-number b{font-size:40px;line-height:1;font-weight:800;letter-spacing:-.05em;color:var(--c);text-shadow:0 2px 18px #080b12}
+.card-number small{margin-top:6px;font:9px 'DM Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#a3afc0}
+.art-icon{position:absolute;right:14px;top:10px;font:20px Georgia,serif;color:var(--c);opacity:.75}
+.card-chart-art .art-index{z-index:1}
+.art-icon-dol{top:auto;bottom:8px}

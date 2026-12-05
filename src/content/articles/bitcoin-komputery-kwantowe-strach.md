@@ -3,6 +3,8 @@ title: "Bitcoin i komputery kwantowe: dlaczego niejasne ostrzeżenie straszy bar
 seoTitle: "Bitcoin i komputery kwantowe: skąd panika po ostrzeżeniu NSA?"
 description: "Ostrzeżenie NSA nie wymieniało Bitcoina, a kurs spadł o kilkanaście procent. Bitcoin i komputery kwantowe: co ta panika mówi o tym, jak boimy się nieznanego."
 category: "Bitcoin i aktywa cyfrowe"
+keyNumber: "-13%"
+keyNumberLabel: "w 9 godzin"
 format: "analiza"
 tags:
   - bitcoin

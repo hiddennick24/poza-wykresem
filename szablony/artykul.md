@@ -17,6 +17,11 @@ description: "Krótki opis do Google i kart artykułów. Od 50 do 160 znaków."
 # Makroekonomia | Decyzje inwestycyjne | Perspektywa i felietony
 category: "Psychologia rynku"
 
+# Kluczowa liczba na kafelku (opcjonalnie, tylko sprawdzona w źródle): maks. 10 znaków,
+# np. "-13%", "74%", "1 mld $". Podpis: maks. 32 znaki. Bez liczby kafelek ma sam wykres.
+# keyNumber: "-13%"
+# keyNumberLabel: "w 9 godzin"
+
 # Forma: analiza | felieton | esej | poradnik
 format: "analiza"
 
