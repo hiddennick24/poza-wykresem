@@ -6,7 +6,7 @@
 import sharp from 'sharp';
 import { mkdirSync } from 'node:fs';
 
-const KOLORY = { violet: '#b8a2ff', orange: '#ffb36b', blue: '#8bc5ff', green: '#a4e7bd', lime: '#b9ff66', light: '#d9e1eb' };
+const KOLORY = { violet: '#ff6b7f', orange: '#f7a440', blue: '#7fb2ff', green: '#5fe3a1', lime: '#c6ff4d', light: '#d9e1eb' }; // te same kolory co w src/styles.css (violet = dział Psychologia, dziś koralowy)
 const [wej, slug, nazwaKoloru = 'lime', przytnij = '0'] = process.argv.slice(2);
 if (!wej || !slug) { console.error('Użycie: node skrypty/okladka.mjs <zdjęcie> <adres-artykułu> <kolor> [przycięcie-px]'); process.exit(1); }
 const kolor = KOLORY[nazwaKoloru] ?? nazwaKoloru;
