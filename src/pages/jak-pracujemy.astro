@@ -1,0 +1,55 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE_NAME } from '../config/site';
+import { breadcrumbs } from '../lib/seo';
+const X_URL = 'https://x.com/poza_wykresem';
+---
+<BaseLayout title="Jak pracujemy" jsonLd={breadcrumbs([['Strona główna','/'],['Jak pracujemy']], Astro.site)} description={`Jak powstają teksty ${SITE_NAME}: skąd bierzemy fakty, jak je sprawdzamy, jak poprawiamy błędy i czego nigdy nie robimy.`}>
+  <section class="about-page wrap">
+    <a class="back-link" href="/">← STRONA GŁÓWNA</a>
+    <span class="eyebrow">METODA / {SITE_NAME}</span>
+    <h1>Jak pracujemy,<br/><em>czyli skąd wiesz, że możesz nam ufać.</em></h1>
+    <div class="about-copy">
+      <p>Piszemy o pieniądzach i emocjach. To temat, w którym łatwo o plotkę, przesadę i ukrytą reklamę. Dlatego opisujemy tu dokładnie, jak powstaje każdy tekst — żebyś mógł sam ocenić, ile jest wart.</p>
+
+      <h2>1. Źródła</h2>
+      <ul>
+        <li><strong>Najpierw źródło pierwotne.</strong> Liczby bierzemy u tych, którzy je liczą: banki centralne, urzędy statystyczne, regulatorzy, raporty firm, badania naukowe, dane on-chain.</li>
+        <li><strong>Minimum dwa niezależne źródła</strong> dla każdego ważnego faktu.</li>
+        <li><strong>Linki na końcu tekstu.</strong> Pod każdym artykułem znajdziesz sekcję „Źródła” z linkami — możesz sprawdzić wszystko sam.</li>
+        <li><strong>Media społecznościowe i fora</strong> traktujemy jako sygnał, że coś się dzieje, a nie jako dowód.</li>
+      </ul>
+
+      <h2>2. Sprawdzanie faktów</h2>
+      <p>Każdy tekst przed publikacją przechodzi osobną kontrolę, niezależną od pisania. Sprawdzamy w niej:</p>
+      <ul>
+        <li>czy każda liczba i data zgadza się ze źródłem,</li>
+        <li>czy linki działają i naprawdę potwierdzają to, przy czym stoją,</li>
+        <li>czy tekst nie myli faktu z opinią i czy opinia jest wyraźnie oznaczona,</li>
+        <li>czy nie ma w nim obietnic zysku, sygnałów „kup/sprzedaj” ani ukrytej reklamy.</li>
+      </ul>
+      <p>Tekst, który nie przejdzie kontroli, nie jest publikowany. Wolimy opublikować mniej niż coś niesprawdzonego.</p>
+
+      <h2>3. Poprawki</h2>
+      <p>Mylimy się jak każdy. Gdy znajdziemy błąd albo ktoś nam go wskaże:</p>
+      <ul>
+        <li>poprawiamy tekst możliwie szybko,</li>
+        <li>przy istotnej zmianie dopisujemy pod artykułem, co i kiedy poprawiliśmy — nie zamiatamy błędów pod dywan,</li>
+        <li>nie zmieniamy po cichu sensu tekstu.</li>
+      </ul>
+      <p>Błąd możesz zgłosić w wiadomości na X: <a href={X_URL} rel="noopener" target="_blank">@poza_wykresem</a>.</p>
+
+      <h2>4. Czego nie robimy</h2>
+      <ul>
+        <li>Nie przewidujemy cen i nie mówimy, co kupić.</li>
+        <li>Nie bierzemy pieniędzy za teksty i nie linkujemy do giełd ani brokerów.</li>
+        <li>Nie kopiujemy cudzych tekstów — każdy artykuł piszemy od zera.</li>
+      </ul>
+
+      <h2>Kto za tym stoi</h2>
+      <p>Teksty podpisuje <strong>Redakcja {SITE_NAME}</strong>. Na bieżąco jesteśmy na X: <a href={X_URL} rel="noopener" target="_blank">x.com/poza_wykresem</a>. Więcej o tym, po co powstał ten magazyn, przeczytasz na stronie <a href="/o-projekcie/">O projekcie</a>.</p>
+
+      <p class="disclaimer">Treści na stronie mają charakter edukacyjny i publicystyczny. Nie stanowią porady inwestycyjnej, rekomendacji ani oferty nabycia instrumentów finansowych.</p>
+    </div>
+  </section>
+</BaseLayout>

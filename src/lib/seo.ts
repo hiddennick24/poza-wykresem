@@ -22,6 +22,7 @@ export function organization(site: URL | undefined) {
     '@id': abs('/#organizacja', site),
     name: SITE_NAME,
     url: abs('/', site),
+    sameAs: ['https://x.com/poza_wykresem'],
     logo: { '@type': 'ImageObject', url: abs('/logo-512.png', site), width: 512, height: 512 },
   };
 }
