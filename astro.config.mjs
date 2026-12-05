@@ -5,7 +5,7 @@ import path from 'node:path';
 
 // Docelowy adres serwisu. Przy przejściu na własną domenę zmień tylko tę wartość
 // (canonical, sitemap i robots.txt są z niej generowane).
-const SITE_URL = 'https://pozawykresem.hiddennick24.workers.dev';
+const SITE_URL = 'https://pozawykresem.pl';
 
 // Daty publikacji/aktualizacji artykułów -> <lastmod> w sitemapie (Google szybciej widzi zmiany).
 function articleDates() {
