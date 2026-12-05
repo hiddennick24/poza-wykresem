@@ -111,16 +111,17 @@ Spór o Bitcoina i komputery kwantowe będzie wracał, bo problem modernizacji k
 
 ## Źródła
 
-- Narodowy Instytut Standaryzacji i Technologii USA (NIST) — komunikat „NIST Releases First 3 Finalized Post-Quantum Encryption Standards”, 13 sierpnia 2024.
-- Agencja Bezpieczeństwa Narodowego USA (NSA) — komunikat „NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems”, 2 grudnia 2026.
-- NSA, CISA i biuro krajowego dyrektora ds. cyberbezpieczeństwa USA (ONCD) — wspólne oświadczenie o ostatnich postępach w możliwościach kryptograficznych, 2 grudnia 2026.
-- Daniel Ellsberg — „Risk, Ambiguity, and the Savage Axioms”, „Quarterly Journal of Economics”, 1961.
-- Paul Slovic — „Perception of Risk”, „Science”, 1987.
-- CyberScoop — „NSA urges faster move to quantum-resistant encryption”, 2 grudnia 2026.
+- [Narodowy Instytut Standaryzacji i Technologii USA (NIST) — „NIST Releases First 3 Finalized Post-Quantum Encryption Standards”, 13 sierpnia 2024](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards)
+- [Agencja Bezpieczeństwa Narodowego USA (NSA) — „NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems”, 2 grudnia 2026](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
+- [NSA, CISA i ONCD — wspólne oświadczenie o ostatnich postępach w możliwościach kryptograficznych, 2 grudnia 2026](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/)
+- [Daniel Ellsberg — „Risk, Ambiguity, and the Savage Axioms”, Quarterly Journal of Economics, 1961](https://doi.org/10.2307/1884324)
+- [Paul Slovic — „Perception of Risk”, Science, 1987](https://doi.org/10.1126/science.3563507)
+- [CyberScoop — NSA wzywa do szybszego przejścia na szyfrowanie odporne na komputery kwantowe, 2 grudnia 2026](https://cyberscoop.com/nsa-post-quantum-cryptography-advisory/)
+- [CoinDesk — „Bitcoin slid on a cryptography warning that never said which systems were at risk”, 3 grudnia 2026](https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk)
+- [CoinDesk — relacja na żywo z 3 grudnia 2026 o spadku Bitcoina](https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto)
+- [CoinDesk — programiści Bitcoin Core zapowiadają propozycje poprawek do końca stycznia 2027, 3 grudnia 2026](https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027)
+- [CoinDesk — „Four Satoshi-era wallets move 50 BTC each after nearly 17 years”, 3 grudnia 2026](https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years)
+- [CoinDesk — spadek Bitcoina przy powrocie rozmów o podwyżce stóp Fed o 50 pb, 3 grudnia 2026](https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces)
 - CoinGecko — dane godzinowe kursu Bitcoina w dolarach, 1–4 grudnia 2026.
-- CoinDesk — „Bitcoin slid on a cryptography warning that never said which systems were at risk”, 3 grudnia 2026.
-- CoinDesk — relacja na żywo z 3 grudnia 2026 o spadku Bitcoina i stanowisku programistów Bitcoin Core.
-- CoinDesk — „Four Satoshi-era wallets move 50 BTC each after nearly 17 years”, 3 grudnia 2026.
-- CoinDesk — „Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk”, 3 grudnia 2026.
 
 *Materiał edukacyjny. Nie stanowi porady inwestycyjnej ani rekomendacji kupna lub sprzedaży aktywów.*
