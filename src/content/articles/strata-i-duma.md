@@ -12,6 +12,8 @@ updatedAt: 2026-12-06
 publishedAt: 2026-12-01
 readTime: "7 min"
 featured: false
+cover: "/okladki/strata-i-duma.jpg"
+coverAlt: "Sala z aparatami telegraficznymi giełdy nowojorskiej na początku XX wieku"
 xPosts:
   - "Czasem nie trzymasz aktywa dlatego, że nadal w nie wierzysz. Trzymasz je, bo nie chcesz przyznać, że pierwotna decyzja była błędna."
   - "Cena zakupu jest częścią twojej historii. Nie jest argumentem, dlaczego rynek ma wrócić właśnie do tego poziomu."

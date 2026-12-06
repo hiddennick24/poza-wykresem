@@ -11,6 +11,8 @@ updatedAt: 2026-12-06
 publishedAt: 2026-12-02
 readTime: "5 min"
 featured: false
+cover: "/okladki/efekt-tlumu.jpg"
+coverAlt: "Tłum ludzi w kapeluszach stłoczony na Wall Street w Nowym Jorku w 1920 roku"
 xPosts:
   - "Jeśli kupujesz tylko dlatego, że wszyscy kupują, nie masz strategii. Masz publiczność."
   - "Konsensus może być użyteczną informacją o nastrojach. Nie jest gwarancją, że rynek ma rację."

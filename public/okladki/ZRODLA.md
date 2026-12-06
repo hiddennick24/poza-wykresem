@@ -6,3 +6,7 @@ Tylko zdjęcia z domeny publicznej lub CC0, przerobione skryptem skrypty/okladka
 | fomo-mechanizm.jpg | Wikimedia Commons: „Overhead view of crowd at Oxford Street Fair 1912 (3190883367).jpg” | domena publiczna |
 | dzwignia-w-krypto-lawina-spadkow.jpg | Wikimedia Commons: „Avalanche on Everest.jpg” | domena publiczna |
 | co-to-jest-fud-w-krypto.jpg | Wikimedia Commons: „Enemy Activities - Miscellaneous - Depositors making a run on the German Savings Bank, New York, upon the outbreak of the war, August 1914 - NARA - 31480058 (cropped).jpg” | domena publiczna |
+| efekt-tlumu.jpg | Wikimedia Commons: „Curb brokers in Wall Street, New York City, 1920.jpg” | domena publiczna |
+| strata-i-duma.jpg | Wikimedia Commons: „Automatic ticker apparatus, New York Stock Exchange. Central control station LCCN2013647237.jpg” | domena publiczna |
+| wykres-i-opowiesc.jpg | Wikimedia Commons: „Wall Street bubbles - Always the same - Keppler 1901.jpg” | domena publiczna |
+| bitcoin-komputery-kwantowe-strach.jpg | Wikimedia Commons: „Glen Beck and Betty Snyder program the ENIAC in building 328 at the Ballistic Research Laboratory.jpg” | domena publiczna |

@@ -16,6 +16,8 @@ publishedAt: 2026-12-05
 draft: false
 featured: false
 author: "Redakcja POZA WYKRESEM"
+cover: "/okladki/bitcoin-komputery-kwantowe-strach.jpg"
+coverAlt: "Dwoje operatorów przy szafach komputera ENIAC w latach 40. XX wieku"
 sources: []
 ---
 

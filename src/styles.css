@@ -88,3 +88,8 @@ h1,h2,h3{font-weight:560;letter-spacing:-.035em}
 .prose blockquote{border-left-color:var(--break);font-weight:500}
 .live-dot{background:var(--break);box-shadow:0 0 12px #4f7bff}
 .article-header h1{letter-spacing:-.04em;font-weight:560}.listing-page h1,.about-page h1,.not-found h1{letter-spacing:-.045em}
+
+/* kafelek z okładką (gdy artykuł ma cover): zdjęcie zamiast wyliczonego wykresu; okładka ma już własną linię wybicia */
+.card-art.card-has-cover{background-size:cover;background-position:88% center}
+.card-has-cover::before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,#080b12a0 0,#080b1200 50%,#080b1255 100%)}
+.card-has-cover .art-icon{top:10px;bottom:auto}

@@ -2,7 +2,7 @@
 import { getCategory } from '../config/site';
 import { readingTime } from '../lib/articles';
 const { article, index = 0, as: Heading = 'h3' } = Astro.props;
-const { title, description, category, publishedAt, keyNumber, keyNumberLabel } = article.data;
+const { title, description, category, publishedAt, keyNumber, keyNumberLabel, cover } = article.data;
 const date = publishedAt.toLocaleDateString('pl-PL',{day:'2-digit',month:'long',year:'numeric'});
 const cat = getCategory(category);
 
@@ -29,14 +29,14 @@ const [kx, ky] = pts[pts.length - 2];
 const gid = `g-${article.id}-${index}`;
 ---
 <a class={`article-card card-${index % 3}`} href={`/artykuly/${article.id}/`} style={`--c:${kolor}`}>
-  <div class="card-art card-chart-art">
-    <svg class="card-chart" viewBox="0 0 300 150" preserveAspectRatio="none" aria-hidden="true">
+  <div class={`card-art card-chart-art${cover ? ' card-has-cover' : ''}`} style={cover ? `background-image:url(${cover})` : undefined}>
+    {!cover && <svg class="card-chart" viewBox="0 0 300 150" preserveAspectRatio="none" aria-hidden="true">
       <defs><linearGradient id={gid} x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color={kolor} stop-opacity=".22" /><stop offset="1" stop-color={kolor} stop-opacity="0" /></linearGradient></defs>
       <line class="chart-frame" x1="0" x2="300" y1="30" y2="30" /><line class="chart-frame" x1="0" x2="300" y1="120" y2="120" />
       <path d={pole} fill={`url(#${gid})`} />
       <path d={linia} fill="none" stroke={kolor} stroke-width="1.6" vector-effect="non-scaling-stroke" stroke-linejoin="round" />
-    </svg>
-    <span class="chart-dot" style={`left:${(kx / 3).toFixed(1)}%;top:${(ky / 1.5).toFixed(1)}%`}></span>
+    </svg>}
+    {!cover && <span class="chart-dot" style={`left:${(kx / 3).toFixed(1)}%;top:${(ky / 1.5).toFixed(1)}%`}></span>}
     {keyNumber && <span class="card-number"><b>{keyNumber}</b>{keyNumberLabel && <small>{keyNumberLabel}</small>}</span>}
     <span class={`art-icon ${wDol ? "" : "art-icon-dol"}`}>{cat.icon}</span>
     <span class="art-index">PW / {String(index+1).padStart(2,'0')}</span>

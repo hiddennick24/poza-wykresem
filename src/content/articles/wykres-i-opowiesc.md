@@ -10,6 +10,8 @@ updatedAt: 2026-12-06
 publishedAt: 2026-11-30
 readTime: "4 min"
 featured: false
+cover: "/okladki/wykres-i-opowiesc.jpg"
+coverAlt: "Karykatura z 1901 roku: tłum goni bańki mydlane puszczane przez spekulanta z Wall Street"
 xPosts:
   - "W krypto cena jest liczbą. Narracja jest opowieścią, która sprawia, że ludzie chcą w tę liczbę uwierzyć."
   - "Dobra historia może wyjaśniać technologię. Może też przykrywać brak dowodów. Naucz się odróżniać jedno od drugiego."
