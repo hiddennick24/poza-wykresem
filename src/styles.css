@@ -91,5 +91,11 @@ h1,h2,h3{font-weight:560;letter-spacing:-.035em}
 
 /* kafelek z okładką (gdy artykuł ma cover): zdjęcie zamiast wyliczonego wykresu; okładka ma już własną linię wybicia */
 .card-art.card-has-cover{background-size:cover;background-position:88% center}
-.card-has-cover::before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,#080b12a0 0,#080b1200 50%,#080b1255 100%)}
+.card-has-cover::after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,#080b12a0 0,#080b1200 50%,#080b1255 100%)}
 .card-has-cover .art-icon{top:10px;bottom:auto}
+
+/* okładki jako <img> (zabezpieczenie strony CSP blokuje style wpisane w kod) */
+.cover-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;display:block}
+.card-has-cover .cover-img,.feature-art.has-cover .cover-img{object-position:88% center}
+.card-has-cover>span,.feature-stamp,.cover-caption{z-index:2}
+.article-card[data-c=violet]{--c:var(--violet)}.article-card[data-c=orange]{--c:var(--orange)}.article-card[data-c=blue]{--c:var(--blue)}.article-card[data-c=green]{--c:var(--green)}.article-card[data-c=lime]{--c:var(--accent)}.article-card[data-c=light]{--c:#d9e1eb}
