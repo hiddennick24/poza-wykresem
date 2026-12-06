@@ -35,6 +35,7 @@ const maks = Object.fromEntries(PULAPKI.map((k) => [k, PYTANIA.reduce((s, q) => 
       <p class="quiz-desc"></p>
       <p class="quiz-tip"><strong>Co z tym zrobić: </strong><span></span></p>
       <a class="text-link quiz-link" href="/">Przeczytaj <span>↗</span></a>
+      <a class="text-link quiz-link quiz-slownik" href="/slownik/" hidden>Hasło w słowniku błędów <span>↗</span></a>
       <h3 class="tool-h3">Twój profil pułapek</h3>
       <div class="quiz-bars">
         {PULAPKI.map((k) => <div class="qb" data-k={k}><span class="qb-l">{WYNIKI[k].pulapka.split(' — ')[0]}</span><span class="qb-t"><span class="qb-f"></span></span><span class="qb-v"></span></div>)}

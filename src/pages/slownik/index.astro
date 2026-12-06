@@ -1,0 +1,54 @@
+---
+// Słownik błędów poznawczych inwestora — strona zbiorcza A–Z. Hasła: src/data/slownik.ts.
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { breadcrumbs, abs } from '../../lib/seo';
+import { posortowane } from '../../data/slownik';
+
+const litera = (n: string) => n[0].toLocaleUpperCase('pl');
+const grupy = new Map<string, typeof posortowane>();
+for (const h of posortowane) grupy.set(litera(h.nazwa), [...(grupy.get(litera(h.nazwa)) ?? []), h]);
+const zbior = {
+  '@context': 'https://schema.org',
+  '@type': 'DefinedTermSet',
+  '@id': abs('/slownik/', Astro.site),
+  name: 'Słownik błędów poznawczych inwestora',
+  inLanguage: 'pl-PL',
+  hasDefinedTerm: posortowane.map((h) => ({ '@type': 'DefinedTerm', name: h.nazwa, url: abs(`/slownik/${h.slug}/`, Astro.site) })),
+};
+---
+<BaseLayout title={`Słownik błędów poznawczych inwestora od A do Z (${posortowane.length} haseł)`} seoTitle="Błędy poznawcze inwestora od A do Z — słownik z przykładami" description={`${posortowane.length} błędów poznawczych, które kosztują inwestorów pieniądze: awersja do straty, FOMO, efekt tłumu, zakotwiczenie i inne. Definicja, przykład z rynku i źródło naukowe.`} jsonLd={[breadcrumbs([['Strona główna', '/'], ['Słownik błędów poznawczych']], Astro.site), zbior]}>
+  <section class="tool-page wrap sl">
+    <a class="back-link" href="/">← STRONA GŁÓWNA</a>
+    <span class="eyebrow">SŁOWNIK / {posortowane.length} HASEŁ OD A DO Z</span>
+    <h1>Błędy poznawcze,<br /><em>które kosztują pieniądze.</em></h1>
+    <p class="listing-intro">Skróty myślowe, które na co dzień pomagają, a na rynku każą kupować drogo i sprzedawać tanio. Przy każdym haśle: jak działa, jak wygląda na rynku, jak złapać go u siebie i z jakiego badania to wiemy.</p>
+    <a class="text-link sl-test" href="/narzedzia/test-inwestora/">Nie wiesz, od czego zacząć? Sprawdź w teście, która pułapka dotyczy ciebie <span>↗</span></a>
+
+    <nav class="sl-letters" aria-label="Litery">
+      {[...grupy.keys()].map((l) => <a href={`#litera-${l}`}>{l}</a>)}
+    </nav>
+
+    {[...grupy.entries()].map(([l, hasla]) => (
+      <section class="sl-group" id={`litera-${l}`} aria-labelledby={`h-${l}`}>
+        <h2 class="sl-letter" id={`h-${l}`}>{l}</h2>
+        <div class="sl-grid">
+          {hasla.map((h) => (
+            <a class="sl-item" href={`/slownik/${h.slug}/`}>
+              <h3>{h.nazwa}</h3>
+              <span class="sl-ang">{h.ang}</span>
+              <p>{h.krotko}</p>
+            </a>
+          ))}
+        </div>
+      </section>
+    ))}
+
+    <div class="about-copy tool-copy">
+      <h2>Czym są błędy poznawcze?</h2>
+      <p>To powtarzalne odchylenia od rozsądnego osądu. Nie wynikają z głupoty ani braku wiedzy — mają je wszyscy, także zawodowi inwestorzy. Mózg używa skrótów, bo musi decydować szybko. W codziennym życiu to działa. Na rynku, gdzie ceny zmieniają się co sekundę, a emocje tłumu się nakręcają, te same skróty prowadzą do kosztownych decyzji.</p>
+      <h2>Czy da się ich pozbyć?</h2>
+      <p>Nie do końca. Badania pokazują, że sama wiedza o błędzie nie chroni przed nim. Pomaga coś innego: decyzje zapisane wcześniej, na spokojnie, proste zasady i przerwa przed działaniem w emocjach. Dlatego przy każdym haśle znajdziesz jeden konkretny sposób, żeby złapać daną pułapkę u siebie.</p>
+      <p class="disclaimer">Treści na stronie mają charakter edukacyjny i publicystyczny. Nie stanowią porady inwestycyjnej ani rekomendacji.</p>
+    </div>
+  </section>
+</BaseLayout>

@@ -230,3 +230,35 @@ h1,h2,h3{font-weight:560;letter-spacing:-.035em}
 .wk-halo{paint-order:stroke;stroke:#0a0e16;stroke-width:4px;stroke-linejoin:round}
 .tool-switch{flex-direction:row;flex-wrap:wrap;gap:0}.tool-switch legend{float:left;width:100%}
 .tool-copy a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+/* Słownik błędów poznawczych */
+.sl-test{display:inline-block;margin:-16px 0 8px;color:var(--accent)}
+.sl-letters{display:flex;flex-wrap:wrap;gap:8px;margin:34px 0 10px;position:sticky;top:0;z-index:2;background:var(--bg);padding-block:12px;border-bottom:1px solid var(--line)}
+.sl-letters a{font:12px 'DM Mono',monospace;letter-spacing:.08em;color:#c5cfdd;border:1px solid var(--line);min-width:40px;min-height:40px;display:grid;place-items:center;transition:color .2s,border-color .2s}
+.sl-letters a:hover{color:var(--accent);border-color:#647b4d}
+.sl-group{padding-top:34px;scroll-margin-top:70px}
+.sl-letter{font:500 13px 'DM Mono',monospace;letter-spacing:.16em;color:var(--accent);margin:0 0 14px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.sl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.sl-item{border:1px solid var(--line);background:var(--panel);padding:20px;display:flex;flex-direction:column;transition:transform .2s,border-color .2s}
+.sl-item:hover{transform:translateY(-2px);border-color:#647b4d}
+.sl-item h3{font-size:19px;line-height:1.3;letter-spacing:-.025em;margin:0 0 4px}
+.sl-ang{font:10px 'DM Mono',monospace;letter-spacing:.06em;color:#7d8ba0}
+.sl-item p{color:#9aa7b8;font-size:13px;line-height:1.7;margin:12px 0 0}
+.sl-entry .tool-copy{margin-top:30px}
+.sl-entry .tool-copy h2{font-size:24px;line-height:1.3;letter-spacing:-.03em}
+.sl-zrodlo{font-size:14px;color:#9aa7b8;border-left:2px solid var(--line);padding-left:16px}
+.sl-dalej{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:36px 0 10px}
+.sl-card{border:1px solid var(--line);background:var(--panel);padding:20px;display:flex;flex-direction:column;gap:10px;transition:transform .2s,border-color .2s}
+.sl-card:hover{transform:translateY(-2px);border-color:#647b4d}
+.sl-card strong{font-size:16px;line-height:1.45;color:var(--text)}
+.sl-card .feature-link{margin-top:auto}
+.sl-entry .tool-copy .sl-card,.sl-entry .tool-copy .sl-pn a,.sl-entry .tool-copy .tag-list a{text-decoration:none}
+.sl-pn{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:44px 0 30px;border-top:1px solid var(--line);padding-top:24px}
+.sl-pn a{display:flex;flex-direction:column;gap:6px;color:var(--text);font-size:16px;line-height:1.4}
+.sl-pn a:last-child{text-align:right}
+.sl-pn a:hover{color:var(--accent)}
+@media(max-width:850px){.sl-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.sl-grid,.sl-dalej{grid-template-columns:1fr}.sl-pn{gap:10px}.sl-pn a{font-size:14px}}
+@media(prefers-reduced-motion:reduce){.sl-item,.sl-card{transition:none}.sl-item:hover,.sl-card:hover{transform:none}}
+.sl-entry .tool-copy .tag-list a{color:#c5cfdd}.sl-entry .tool-copy .tag-list a:hover{color:var(--accent)}
+.quiz-slownik[hidden]{display:none}.quiz-slownik{margin-left:22px}
+@media(max-width:620px){.sl-letters{gap:5px}.sl-letters a{min-width:31px}}
