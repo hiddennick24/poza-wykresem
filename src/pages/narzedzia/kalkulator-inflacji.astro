@@ -1,0 +1,62 @@
+---
+// Narzędzie: kalkulator inflacji na rocznych wskaźnikach GUS (+ porównanie z dolarem po średnich kursach NBP).
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { breadcrumbs } from '../../lib/seo';
+import { daneRynkowe, INFLACJA, sredniKursRoczny, zl, dataPL } from '../../lib/daneRynkowe';
+
+const rynek = await daneRynkowe();
+const w = INFLACJA.wskazniki;
+const lata = Object.keys(w).map(Number).sort((a, b) => a - b);
+const ostatni = lata[lata.length - 1];
+const usdRok = sredniKursRoczny(rynek.usd);
+const usdDzis = rynek.usd[rynek.usd.length - 1][1];
+// Przykład do tekstu: 1000 zł z 2015 r.
+const czynnik = (od: number) => lata.filter((r) => r > od && r <= ostatni).reduce((f, r) => f * (w[r] / 100), 1);
+const przyklad = 1000 * czynnik(2015);
+const rokOpcje = lata.filter((r) => r < ostatni && r >= 1996).reverse();
+---
+<BaseLayout title={`Kalkulator inflacji: ile jest warte 1000 zł z roku X? (dane GUS do ${ostatni})`} seoTitle={`Kalkulator inflacji GUS — ile jest warte 1000 zł z dawnych lat`} description={`Sprawdź, ile dziś trzeba mieć, żeby kupić tyle co za 1000 zł w wybranym roku. Roczne wskaźniki inflacji GUS do ${ostatni} r. i porównanie z trzymaniem dolarów.`} jsonLd={breadcrumbs([['Strona główna', '/'], ['Narzędzia', '/narzedzia/'], ['Kalkulator inflacji']], Astro.site)}>
+  <section class="tool-page wrap">
+    <a class="back-link" href="/narzedzia/">← WSZYSTKIE NARZĘDZIA</a>
+    <span class="eyebrow">NARZĘDZIE / INFLACJA GUS DO {ostatni} R.</span>
+    <h1>Ile naprawdę jest warte<br /><em>moje 1000 zł z roku X?</em></h1>
+    <p class="listing-intro">Za 1000 zł z 2015 roku dziś trzeba zapłacić około {zl(przyklad)} zł. Wpisz własną kwotę i rok, żeby zobaczyć, ile pieniądze straciły w szufladzie — i co by było, gdyby leżały w dolarach.</p>
+
+    <div class="tool" data-inflacja data-inf={lata.map((r) => `${r}:${w[r]}`).join(',')} data-usd={Object.entries(usdRok).map(([r, v]) => `${r}:${v}`).join(',')} data-usd-dzis={usdDzis} data-ostatni={ostatni}>
+      <form class="tool-form" novalidate>
+        <label>Kwota (zł)<input name="kwota" type="number" inputmode="numeric" min="1" step="1" value="1000" required /></label>
+        <label>Rok<select name="rok">{rokOpcje.map((r) => <option value={r} selected={r === 2015}>{r}</option>)}</select></label>
+        <button class="button-primary" type="submit">Policz <span>↘</span></button>
+      </form>
+      <noscript><p class="tool-note">Kalkulator liczy w przeglądarce i potrzebuje JavaScriptu. Przykład bez niego: 1000 zł z 2015 r. to dziś około {zl(przyklad)} zł.</p></noscript>
+      <div class="tool-out" hidden>
+        <p class="tool-verdict" aria-live="polite"></p>
+        <div class="stat-row">
+          <div class="stat"><span class="stat-k">TYLE TRZEBA MIEĆ DZIŚ</span><strong data-o="trzeba"></strong><small data-o="trzeba-d"></small></div>
+          <div class="stat"><span class="stat-k">TWOJE PIENIĄDZE W SZUFLADZIE</span><strong data-o="szuflada"></strong><small data-o="szuflada-d"></small></div>
+          <div class="stat"><span class="stat-k">CENY WZROSŁY O</span><strong data-o="wzrost"></strong><small data-o="wzrost-d"></small></div>
+          <div class="stat" data-o="usd-box"><span class="stat-k">GDYBY LEŻAŁY W DOLARACH</span><strong data-o="usd"></strong><small data-o="usd-d"></small></div>
+        </div>
+        <div class="wk-box"><div class="wk-host wk-short" data-wykres></div></div>
+      </div>
+    </div>
+    <p class="tool-note">Inflacja: roczne wskaźniki cen towarów i usług konsumpcyjnych GUS (średnia roku do średniej poprzedniego roku), ostatni pełny rok: {ostatni}. Dolar: średni kurs NBP w wybranym roku i ostatni kurs NBP ({dataPL(rynek.koniecNbp)}: {zl(usdDzis, 4)} zł). To nie jest porada inwestycyjna.</p>
+
+    <div class="about-copy tool-copy">
+      <h2>Jak liczy ten kalkulator inflacji?</h2>
+      <p>Bierzemy roczne wskaźniki inflacji GUS i mnożymy je rok po roku. Jeśli w danym roku ceny wzrosły o 14,4%, to żeby kupić to samo, potrzebujesz 1,144 razy więcej pieniędzy. Kilka takich lat z rzędu składa się w dużą różnicę — tak jak procent składany, tylko działający przeciwko Tobie.</p>
+
+      <h2>Dlaczego czuję, że inflacja jest wyższa niż w danych GUS?</h2>
+      <p>Bo GUS mierzy średni koszyk wszystkich gospodarstw domowych, a Ty masz swój. Jeśli większą część pieniędzy wydajesz na jedzenie, czynsz albo energię, a to one drożeją najszybciej, Twoja osobista inflacja może być wyższa od średniej.</p>
+      <p>Do tego dochodzi psychologia: częściej zauważamy ceny, które rosną, niż te, które stoją w miejscu. Codzienne zakupy pamiętamy lepiej niż rzadki zakup laptopa, który mógł potanieć.</p>
+
+      <h2>Czy dolar chroni przed inflacją w Polsce?</h2>
+      <p>Czasem tak, czasem nie — zależy od roku startu. Kurs dolara skacze w obie strony, a do tego w Stanach też jest inflacja. Kalkulator pokazuje, ile złotych miałbyś dziś po wymianie, ale to nie jest gwarancja na przyszłość.</p>
+
+      <h2>Iluzja pieniądza: dlaczego podwyżka cieszy, nawet gdy nic nie zyskujesz?</h2>
+      <p>Ekonomiści nazywają to iluzją pieniądza. Mózg patrzy na liczbę na koncie, a nie na to, co za nią kupisz. Podwyżka o 10% przy inflacji 11% to w praktyce obniżka pensji, ale rzadko tak ją odczuwamy. Ten kalkulator pokazuje drugą stronę: ile kosztuje życie w tej iluzji.</p>
+    </div>
+  </section>
+  <script is:inline src="/js/wykres.js" defer></script>
+  <script is:inline src="/js/narzedzie-inflacja.js" defer></script>
+</BaseLayout>

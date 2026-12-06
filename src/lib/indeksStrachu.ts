@@ -22,7 +22,11 @@ export const strefa = (v: number) => (v <= 25 ? 'xf' : v <= 46 ? 'f' : v <= 54 ?
 export const nazwaStrefy: Record<string, string> = { xf: 'Skrajny strach', f: 'Strach', n: 'Neutralnie', g: 'Chciwość', xg: 'Skrajna chciwość' };
 
 /** Średnie tygodniowe (od najstarszej), ostatni punkt to wynik z ostatniego dnia, plus rozkład dziennych wyników. */
-export async function indeksStrachu() {
+let pamiec: ReturnType<typeof licz> | null = null;
+export function indeksStrachu() {
+  return (pamiec ??= licz());
+}
+async function licz() {
   const dni = ((await pobierz()) ?? (zapisane as Dzien[])).slice().sort((a, b) => b[0] - a[0]); // od najnowszego
   const tygodnie: number[] = [dni[0][1]];
   for (let i = 1; i + 7 <= dni.length; i += 7) {
@@ -33,5 +37,5 @@ export async function indeksStrachu() {
   // Ile dni miało każdą wartość 0–100 — do zdania „Niżej było w X% dni”.
   const ileDni = new Array(101).fill(0);
   for (const [, v] of dni) ileDni[v]++;
-  return { wartosci: tygodnie, koniec: new Date(dni[0][0] * 1000), ileDni };
+  return { wartosci: tygodnie, koniec: new Date(dni[0][0] * 1000), ileDni, dni: dni.slice().reverse() };
 }
