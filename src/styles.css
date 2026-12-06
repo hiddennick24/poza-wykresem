@@ -64,12 +64,6 @@ h1,h2,h3{font-weight:560;letter-spacing:-.035em}
 .hero{position:relative}
 .hero::before{content:"";position:absolute;inset:-40px -20vw 0;z-index:-1;pointer-events:none;background:radial-gradient(60% 70% at 78% 40%,#4f7bff2e,transparent 70%),radial-gradient(35% 40% at 8% 55%,#c6ff4d10,transparent 70%);-webkit-mask-image:linear-gradient(#000 70%,transparent);mask-image:linear-gradient(#000 70%,transparent)}
 .hero-visual{background:linear-gradient(160deg,#121b33 0%,#0b1020 45%,#081018 100%);border:1px solid #243052;border-radius:4px}
-.hv-chart{position:absolute;inset:0;width:100%;height:100%}
-.hv-zone{stroke:#ffffff;stroke-opacity:.18;stroke-dasharray:4 6;vector-effect:non-scaling-stroke}
-.hv-line{fill:none;stroke:var(--accent);stroke-width:2.2;stroke-linejoin:round;vector-effect:non-scaling-stroke}
-.hv-dot{position:absolute;left:87.5%;top:27.3%;width:12px;height:12px;margin:-6px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 6px #c6ff4d33,0 0 30px #c6ff4d}
-.hv-label{position:absolute;left:22px;font:10px 'DM Mono',monospace;letter-spacing:.18em;color:#9fb0cc}.hv-top{top:calc(25% - 22px)}.hv-bottom{top:calc(75% + 8px)}
-.hv-out{position:absolute;right:56px;top:16px;font:10px 'DM Mono',monospace;letter-spacing:.18em;color:var(--accent)}
 .ticker{background:linear-gradient(90deg,#0b0f17,#101a33 50%,#0b0f17)}
 .feature-panel{background:linear-gradient(120deg,var(--panel),#0f1730)}
 .feature-art{background:radial-gradient(circle at 40% 40%,#203a7a,#0f1a33 50%,#0a0f1a 85%)}
@@ -99,3 +93,45 @@ h1,h2,h3{font-weight:560;letter-spacing:-.035em}
 .card-has-cover .cover-img,.feature-art.has-cover .cover-img{object-position:88% center}
 .card-has-cover>span,.feature-stamp,.cover-caption{z-index:2}
 .article-card[data-c=violet]{--c:var(--violet)}.article-card[data-c=orange]{--c:var(--orange)}.article-card[data-c=blue]{--c:var(--blue)}.article-card[data-c=green]{--c:var(--green)}.article-card[data-c=lime]{--c:var(--accent)}.article-card[data-c=light]{--c:#d9e1eb}
+/* === Wykres w nagłówku: indeks strachu i chciwości (12.2026) === */
+.hero-visual.fg{height:440px;display:flex;flex-direction:column;padding:20px 24px 14px;overflow:visible}
+.fg-head{display:flex;justify-content:space-between;gap:12px;font:10px 'DM Mono',monospace;letter-spacing:.16em;color:#8c9ab0}
+.fg-span{color:#5d6b80}
+.fg-read{display:flex;flex-wrap:wrap;align-items:flex-end;margin-top:18px;min-height:96px}
+.fg-num{font-size:64px;line-height:.85;font-weight:560;letter-spacing:-.05em;font-variant-numeric:tabular-nums;min-width:1.3ch;color:var(--zc)}
+.fg-of{font:13px 'DM Mono',monospace;color:#5d6b80;margin:0 18px 2px 4px}
+.fg-meta{display:flex;flex-direction:column;gap:4px;padding-bottom:2px}
+.fg-label{font-size:15px;font-weight:600;letter-spacing:-.01em;color:var(--zc)}
+.fg-date{font:10px 'DM Mono',monospace;letter-spacing:.08em;color:#8c9ab0}
+.fg-rank{flex-basis:100%;margin-top:10px;font-size:12px;color:#9ba8ba}
+.fg{--zc:#9aa6b8}.fg[data-zone=xf]{--zc:#4f7bff}.fg[data-zone=f]{--zc:#7fa0ff}.fg[data-zone=g]{--zc:#a8d957}.fg[data-zone=xg]{--zc:#c6ff4d}
+.fg[data-zone=xf] .fg-num{color:#6d91ff}
+.fg-plot{position:relative;flex:1;margin:14px 0 24px;cursor:crosshair;touch-action:pan-y;outline:none;border-radius:2px}
+.fg-plot:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+.fg-grid,.fg-ln{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.fg-band-g{fill:#c6ff4d;fill-opacity:.045}.fg-band-f{fill:#4f7bff;fill-opacity:.09}
+.fg-rule{stroke:#fff;stroke-opacity:.13;stroke-dasharray:3 5;vector-effect:non-scaling-stroke}
+.fg-mid{stroke:#fff;stroke-opacity:.06;vector-effect:non-scaling-stroke}
+.fg-year{stroke:#fff;stroke-opacity:.05;vector-effect:non-scaling-stroke}
+.fg-path{fill:none;stroke:url(#fg-kolor);stroke-width:1.6;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.fg-hair{stroke:#fff;stroke-opacity:0;stroke-dasharray:2 4;vector-effect:non-scaling-stroke;transition:stroke-opacity .2s}
+.fg-active .fg-hair{stroke-opacity:.4}
+.fg-dot{stroke:#fff;stroke-width:8;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.fg-halo{stroke:var(--zc);stroke-opacity:.35;stroke-width:22;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.fg-zone{position:absolute;left:0;font:9px 'DM Mono',monospace;letter-spacing:.18em;pointer-events:none}
+.fg-zone-top{top:calc(25% - 17px);color:#c6ff4dcc}.fg-zone-bot{top:calc(75% + 7px);color:#7fa0ff}
+.fg-years{position:absolute;left:0;right:0;bottom:-20px;height:12px;display:none;pointer-events:none}
+.fg-js .fg-years{display:block}
+.fg-years span{position:absolute;top:0;padding-left:5px;font:9px 'DM Mono',monospace;color:#5d6b80}
+.fg-foot{display:flex;justify-content:space-between;gap:12px;font:9px 'DM Mono',monospace;letter-spacing:.1em;color:#5d6b80}
+.fg-foot a{color:#6f7d92;transition:color .2s}.fg-foot a:hover{color:var(--accent)}
+.fg-hint{visibility:hidden;transition:opacity .2s}.fg-js .fg-hint{visibility:visible}.fg-active .fg-hint{opacity:0}
+.fg-ln{animation:fg-in 1.6s cubic-bezier(.2,.7,.2,1) both}
+.fg-halo{animation:fg-puls 1.4s ease-out 1.6s 3 both}
+@keyframes fg-in{from{clip-path:inset(-30px 100% -30px -30px)}to{clip-path:inset(-30px -30px -30px -30px)}}
+@keyframes fg-puls{0%{stroke-width:10;stroke-opacity:.6}100%{stroke-width:34;stroke-opacity:0}}
+.fg-active .fg-halo{animation:none;stroke-width:22;stroke-opacity:.35}
+@media(prefers-reduced-motion:reduce){.fg-ln,.fg-halo{animation:none}}
+@media(max-width:850px){.hero-visual.fg{height:420px}}
+@media(max-width:620px){.hero-visual.fg{height:400px;padding:16px 16px 12px}.fg-num{font-size:52px}.fg-head{font-size:9px;letter-spacing:.12em}.fg-read{min-height:84px;margin-top:14px}}
+.fg-zone{padding:2px 6px 2px 0;background:#0b1120}

@@ -1,0 +1,70 @@
+---
+// Wykres w nagłówku strony głównej: prawdziwy indeks strachu i chciwości Bitcoina, tydzień po tygodniu.
+// Bez stylów i skryptów w treści strony (zabezpieczenie CSP) — ruch obsługuje plik public/js/barometr.js.
+import { indeksStrachu, strefa, nazwaStrefy } from '../lib/indeksStrachu';
+
+const { wartosci, koniec, ileDni } = await indeksStrachu();
+const wszystkieDni = ileDni.reduce((a, b) => a + b, 0);
+// Zdanie o tym, jak rzadko było niżej (liczone na dziennych wynikach). Ta sama logika jest w public/js/barometr.js.
+const zdanieNizej = (v: number, rok: number) => {
+  // Przy chciwości liczymy, jak rzadko było wyżej; przy strachu i środku skali — jak rzadko niżej.
+  const gora = v >= 55;
+  const ile = gora ? ileDni.slice(v + 1).reduce((a, b) => a + b, 0) : ileDni.slice(0, v).reduce((a, b) => a + b, 0);
+  const slowo = gora ? 'Wyżej' : 'Niżej';
+  if (ile === 0) return `${gora ? 'Najwyżej' : 'Najniżej'} od ${rok} r.`;
+  const p = Math.round((ile / wszystkieDni) * 100);
+  if (p < 1) return `${slowo} było tylko przez ${ile} ${ile === 1 ? 'dzień' : 'dni'} od ${rok} r.`;
+  return `${slowo} było ${p < 20 ? 'tylko ' : ''}w ${p}% dni od ${rok} r.`;
+};
+const n = wartosci.length;
+const W = 1000, H = 400;
+const x = (i: number) => +((i / (n - 1)) * W).toFixed(1);
+const y = (v: number) => +((100 - v) * (H / 100)).toFixed(1);
+const linia = wartosci.map((v, i) => `${i ? 'L' : 'M'}${x(i)} ${y(v)}`).join(' ');
+const dzis = wartosci[n - 1];
+const zona = strefa(dzis);
+const dd = (x: number) => String(x).padStart(2, '0');
+const data = (d: Date) => `${dd(d.getUTCDate())}.${dd(d.getUTCMonth() + 1)}.${d.getUTCFullYear()}`;
+// Data końca tygodnia dla punktu i (ostatni punkt = ostatni dzień).
+const dataPunktu = (i: number) => {
+  const k = n - 1 - i;
+  return new Date(koniec.getTime() - (k === 0 ? 0 : 1 + 7 * (k - 1)) * 86400000);
+};
+const rokStart = dataPunktu(0).getUTCFullYear();
+const ranking = zdanieNizej(dzis, rokStart);
+// Pionowe kreski na początku każdego roku.
+const lata: { rok: number; i: number }[] = [];
+for (let i = 1; i < n; i++) {
+  const r = dataPunktu(i).getUTCFullYear();
+  if (r !== dataPunktu(i - 1).getUTCFullYear()) lata.push({ rok: r, i });
+}
+const tekst = `${dzis} na 100, ${nazwaStrefy[zona].toLowerCase()}, ${data(koniec)}`;
+---
+<div class="hero-visual fg" data-fg data-zone={zona} data-v={wartosci.join(',')} data-end={koniec.toISOString().slice(0, 10)} data-start-year={rokStart} data-h={ileDni.join(',')}>
+  <div class="fg-head"><span>INDEKS STRACHU I CHCIWOŚCI · BITCOIN</span><span class="fg-span">{rokStart}—{koniec.getUTCFullYear()}</span></div>
+  <div class="fg-read" aria-live="polite">
+    <span class="fg-num">{dzis}</span><span class="fg-of">/100</span>
+    <span class="fg-meta"><span class="fg-label">{nazwaStrefy[zona]}</span><span class="fg-date">Dziś · {data(koniec)}</span></span>
+    <span class="fg-rank">{ranking}</span>
+  </div>
+  <div class="fg-plot" tabindex="0" role="slider" aria-label="Indeks strachu i chciwości, tydzień po tygodniu. Strzałki zmieniają tydzień." aria-valuemin="0" aria-valuemax="100" aria-valuenow={dzis} aria-valuetext={tekst}>
+    <svg class="fg-grid" viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="none" aria-hidden="true">
+      <rect class="fg-band-g" x="0" y="0" width={W} height={y(75)} />
+      <rect class="fg-band-f" x="0" y={y(25)} width={W} height={H - y(25)} />
+      <line class="fg-rule" x1="0" x2={W} y1={y(75)} y2={y(75)} />
+      <line class="fg-rule" x1="0" x2={W} y1={y(25)} y2={y(25)} />
+      <line class="fg-mid" x1="0" x2={W} y1={y(50)} y2={y(50)} />
+      {lata.map((l) => <line class="fg-year" x1={x(l.i)} x2={x(l.i)} y1="0" y2={H} />)}
+    </svg>
+    <svg class="fg-ln" viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="none" aria-hidden="true">
+      <defs><linearGradient id="fg-kolor" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2={H}><stop offset="0" stop-color="#c6ff4d" /><stop offset=".5" stop-color="#9aa6b8" /><stop offset="1" stop-color="#4f7bff" /></linearGradient></defs>
+      <path class="fg-path" d={linia} />
+      <line class="fg-hair" x1={x(n - 1)} x2={x(n - 1)} y1="0" y2={H} />
+      <line class="fg-halo" x1={x(n - 1)} x2={x(n - 1)} y1={y(dzis)} y2={y(dzis)} />
+      <line class="fg-dot" x1={x(n - 1)} x2={x(n - 1)} y1={y(dzis)} y2={y(dzis)} />
+    </svg>
+    <span class="fg-zone fg-zone-top" aria-hidden="true">CHCIWOŚĆ</span><span class="fg-zone fg-zone-bot" aria-hidden="true">STRACH</span>
+    <div class="fg-years" aria-hidden="true">{lata.filter((l) => l.rok % 2 === 0).map((l) => <span data-x={(l.i / (n - 1)).toFixed(4)}>{l.rok}</span>)}</div>
+  </div>
+  <div class="fg-foot"><span class="fg-hint">Przesuń po wykresie</span><a href="https://alternative.me/crypto/fear-and-greed-index/" rel="noopener" target="_blank">dane: alternative.me</a></div>
+</div>
