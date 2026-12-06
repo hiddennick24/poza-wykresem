@@ -1,0 +1,62 @@
+---
+// Jedno hasło słownika błędów poznawczych.
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { breadcrumbs, abs } from '../../lib/seo';
+import { posortowane, hasloPoSlugu, type Haslo } from '../../data/slownik';
+
+export function getStaticPaths() {
+  return posortowane.map((h, i) => ({ params: { slug: h.slug }, props: { h, i } }));
+}
+const { h, i } = Astro.props as { h: Haslo; i: number };
+// „Awersja do straty” → „awersja do straty”, ale „FOMO” zostaje „FOMO”.
+const wZdaniu = (n: string) => (/^\p{Lu}{2}/u.test(n) ? n : n[0].toLocaleLowerCase('pl') + n.slice(1));
+const nazwaM = wZdaniu(h.nazwa);
+const poprz = posortowane[(i - 1 + posortowane.length) % posortowane.length];
+const nast = posortowane[(i + 1) % posortowane.length];
+const powiazane = h.powiazane.map(hasloPoSlugu).filter((x): x is Haslo => !!x);
+const opis = h.krotko.length > 150 ? h.krotko.slice(0, h.krotko.lastIndexOf(' ', 147)) + '…' : h.krotko;
+const termin = {
+  '@context': 'https://schema.org',
+  '@type': 'DefinedTerm',
+  name: h.nazwa,
+  alternateName: h.ang,
+  description: h.krotko,
+  url: abs(`/slownik/${h.slug}/`, Astro.site),
+  inDefinedTermSet: abs('/slownik/', Astro.site),
+};
+---
+<BaseLayout title={`${h.nazwa}: co to jest i jak działa na rynku?`} seoTitle={`${h.nazwa} (${h.ang}) — co to jest? Przykład z rynku`} description={`${opis} Przykład z rynku, jak to u siebie złapać i źródło naukowe.`} jsonLd={[breadcrumbs([['Strona główna', '/'], ['Słownik błędów poznawczych', '/slownik/'], [h.nazwa]], Astro.site), termin]}>
+  <article class="tool-page wrap sl sl-entry">
+    <a class="back-link" href="/slownik/">← SŁOWNIK BŁĘDÓW POZNAWCZYCH</a>
+    <span class="eyebrow">SŁOWNIK / BŁĄD POZNAWCZY · ANG. {h.ang.toUpperCase()}</span>
+    <h1>{h.nazwa}</h1>
+    <p class="listing-intro">{h.krotko}</p>
+
+    <div class="about-copy tool-copy">
+      <h2>Na czym polega {nazwaM}?</h2>
+      <p>{h.jak}</p>
+      <h2>Jak {nazwaM} wygląda na rynku?</h2>
+      <p>{h.rynek}</p>
+      <h2>Jak złapać to u siebie?</h2>
+      <p>{h.obrona}</p>
+      <h2>Skąd to wiemy?</h2>
+      <p class="sl-zrodlo">{h.zrodlo}</p>
+
+      {(h.artykul || h.narzedzie) && (
+        <div class="sl-dalej">
+          {h.artykul && <a class="sl-card" href={h.artykul[0]}><span class="eyebrow">NASZ TEKST</span><strong>{h.artykul[1]}</strong><span class="feature-link">CZYTAJ <b>↗</b></span></a>}
+          {h.narzedzie && <a class="sl-card" href={h.narzedzie[0]}><span class="eyebrow">NARZĘDZIE</span><strong>{h.narzedzie[1]}</strong><span class="feature-link">SPRAWDŹ <b>↗</b></span></a>}
+        </div>
+      )}
+
+      <h2>Powiązane pułapki</h2>
+      <div class="tag-list">{powiazane.map((p) => <a href={`/slownik/${p.slug}/`}>{p.nazwa}</a>)}</div>
+
+      <nav class="sl-pn" aria-label="Sąsiednie hasła">
+        <a href={`/slownik/${poprz.slug}/`}><span class="eyebrow">← POPRZEDNIE</span>{poprz.nazwa}</a>
+        <a href={`/slownik/${nast.slug}/`}><span class="eyebrow">NASTĘPNE →</span>{nast.nazwa}</a>
+      </nav>
+      <p class="disclaimer">Treści na stronie mają charakter edukacyjny i publicystyczny. Nie stanowią porady inwestycyjnej ani rekomendacji.</p>
+    </div>
+  </article>
+</BaseLayout>

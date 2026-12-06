@@ -42,6 +42,8 @@
     const link = out.querySelector('.quiz-link');
     link.href = w.link[0];
     link.firstChild.textContent = `Przeczytaj: ${w.link[1]} `;
+    const sl = out.querySelector('.quiz-slownik');
+    if (sl) { sl.hidden = !w.slownik; if (w.slownik) sl.href = `/slownik/${w.slownik}/`; }
     out.querySelectorAll('.qb').forEach((b) => {
       const p = Math.round(udzial[b.dataset.k] * 100);
       b.querySelector('.qb-f').style.width = p + '%';
