@@ -1,0 +1,52 @@
+---
+// Narzędzie: Siła złotego — ile dolarów, euro i Bitcoina za Twoją kwotę dziś i dawniej (NBP + blockchain.com).
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { breadcrumbs } from '../../lib/seo';
+import { daneRynkowe, zl, dataPL } from '../../lib/daneRynkowe';
+
+const rynek = await daneRynkowe();
+const usdDzis = rynek.usd[rynek.usd.length - 1][1];
+const eurDzis = rynek.eur[rynek.eur.length - 1][1];
+---
+<BaseLayout title="Siła złotego: ile dolarów, euro i Bitcoina kupisz za swoją pensję" seoTitle="Siła złotego — pensja w dolarach, euro i Bitcoinie dziś i 5 lat temu" description={`Wpisz kwotę w złotych i zobacz, ile to dolarów, euro i Bitcoina dziś, rok temu i 5 lat temu. Kursy NBP, dziś: 1 USD = ${zl(usdDzis, 4)} zł.`} jsonLd={breadcrumbs([['Strona główna', '/'], ['Narzędzia', '/narzedzia/'], ['Siła złotego']], Astro.site)}>
+  <section class="tool-page wrap">
+    <a class="back-link" href="/narzedzia/">← WSZYSTKIE NARZĘDZIA</a>
+    <span class="eyebrow">NARZĘDZIE / KURSY NBP Z {dataPL(rynek.koniecNbp)}</span>
+    <h1>Siła złotego:<br /><em>ile świata kupisz za swoją pensję?</em></h1>
+    <p class="listing-intro">Dziś za dolara płacisz {zl(usdDzis, 4)} zł, a za euro {zl(eurDzis, 4)} zł. Wpisz swoją kwotę i zobacz, jak zmieniała się jej siła w dolarach, euro i Bitcoinie.</p>
+
+    <div class="tool" data-sila>
+      <form class="tool-form" novalidate>
+        <label>Kwota (zł)<input name="kwota" type="number" inputmode="numeric" min="1" step="100" value="5000" required /></label>
+        <fieldset class="tool-switch"><legend>Waluta</legend>
+          <button type="button" data-w="usd" aria-pressed="true">Dolar</button><button type="button" data-w="eur" aria-pressed="false">Euro</button><button type="button" data-w="btc" aria-pressed="false">Bitcoin</button>
+        </fieldset>
+      </form>
+      <noscript><p class="tool-note">Narzędzie liczy w przeglądarce i potrzebuje JavaScriptu.</p></noscript>
+      <div class="tool-out" hidden>
+        <p class="tool-verdict" aria-live="polite"></p>
+        <div class="stat-row">
+          <div class="stat"><span class="stat-k">DZIŚ</span><strong data-o="dzis"></strong><small data-o="dzis-d"></small></div>
+          <div class="stat"><span class="stat-k">ROK TEMU</span><strong data-o="rok"></strong><small data-o="rok-d"></small></div>
+          <div class="stat"><span class="stat-k">5 LAT TEMU</span><strong data-o="piec"></strong><small data-o="piec-d"></small></div>
+          <div class="stat"><span class="stat-k">10 LAT TEMU</span><strong data-o="max"></strong><small data-o="max-d"></small></div>
+        </div>
+        <div class="wk-box"><div class="wk-host" data-wykres></div></div>
+      </div>
+    </div>
+    <p class="tool-note">Kursy dolara i euro: średnie kursy NBP (tabela A), od 2002 r. Bitcoin: dzienna cena w dolarach z blockchain.com przeliczona kursem NBP, od 2013 r. Dni bez notowań mają kurs z ostatniego dnia roboczego. To nie jest porada inwestycyjna.</p>
+
+    <div class="about-copy tool-copy">
+      <h2>Co znaczy „mocny złoty”?</h2>
+      <p>Mocny złoty to taki, za który kupisz więcej obcej waluty. Jeśli dolar tanieje z 4,50 do 4,00 zł, za te same 5000 zł dostaniesz 1250 zamiast 1111 dolarów. To dobra wiadomość, gdy kupujesz za granicą, a gorsza dla firm, które sprzedają za granicę.</p>
+
+      <h2>Dlaczego kurs złotego się zmienia?</h2>
+      <p>Najczęściej nie przez to, co dzieje się w Polsce, tylko przez nastroje na świecie. Gdy inwestorzy się boją, uciekają do dolara i sprzedają waluty mniejszych krajów, w tym złotego. Gdy wraca spokój, kupują je z powrotem. Kurs złotego to w dużej mierze barometr globalnego strachu.</p>
+
+      <h2>Po co pokazywać pensję w Bitcoinie?</h2>
+      <p>Bo to najszybszy sposób, żeby zobaczyć, jak bardzo skacze jego cena. Ta sama pensja potrafi raz kupić kilka razy więcej, a raz kilka razy mniej Bitcoina w ciągu roku. Jeśli patrzysz na ten wykres i czujesz, że „trzeba było kupić wtedy”, zajrzyj do naszego tekstu o <a href="/artykuly/fomo-mechanizm/">FOMO</a>.</p>
+    </div>
+  </section>
+  <script is:inline src="/js/wykres.js" defer></script>
+  <script is:inline src="/js/narzedzie-sila.js" defer></script>
+</BaseLayout>

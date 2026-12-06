@@ -1,0 +1,62 @@
+---
+// Narzędzie: Czy wytrzymałbyś tę bessę? Liczenie w przeglądarce (public/js/narzedzie-bessa.js) na danych z /dane/rynek.json.
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { breadcrumbs } from '../../lib/seo';
+import { daneRynkowe, dataPL } from '../../lib/daneRynkowe';
+
+const rynek = await daneRynkowe();
+const maxMies = rynek.koniecBtc.slice(0, 7);
+---
+<BaseLayout title="Czy wytrzymałbyś tę bessę? Kalkulator spadków Bitcoina" seoTitle="Czy wytrzymałbyś bessę? Kalkulator spadków Bitcoina w złotych" description="Wpisz kwotę i miesiąc zakupu Bitcoina. Zobacz w złotych najgorszy moment, największy spadek od szczytu i ile dni byłbyś pod kreską." jsonLd={breadcrumbs([['Strona główna', '/'], ['Narzędzia', '/narzedzia/'], ['Czy wytrzymałbyś tę bessę?']], Astro.site)}>
+  <section class="tool-page wrap">
+    <a class="back-link" href="/narzedzia/">← WSZYSTKIE NARZĘDZIA</a>
+    <span class="eyebrow">NARZĘDZIE / DANE DO {dataPL(rynek.koniecBtc)}</span>
+    <h1>Czy wytrzymałbyś<br /><em>tę bessę?</em></h1>
+    <p class="listing-intro">Na wykresie z perspektywy lat każdy spadek wygląda na „okazję”. Sprawdź, jak wyglądałby od środka: ile w najgorszym momencie byłyby warte Twoje pieniądze i jak długo trzeba było to znosić.</p>
+
+    <div class="tool" data-bessa>
+      <form class="tool-form" novalidate>
+        <label>Kwota zakupu (zł)<input name="kwota" type="number" inputmode="numeric" min="100" max="100000000" step="100" value="10000" required /></label>
+        <label>Miesiąc zakupu<input name="miesiac" type="month" min="2013-01" max={maxMies} value="2021-11" required /></label>
+        <button class="button-primary" type="submit">Sprawdź mój wynik <span>↘</span></button>
+      </form>
+      <noscript><p class="tool-note">To narzędzie liczy wynik w Twojej przeglądarce i potrzebuje włączonego JavaScriptu.</p></noscript>
+      <div class="tool-out" hidden>
+        <p class="tool-verdict" aria-live="polite"></p>
+        <div class="stat-row">
+          <div class="stat"><span class="stat-k">NAJGORSZY MOMENT</span><strong data-o="dno"></strong><small data-o="dno-d"></small></div>
+          <div class="stat"><span class="stat-k">NAJWIĘKSZY SPADEK OD SZCZYTU</span><strong data-o="dd"></strong><small data-o="dd-d"></small></div>
+          <div class="stat"><span class="stat-k">DNI POD KRESKĄ</span><strong data-o="pod"></strong><small data-o="pod-d"></small></div>
+          <div class="stat"><span class="stat-k">DZIŚ WARTE</span><strong data-o="dzis"></strong><small data-o="dzis-d"></small></div>
+        </div>
+        <div class="wk-box"><div class="wk-host" data-wykres></div></div>
+        <div class="tool-share">
+          <button class="text-link" type="button" data-kopiuj>Skopiuj wynik <span>⧉</span></button>
+          <a class="text-link" data-x href="https://x.com/intent/post" target="_blank" rel="noopener">Pokaż na X <span>↗</span></a>
+          <span class="tool-copied" aria-live="polite"></span>
+        </div>
+      </div>
+    </div>
+    <p class="tool-note">Liczymy na dziennych cenach Bitcoina w dolarach (blockchain.com), przeliczonych na złote kursem NBP z tego samego dnia. Zakup w pierwszym dniu wybranego miesiąca, bez prowizji i podatków. To nie jest porada inwestycyjna.</p>
+
+    <div class="about-copy tool-copy">
+      <h2>Dlaczego bessa boli bardziej, niż wygląda na wykresie?</h2>
+      <p>Bo wykres oglądasz w całości, a bessę przeżywa się dzień po dniu. Na wykresie spadek o 70% to krótka kreska w dół. W życiu to miesiące, w których co rano widzisz mniejszą liczbę, a wszyscy wokół mówią, że „to już koniec”.</p>
+      <p>Psychologia ma na to nazwę: <a href="/artykuly/strata-i-duma/">awersja do straty</a>. Strata boli mniej więcej dwa razy mocniej, niż cieszy zysk tej samej wielkości. Dlatego wiele osób sprzedaje blisko dna — nie dlatego, że zmieniły się fakty, tylko dlatego, że ból stał się nie do zniesienia.</p>
+
+      <h2>Ile razy Bitcoin tracił ponad połowę wartości?</h2>
+      <p>Kilka razy, w każdym dużym cyklu. Spadki o mniej więcej 75–85% od szczytu zdarzały się w latach 2014–2015, 2018 i 2022 — sprawdź je sam w kalkulatorze. Za każdym razem tłum był pewny, że tym razem to naprawdę koniec — zobacz <a href="/ile-razy-umarl-bitcoin/">ile razy „umarł” Bitcoin</a>.</p>
+
+      <h2>Jak sprawdzić, czy wytrzymasz następną bessę?</h2>
+      <p>Wpisz w kalkulator kwotę, którą naprawdę rozważasz, i miesiąc tuż przed dużym szczytem, na przykład listopad 2021 albo grudzień 2017. Potem zadaj sobie trzy pytania:</p>
+      <ul>
+        <li>Czy przez tyle dni pod kreską nie potrzebowałbym tych pieniędzy?</li>
+        <li>Czy przy takim spadku sprzedałbym, żeby przestało boleć?</li>
+        <li>Czy mam plan zapisany wcześniej, kiedy byłem spokojny?</li>
+      </ul>
+      <p>Jeśli na któreś pytanie odpowiedź brzmi „nie wiem”, to najcenniejsza informacja z tego kalkulatora.</p>
+    </div>
+  </section>
+  <script is:inline src="/js/wykres.js" defer></script>
+  <script is:inline src="/js/narzedzie-bessa.js" defer></script>
+</BaseLayout>

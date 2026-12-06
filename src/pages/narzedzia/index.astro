@@ -1,0 +1,25 @@
+---
+// Strona zbiorcza narzędzi.
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { breadcrumbs } from '../../lib/seo';
+import { NARZEDZIA } from '../../data/narzedzia';
+---
+<BaseLayout title="Narzędzia: indeks strachu, kalkulator bessy, inflacji i siły złotego" seoTitle="Narzędzia dla inwestorów — dane, kalkulatory i test" description="Darmowe narzędzia POZA WYKRESEM: indeks strachu i chciwości dziś, kalkulator bessy Bitcoina, kalkulator inflacji GUS, siła złotego i test inwestora." jsonLd={breadcrumbs([['Strona główna', '/'], ['Narzędzia']], Astro.site)}>
+  <section class="tool-page wrap">
+    <a class="back-link" href="/">← STRONA GŁÓWNA</a>
+    <span class="eyebrow">NARZĘDZIA / {NARZEDZIA.length} NA START</span>
+    <h1>Sprawdź na liczbach,<br /><em>nie na przeczuciu.</em></h1>
+    <p class="listing-intro">Prawdziwe dane z NBP, GUS i rynku, policzone tak, żeby pokazać nie tylko cenę, ale też to, co czuje człowiek po drugiej stronie wykresu.</p>
+    <div class="tools-grid">
+      {NARZEDZIA.map((n, i) => (
+        <a class="tool-card" href={`/narzedzia/${n.slug}/`}>
+          <span class="tool-card-n">{String(i + 1).padStart(2, '0')}</span>
+          <span class="tool-card-z" aria-hidden="true">{n.znak}</span>
+          <h2>{n.nazwa}</h2>
+          <p>{n.krotko}</p>
+          <span class="feature-link">OTWÓRZ NARZĘDZIE <b>↗</b></span>
+        </a>
+      ))}
+    </div>
+  </section>
+</BaseLayout>

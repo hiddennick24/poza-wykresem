@@ -1,0 +1,59 @@
+---
+// Narzędzie: test „Jakim inwestorem jesteś?”. Liczenie w public/js/narzedzie-test.js.
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { breadcrumbs } from '../../lib/seo';
+import { PYTANIA, WYNIKI } from '../../data/test-inwestora';
+
+const kod = (p: Record<string, number>) => Object.entries(p).map(([k, v]) => `${k}:${v}`).join(',');
+const PULAPKI = ['fomo', 'tlum', 'strata', 'narracja', 'pewnosc'] as const;
+// Maksymalna liczba punktów dla każdej pułapki (do pasków wyniku).
+const maks = Object.fromEntries(PULAPKI.map((k) => [k, PYTANIA.reduce((s, q) => s + Math.max(0, ...q.odp.map(([, p]) => p[k] ?? 0)), 0)]));
+---
+<BaseLayout title="Test: jakim inwestorem jesteś? 10 pytań o Twoje pułapki myślenia" seoTitle="Test inwestora: jakie błędy poznawcze dotyczą Ciebie?" description="10 pytań o prawdziwe sytuacje na rynku. Sprawdź, czy rządzi Tobą FOMO, tłum, strach przed stratą, nagłówki czy nadmierna pewność siebie." jsonLd={breadcrumbs([['Strona główna', '/'], ['Narzędzia', '/narzedzia/'], ['Test: jakim inwestorem jesteś?']], Astro.site)}>
+  <section class="tool-page wrap">
+    <a class="back-link" href="/narzedzia/">← WSZYSTKIE NARZĘDZIA</a>
+    <span class="eyebrow">NARZĘDZIE / 10 PYTAŃ · OKOŁO 2 MINUT</span>
+    <h1>Jakim inwestorem<br /><em>jesteś naprawdę?</em></h1>
+    <p class="listing-intro">Odpowiadaj tak, jak naprawdę byś zrobił, a nie tak, jak „powinno się”. Nikt poza Tobą nie widzi odpowiedzi — test liczy wynik w Twojej przeglądarce i niczego nie wysyła.</p>
+
+    <form class="tool quiz" data-test data-maks={kod(maks)} novalidate>
+      <ol class="quiz-list">
+        {PYTANIA.map((q, i) => (
+          <li><fieldset class="quiz-q"><legend><span class="quiz-n">{String(i + 1).padStart(2, '0')}</span>{q.pytanie}</legend>
+            {q.odp.map(([t, p], j) => <label class="quiz-a"><input type="radio" name={`q${i}`} value={kod(p as Record<string, number>)} required={j === 0} /><span>{t}</span></label>)}
+          </fieldset></li>
+        ))}
+      </ol>
+      <div class="quiz-bar"><span class="quiz-progress" aria-live="polite">Odpowiedziano 0 z {PYTANIA.length}</span><button class="button-primary" type="submit">Pokaż mój wynik <span>↘</span></button></div>
+      <noscript><p class="tool-note">Wynik liczymy w przeglądarce — potrzebny jest włączony JavaScript.</p></noscript>
+    </form>
+
+    <section class="tool quiz-out" hidden tabindex="-1" aria-labelledby="wynik-h">
+      <span class="eyebrow">TWÓJ WYNIK</span>
+      <h2 id="wynik-h" class="quiz-name"></h2>
+      <p class="quiz-trap"></p>
+      <p class="quiz-desc"></p>
+      <p class="quiz-tip"><strong>Co z tym zrobić: </strong><span></span></p>
+      <a class="text-link quiz-link" href="/">Przeczytaj <span>↗</span></a>
+      <h3 class="tool-h3">Twój profil pułapek</h3>
+      <div class="quiz-bars">
+        {PULAPKI.map((k) => <div class="qb" data-k={k}><span class="qb-l">{WYNIKI[k].pulapka.split(' — ')[0]}</span><span class="qb-t"><span class="qb-f"></span></span><span class="qb-v"></span></div>)}
+      </div>
+      <div class="tool-share">
+        <button class="text-link" type="button" data-kopiuj>Skopiuj wynik <span>⧉</span></button>
+        <a class="text-link" data-x href="https://x.com/intent/post" target="_blank" rel="noopener">Pokaż na X <span>↗</span></a>
+        <button class="text-link" type="button" data-znowu>Rozwiąż jeszcze raz <span>↺</span></button>
+        <span class="tool-copied" aria-live="polite"></span>
+      </div>
+    </section>
+    <script type="application/json" id="test-wyniki" set:html={JSON.stringify(WYNIKI)}></script>
+
+    <div class="about-copy tool-copy">
+      <h2>Czym są błędy poznawcze inwestora?</h2>
+      <p>To skróty myślowe, które na co dzień pomagają szybko decydować, a na rynku kosztują pieniądze. Nie znikają, kiedy się o nich dowiesz — ale łatwiej je złapać, gdy wiesz, które dotyczą akurat Ciebie.</p>
+      <h2>Czy ten test mówi, w co inwestować?</h2>
+      <p>Nie. Test nie ocenia, czy dobrze inwestujesz, ani nie podpowiada, co kupić. Pokazuje tylko, które emocje najczęściej podejmują decyzje za Ciebie. To nie jest porada inwestycyjna ani test psychologiczny w sensie naukowym — to lustro do szybkiego przejrzenia się.</p>
+    </div>
+  </section>
+  <script is:inline src="/js/narzedzie-test.js" defer></script>
+</BaseLayout>

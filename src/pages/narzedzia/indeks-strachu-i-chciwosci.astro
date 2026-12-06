@@ -1,0 +1,97 @@
+---
+// Narzędzie: Indeks strachu i chciwości dziś + co działo się z ceną BTC po podobnych odczytach.
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import HeroBarometr from '../../components/HeroBarometr.astro';
+import { breadcrumbs } from '../../lib/seo';
+import { indeksStrachu, strefa, nazwaStrefy } from '../../lib/indeksStrachu';
+import { daneRynkowe, zl } from '../../lib/daneRynkowe';
+
+const { dni, koniec } = await indeksStrachu();
+const rynek = await daneRynkowe();
+const t0 = Date.parse(rynek.startB + 'T00:00:00Z');
+const cena = (tSek: number, plus: number) => {
+  const i = Math.round((tSek * 1000 - t0) / 86400000) + plus;
+  return i >= 0 && i < rynek.btcUsdD.length ? rynek.btcUsdD[i] : 0;
+};
+const dzis = dni[dni.length - 1][1];
+const mediana = (a: number[]) => { if (!a.length) return NaN; const s = a.slice().sort((x, y) => x - y); const m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
+function statystyki(filtr: (v: number) => boolean) {
+  const r30: number[] = [], r90: number[] = [];
+  let ile = 0;
+  for (const [t, v] of dni) {
+    if (!filtr(v)) continue;
+    ile++;
+    const p = cena(t, 0), a = cena(t, 30), b = cena(t, 90);
+    if (p && a) r30.push(a / p - 1);
+    if (p && b) r90.push(b / p - 1);
+  }
+  return { ile, m30: mediana(r30), m90: mediana(r90), wyzej: r90.length ? r90.filter((x) => x > 0).length / r90.length : NaN, n90: r90.length };
+}
+const proc = (x: number) => { if (isNaN(x)) return '—'; const r = Math.round(x * 100); return `${r > 0 ? '+' : r < 0 ? '−' : ''}${zl(Math.abs(r))}%`; };
+const lo = Math.max(0, dzis - 3), hi = dzis + 3;
+const podobne = statystyki((v) => v >= lo && v <= hi);
+const STREFY: [string, number, number][] = [['xf', 0, 25], ['f', 26, 46], ['n', 47, 54], ['g', 55, 75], ['xg', 76, 100]];
+const wiersze = STREFY.map(([k, a, b]) => ({ k, nazwa: nazwaStrefy[k], zakres: `${a}–${b}`, ...statystyki((v) => v >= a && v <= b) }));
+const strefaDzis = strefa(dzis);
+// Zdanie do tekstu liczone z danych, żeby nigdy nie przeczyło tabeli.
+const xf = wiersze[0];
+const resztaWyzej = wiersze.slice(1).reduce((s, w) => s + w.wyzej * w.n90, 0) / wiersze.slice(1).reduce((s, w) => s + w.n90, 0);
+const zdanieStrach = xf.wyzej > 0.5
+  ? `po dniach skrajnego strachu cena po 90 dniach była wyżej w ${zl(xf.wyzej * 100)}% przypadków (po pozostałych dniach: ${zl(resztaWyzej * 100)}%). Częściej rosła, niż spadała — ale „częściej” to nie „zawsze”.`
+  : `po dniach skrajnego strachu cena po 90 dniach była wyżej tylko w ${zl(xf.wyzej * 100)}% przypadków (po pozostałych dniach: ${zl(resztaWyzej * 100)}%). Popularne „kupuj, gdy inni się boją” nie działało tu automatycznie.`;
+const data = koniec.toISOString().slice(0, 10).split('-').reverse().join('.');
+const tytul = `Indeks strachu i chciwości dziś: ${dzis}/100 (${nazwaStrefy[strefaDzis].toLowerCase()})`;
+const opis = `Indeks strachu i chciwości dla Bitcoina na dziś (${data}): ${dzis}/100. Historia od 2018 r. i to, co działo się z ceną BTC 30 i 90 dni po podobnych odczytach.`;
+---
+<BaseLayout title={tytul} seoTitle={`Indeks strachu i chciwości dziś — Bitcoin, aktualny odczyt i historia`} description={opis} jsonLd={breadcrumbs([['Strona główna', '/'], ['Narzędzia', '/narzedzia/'], ['Indeks strachu i chciwości']], Astro.site)}>
+  <section class="tool-page wrap">
+    <a class="back-link" href="/narzedzia/">← WSZYSTKIE NARZĘDZIA</a>
+    <span class="eyebrow">NARZĘDZIE / AKTUALIZACJA: {data}</span>
+    <h1>Indeks strachu i chciwości<br /><em>dziś: {dzis} na 100.</em></h1>
+    <p class="listing-intro">Ten wskaźnik mierzy nastrój na rynku Bitcoina w skali od 0 (skrajny strach) do 100 (skrajna chciwość). Przesuń palcem albo myszką po wykresie, żeby zobaczyć dowolny tydzień od 2018 roku.</p>
+
+    <div class="tool-wide"><HeroBarometr /></div>
+    <script is:inline src="/js/barometr.js" defer></script>
+
+    <h2 class="tool-h2">Co działo się z ceną po takim odczycie jak dziś?</h2>
+    <p class="tool-lead">Wzięliśmy wszystkie dni od 2018 r., w których indeks był między {lo} a {hi}, i sprawdziliśmy cenę Bitcoina 30 i 90 dni później.</p>
+    <div class="stat-row">
+      <div class="stat"><span class="stat-k">DNI Z TAKIM ODCZYTEM</span><strong>{podobne.ile}</strong></div>
+      <div class="stat"><span class="stat-k">MEDIANA PO 30 DNIACH</span><strong>{proc(podobne.m30)}</strong></div>
+      <div class="stat"><span class="stat-k">MEDIANA PO 90 DNIACH</span><strong>{proc(podobne.m90)}</strong></div>
+      <div class="stat"><span class="stat-k">CENA WYŻEJ PO 90 DNIACH</span><strong>{isNaN(podobne.wyzej) ? '—' : zl(podobne.wyzej * 100) + '%'}</strong><small>{podobne.n90} przypadków</small></div>
+    </div>
+
+    <div class="tool-table-wrap">
+      <table class="tool-table">
+        <caption class="wk-sr">Zmiana ceny Bitcoina po odczytach indeksu w każdej strefie</caption>
+        <thead><tr><th scope="col">Strefa</th><th scope="col">Odczyt</th><th scope="col">Dni</th><th scope="col">Mediana po 30 dniach</th><th scope="col">Mediana po 90 dniach</th><th scope="col">Wyżej po 90 dniach</th></tr></thead>
+        <tbody>
+          {wiersze.map((w) => (
+            <tr class={w.k === strefaDzis ? 'is-today' : ''}>
+              <th scope="row">{w.nazwa}{w.k === strefaDzis && <span class="tag-today">DZIŚ</span>}</th>
+              <td>{w.zakres}</td><td>{w.ile}</td><td>{proc(w.m30)}</td><td>{proc(w.m90)}</td><td>{isNaN(w.wyzej) ? '—' : zl(w.wyzej * 100) + '%'}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <p class="tool-note">Mediana to wynik „środkowy”: połowa przypadków wypadła lepiej, połowa gorzej. Dni z tego samego okresu paniki są do siebie podobne, więc to obraz przeszłości, a nie prognoza. To nie jest porada inwestycyjna.</p>
+
+    <div class="about-copy tool-copy">
+      <h2>Co to jest indeks strachu i chciwości?</h2>
+      <p>To jedna liczba od 0 do 100, która streszcza nastrój na rynku Bitcoina. Blisko 0 oznacza, że ludzie się boją i sprzedają. Blisko 100 oznacza, że ogarnęła ich chciwość i kupują wszystko, co rośnie. Indeks publikuje codziennie serwis alternative.me.</p>
+      <p>Składa się z kilku sygnałów: jak mocno skacze cena, ile się handluje, co ludzie piszą w mediach społecznościowych, jak duży udział w rynku ma sam Bitcoin i czego ludzie szukają w Google. Żaden z nich nie mówi wszystkiego, ale razem pokazują temperaturę tłumu.</p>
+
+      <h2>Czy skrajny strach to sygnał do kupna?</h2>
+      <p>Nie wprost. Według tabeli wyżej {zdanieStrach} Strach potrafi trwać miesiącami — tak było w 2022 roku, kiedy cena spadała dalej mimo „skrajnego strachu”.</p>
+      <p>Indeks mówi, co czuje tłum, a nie, co zrobi cena. Jego największa wartość jest inna: pomaga zauważyć, kiedy to Ty czujesz to samo co wszyscy. Właśnie wtedy decyzje są najdroższe. Więcej o tym piszemy w tekstach o <a href="/artykuly/efekt-tlumu/">efekcie tłumu</a> i o <a href="/artykuly/co-to-jest-fud-w-krypto/">FUD w kryptowalutach</a>.</p>
+
+      <h2>Jak często zmienia się indeks?</h2>
+      <p>Codziennie. Ta strona aktualizuje się przy każdej naszej publikacji, zwykle raz dziennie. Wykres pokazuje średnie tygodniowe, a liczba na górze to wynik z ostatniego dnia.</p>
+
+      <h2>Skąd są dane?</h2>
+      <p>Indeks: <a href="https://alternative.me/crypto/fear-and-greed-index/" rel="noopener">alternative.me</a>. Cena Bitcoina w dolarach: <a href="https://www.blockchain.com/explorer/charts/market-price" rel="noopener">blockchain.com</a>. Liczymy sami, na danych dziennych od lutego 2018 r.</p>
+    </div>
+  </section>
+</BaseLayout>
