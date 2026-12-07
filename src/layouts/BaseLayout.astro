@@ -2,6 +2,7 @@
 import { SITE_NAME, SITE_TAGLINE, SITE_DESCRIPTION, SITE_SLOGAN_ALT, navHref } from '../config/site';
 import { getArticles, visibleNav } from '../lib/articles';
 import { documentTitle, abs, DEFAULT_OG_IMAGE, DEFAULT_OG_IMAGE_ALT } from '../lib/seo';
+import { ADSENSE_CLIENT, reklamyWlaczone } from '../config/reklamy';
 // title = sam tytuł strony (bez nazwy serwisu — dopisuje się automatycznie, jeśli się zmieści).
 // article = { publishedAt, updatedAt?, section, tags } dla stron artykułów; jsonLd = dane strukturalne.
 const { title, seoTitle, description = SITE_DESCRIPTION, noindex = false, image = DEFAULT_OG_IMAGE, imageAlt = DEFAULT_OG_IMAGE_ALT, article, jsonLd = [] } = Astro.props;
@@ -38,6 +39,9 @@ import '../styles.css';
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   {ld.map((data) => <script type="application/ld+json" set:html={JSON.stringify(data)} />)}
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  {reklamyWlaczone && <meta name="google-adsense-account" content={ADSENSE_CLIENT} />}
+  {reklamyWlaczone && <script is:inline async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`} crossorigin="anonymous"></script>}
+  {reklamyWlaczone && <script is:inline src="/js/prywatnosc.js" defer></script>}
   <slot name="head" />
 </head>
 <body>
@@ -49,7 +53,7 @@ import '../styles.css';
     <button class="menu-toggle" aria-label="Otwórz menu" aria-controls="site-nav" aria-expanded="false">☰</button>
   </header>
   <main><slot /></main>
-  <footer class="footer"><div class="wrap footer-inner"><a class="brand" href="/" aria-label={`${SITE_NAME} — strona główna`}><span class="brand-mark">P<span>.</span></span><span class="brand-name">{brandFirst} <span>{brandRest.join(' ')}</span><small>PSYCHOLOGIA RYNKU</small></span></a><p>Rynek to ludzie. Nie tylko liczby. Myślenie ponad emocjami.</p><nav class="footer-links" aria-label="Przydatne"><a href="/narzedzia/">Narzędzia</a><a href="/narzedzia/indeks-strachu-i-chciwosci/">Indeks strachu i chciwości</a><a href="/slownik/">Słownik błędów poznawczych</a><a href="/ile-razy-umarl-bitcoin/">Ile razy umarł Bitcoin</a><a href="/o-projekcie/">O projekcie</a><a href="/jak-pracujemy/">Jak pracujemy</a><a href="/rss.xml">RSS</a></nav><div class="footer-bottom"><span>© {new Date().getFullYear()} {SITE_NAME}</span><span>Treści edukacyjne i publicystyczne. To nie jest porada inwestycyjna.</span></div></div></footer>
+  <footer class="footer"><div class="wrap footer-inner"><a class="brand" href="/" aria-label={`${SITE_NAME} — strona główna`}><span class="brand-mark">P<span>.</span></span><span class="brand-name">{brandFirst} <span>{brandRest.join(' ')}</span><small>PSYCHOLOGIA RYNKU</small></span></a><p>Rynek to ludzie. Nie tylko liczby. Myślenie ponad emocjami.</p><nav class="footer-links" aria-label="Przydatne"><a href="/narzedzia/">Narzędzia</a><a href="/narzedzia/indeks-strachu-i-chciwosci/">Indeks strachu i chciwości</a><a href="/slownik/">Słownik błędów poznawczych</a><a href="/ile-razy-umarl-bitcoin/">Ile razy umarł Bitcoin</a><a href="/o-projekcie/">O projekcie</a><a href="/jak-pracujemy/">Jak pracujemy</a><a href="/kontakt/">Kontakt</a><a href="/polityka-prywatnosci/">Polityka prywatności</a>{reklamyWlaczone && <button type="button" class="footer-privacy" data-ustawienia-prywatnosci>Ustawienia prywatności</button>}<a href="/rss.xml">RSS</a></nav><div class="footer-bottom"><span>© {new Date().getFullYear()} {SITE_NAME}</span><span>Treści edukacyjne i publicystyczne. To nie jest porada inwestycyjna.</span></div></div></footer>
   <script is:inline src="/js/menu.js" defer></script>
 </body>
 </html>

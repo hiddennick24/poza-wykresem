@@ -262,3 +262,4 @@ h1,h2,h3{font-weight:560;letter-spacing:-.035em}
 .sl-entry .tool-copy .tag-list a{color:#c5cfdd}.sl-entry .tool-copy .tag-list a:hover{color:var(--accent)}
 .quiz-slownik[hidden]{display:none}.quiz-slownik{margin-left:22px}
 @media(max-width:620px){.sl-letters{gap:5px}.sl-letters a{min-width:31px}}
+.footer-links{flex-wrap:wrap;row-gap:10px}.footer-privacy{background:none;border:0;padding:0;font:inherit;color:#aab4c3;cursor:pointer}.footer-privacy:hover{color:var(--accent)}

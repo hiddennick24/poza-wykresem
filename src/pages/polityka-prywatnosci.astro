@@ -1,0 +1,45 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE_NAME } from '../config/site';
+import { breadcrumbs } from '../lib/seo';
+import { WYDAWCA, KONTAKT_EMAIL, X_URL, POLITYKA_DATA, reklamyWlaczone } from '../config/reklamy';
+const admin = WYDAWCA || `wydawca serwisu ${SITE_NAME}`;
+---
+<BaseLayout title="Polityka prywatności" jsonLd={breadcrumbs([['Strona główna','/'],['Polityka prywatności']], Astro.site)} description={`Polityka prywatności serwisu ${SITE_NAME}: jakie dane przetwarzamy, pliki cookie, reklamy Google i Twoje prawa według RODO.`}>
+  <section class="about-page wrap">
+    <a class="back-link" href="/">← STRONA GŁÓWNA</a>
+    <span class="eyebrow">PRYWATNOŚĆ / {SITE_NAME}</span>
+    <h1>Polityka prywatności</h1>
+    <div class="about-copy">
+      <p>Ostatnia zmiana: {POLITYKA_DATA}. Tu w prostych słowach opisujemy, jakie dane zbiera serwis pozawykresem.pl, po co i jakie masz prawa.</p>
+
+      <h2>Kto odpowiada za Twoje dane?</h2>
+      <p>Administratorem danych jest {admin}. {KONTAKT_EMAIL ? <>W sprawach prywatności napisz na <a href={`mailto:${KONTAKT_EMAIL}`}>{KONTAKT_EMAIL}</a>.</> : <>W sprawach prywatności napisz do nas na X: <a href={X_URL} rel="noopener" target="_blank">@poza_wykresem</a>.</>}</p>
+
+      <h2>Jakie dane zbieramy, gdy czytasz stronę?</h2>
+      <p>Nie zakładamy kont, nie prowadzimy newslettera i nie mamy formularzy. Nie używamy własnych plików cookie ani narzędzi do śledzenia odwiedzin.</p>
+      <p>Stronę dostarcza Cloudflare (serwery i ochrona przed atakami). Przy każdej wizycie serwer technicznie widzi Twój adres IP, typ przeglądarki i czas wejścia. Te dane służą wyłącznie do działania i zabezpieczenia strony (art. 6 ust. 1 lit. f RODO, czyli nasz uzasadniony interes). Cloudflare przetwarza je w naszym imieniu i przechowuje przez krótki czas według własnych zasad.</p>
+      <p>Narzędzia na stronie (kalkulatory, test, indeks) liczą wszystko w Twojej przeglądarce. To, co w nie wpisujesz, nie trafia do nas.</p>
+
+      {reklamyWlaczone && (
+        <>
+          <h2>Reklamy Google i pliki cookie</h2>
+          <p>Serwis utrzymuje się z reklam Google AdSense. Google i jego partnerzy mogą zapisywać w Twojej przeglądarce pliki cookie i podobne identyfikatory, żeby wyświetlać reklamy, mierzyć ich skuteczność i chronić przed oszustwami.</p>
+          <p>Przy pierwszej wizycie zobaczysz okienko zgód. Reklamy dopasowane do Twoich zainteresowań pokazujemy tylko za Twoją zgodą (art. 6 ust. 1 lit. a RODO). Bez zgody Google może pokazywać reklamy niespersonalizowane, które opierają się na treści strony.</p>
+          <p>Zgodę możesz w każdej chwili zmienić albo wycofać: kliknij „Ustawienia prywatności” w stopce strony. Wycofanie zgody nie wpływa na to, co działo się przed nim.</p>
+          <p>Jak Google wykorzystuje dane z witryn partnerów, przeczytasz na stronie <a href="https://policies.google.com/technologies/partner-sites?hl=pl" rel="noopener" target="_blank">Google: jak wykorzystujemy dane z witryn partnerów</a>. Personalizację reklam w swoim koncie Google wyłączysz w <a href="https://myadcenter.google.com/?hl=pl" rel="noopener" target="_blank">Moim Centrum Reklam</a>. Google może przekazywać dane poza Europejski Obszar Gospodarczy na podstawie programu EU-US Data Privacy Framework i standardowych klauzul umownych.</p>
+        </>
+      )}
+
+      <h2>Linki do innych serwisów</h2>
+      <p>W tekstach linkujemy do źródeł (np. NBP, GUS, banki centralne, badania) i do naszego profilu na X. Po kliknięciu obowiązują zasady prywatności tamtych stron.</p>
+
+      <h2>Jakie masz prawa?</h2>
+      <p>Masz prawo do dostępu do swoich danych, ich sprostowania, usunięcia, ograniczenia przetwarzania i przeniesienia, a także prawo sprzeciwu i wycofania zgody. Możesz też złożyć skargę do Prezesa Urzędu Ochrony Danych Osobowych (<a href="https://uodo.gov.pl" rel="noopener" target="_blank">uodo.gov.pl</a>).</p>
+      <p>Pamiętaj, że sami nie znamy Twojej tożsamości. Zwykle nie umiemy więc powiązać z Tobą danych technicznych, takich jak adres IP.</p>
+
+      <h2>Zmiany</h2>
+      <p>Gdy zmienimy sposób przetwarzania danych, zaktualizujemy tę stronę i datę na jej początku.</p>
+    </div>
+  </section>
+</BaseLayout>

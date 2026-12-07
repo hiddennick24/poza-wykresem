@@ -1,0 +1,27 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE_NAME } from '../config/site';
+import { breadcrumbs } from '../lib/seo';
+import { KONTAKT_EMAIL, X_URL } from '../config/reklamy';
+---
+<BaseLayout title="Kontakt" jsonLd={breadcrumbs([['Strona główna','/'],['Kontakt']], Astro.site)} description={`Kontakt z redakcją ${SITE_NAME}: zgłoś błąd w tekście, zaproponuj temat albo napisz w sprawie współpracy.`}>
+  <section class="about-page wrap">
+    <a class="back-link" href="/">← STRONA GŁÓWNA</a>
+    <span class="eyebrow">KONTAKT / {SITE_NAME}</span>
+    <h1>Kontakt z redakcją</h1>
+    <div class="about-copy">
+      <p>Znalazłeś błąd w tekście, masz pomysł na temat albo sprawę do redakcji? Napisz do nas.</p>
+      {KONTAKT_EMAIL && <p><strong>E-mail:</strong> <a href={`mailto:${KONTAKT_EMAIL}`}>{KONTAKT_EMAIL}</a></p>}
+      <p><strong>X:</strong> <a href={X_URL} rel="noopener" target="_blank">@poza_wykresem</a> (wiadomość prywatna)</p>
+
+      <h2>O czym możesz napisać?</h2>
+      <ul>
+        <li><strong>Błąd w tekście.</strong> Podaj adres artykułu i zdanie, które jest nieprawidłowe. Poprawki opisujemy na stronie <a href="/jak-pracujemy/">Jak pracujemy</a>.</li>
+        <li><strong>Propozycja tematu.</strong> Szczególnie zjawisko z rynku albo gospodarki, które warto wyjaśnić.</li>
+        <li><strong>Media i współpraca.</strong> Cytowanie naszych tekstów, wywiady, wspólne materiały.</li>
+      </ul>
+
+      <p class="disclaimer">Nie odpowiadamy na pytania o to, co kupić lub sprzedać. Treści na stronie mają charakter edukacyjny i publicystyczny i nie stanowią porady inwestycyjnej.</p>
+    </div>
+  </section>
+</BaseLayout>
