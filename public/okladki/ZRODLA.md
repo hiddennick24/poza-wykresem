@@ -11,3 +11,4 @@ Tylko zdjęcia z domeny publicznej lub CC0, przerobione skryptem skrypty/okladka
 | wykres-i-opowiesc.jpg | Wikimedia Commons: „Wall Street bubbles - Always the same - Keppler 1901.jpg” | domena publiczna |
 | bitcoin-komputery-kwantowe-strach.jpg | Wikimedia Commons: „Glen Beck and Betty Snyder program the ENIAC in building 328 at the Ballistic Research Laboratory.jpg” | domena publiczna |
 | efekt-zakotwiczenia-cena-bitcoina.jpg | Wikimedia Commons: „Old Anchor Excavated Near Building Number 225 (19-3), Looking Northeast.jpg” | domena publiczna |
+| awersja-do-straty-w-inwestowaniu.jpg | Wikimedia Commons: „Weighing scales Ulan-Yde.JPG” | domena publiczna |
