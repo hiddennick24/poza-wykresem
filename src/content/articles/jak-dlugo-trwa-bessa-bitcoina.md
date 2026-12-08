@@ -42,16 +42,16 @@ Jedno zastrzeżenie: to ceny dzienne, więc chwilowe minima i maksima w ciągu d
 
 Wyszło sześć spadków o ponad połowę. Trzy z nich to wielkie bessy, dwa to krótkie, gwałtowne załamania, a ostatni trwa.
 
-| Spadek | Szczyt (cena dzienna) | Najniższa cena | Spadek | Od szczytu do dna | Od dna do starego szczytu | Razem pod szczytem |
+| Bessa | Szczyt | Dno | Spadek | Do dna | Powrót do szczytu | Razem pod kreską |
 |---|---|---|---|---|---|---|
-| 2013 (kwiecień) | 10.04.2013, 231 $ | 17.04.2013, 68 $ | −70,6% | 7 dni | 203 dni | 210 dni |
-| 2013–2017 | 5.12.2013, 1137 $ | 15.01.2015, 172 $ | −84,9% | 406 dni | 771 dni | 1177 dni |
-| 2017–2020 | 17.12.2017, 19 280 $ | 16.12.2018, 3232 $ | −83,2% | 364 dni | 716 dni | 1080 dni |
-| 2021 (wiosna–lato) | 14.04.2021, 63 554 $ | 21.07.2021, 29 790 $ | −53,1% | 98 dni | 91 dni | 189 dni |
-| 2021–2024 | 9.11.2021, 67 562 $ | 22.11.2022, 15 760 $ | −76,7% | 378 dni | 469 dni | 847 dni |
-| 2025–? | 7.10.2025, 124 777 $ | dotąd 6.12.2026, 43 020 $ | −65,5% | co najmniej 425 dni | trwa | co najmniej 425 dni |
+| 2013<br><small>kwiecień</small> | 231 $<br><small>10.04.2013</small> | 68 $<br><small>17.04.2013</small> | −70,6% | 7 dni | 203 dni | 210 dni |
+| 2013–2017 | 1137 $<br><small>5.12.2013</small> | 172 $<br><small>15.01.2015</small> | −84,9% | 406 dni | 771 dni | 1177 dni |
+| 2017–2020 | 19 280 $<br><small>17.12.2017</small> | 3232 $<br><small>16.12.2018</small> | −83,2% | 364 dni | 716 dni | 1080 dni |
+| 2021<br><small>wiosna–lato</small> | 63 554 $<br><small>14.04.2021</small> | 29 790 $<br><small>21.07.2021</small> | −53,1% | 98 dni | 91 dni | 189 dni |
+| 2021–2024 | 67 562 $<br><small>9.11.2021</small> | 15 760 $<br><small>22.11.2022</small> | −76,7% | 378 dni | 469 dni | 847 dni |
+| 2025–? | 124 777 $<br><small>7.10.2025</small> | 43 020 $<br><small>6.12.2026, na razie</small> | −65,5% | 425 dni<br><small>na razie</small> | trwa | 425 dni<br><small>i trwa</small> |
 
-*Źródło: wyliczenie redakcji POZA WYKRESEM na dziennych cenach z Blockchain.com, stan na 6 grudnia 2026. Etykieta okresu obejmuje też powrót do starego szczytu.*
+*Źródło: wyliczenie redakcji POZA WYKRESEM na dziennych cenach z Blockchain.com, stan na 6 grudnia 2026. Ceny dzienne w dolarach. Etykieta okresu obejmuje też powrót do starego szczytu. Kliknij nagłówek kolumny, żeby posortować.*
 
 Średnio w trzech dużych bessach droga od szczytu do dna trwała 383 dni, a powrót do szczytu 652 dni. Kto kupił na górce, czekał więc przeciętnie około 1035 dni, czyli prawie trzy lata, zanim wyszedł na zero. W tym czasie nie zarobił nic, a przez większość tych dni patrzył na stratę rzędu kilkudziesięciu procent.
 
