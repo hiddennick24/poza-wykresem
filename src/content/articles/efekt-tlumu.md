@@ -21,7 +21,7 @@ sources: []
 
 W świecie kryptowalut społeczność jest częścią produktu. Fora, grupy, kanały i profile komentujące rynek potrafią dostarczać wiedzy, ale też wzmacniać przekonania, których nikt nie sprawdził.
 
-Efekt tłumu polega na tym, że człowiek zaczyna traktować zachowanie większości jako wskazówkę, co powinien zrobić. To zrozumiały skrót poznawczy: skoro wielu ludzi uważa coś za prawdziwe, może mają rację. Kłopot w tym, że liczba powtarzających się opinii nie mówi jeszcze nic o jakości argumentów.
+[Efekt tłumu](/slownik/efekt-tlumu/) polega na tym, że człowiek zaczyna traktować zachowanie większości jako wskazówkę, co powinien zrobić. To zrozumiały skrót poznawczy: skoro wielu ludzi uważa coś za prawdziwe, może mają rację. Kłopot w tym, że liczba powtarzających się opinii nie mówi jeszcze nic o jakości argumentów.
 
 ## Dlaczego tłum wydaje się bezpieczny?
 

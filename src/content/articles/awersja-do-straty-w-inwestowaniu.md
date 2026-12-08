@@ -21,7 +21,7 @@ coverAlt: "Dawna waga szalkowa z przechyloną belką, eksponat muzealny."
 sources: []
 ---
 
-Wyobraź sobie dwa dni. W pierwszym twój portfel rośnie o 1000 zł, w drugim spada o 1000 zł. Na koncie wychodzisz na zero, ale w głowie nie: drugi dzień pamiętasz dłużej i przeżywasz mocniej. To jest **awersja do straty w inwestowaniu** — skłonność do odczuwania straty mocniej niż zysku tej samej wielkości. Badania sugerują, że przeciętnie strata „waży” mniej więcej dwa razy więcej niż równy jej zysk. Ten mechanizm nie jest wadą charakteru, tylko stałym elementem ludzkiej psychiki. Problem zaczyna się wtedy, gdy zaczyna podejmować decyzje za ciebie.
+Wyobraź sobie dwa dni. W pierwszym twój portfel rośnie o 1000 zł, w drugim spada o 1000 zł. Na koncie wychodzisz na zero, ale w głowie nie: drugi dzień pamiętasz dłużej i przeżywasz mocniej. To jest **[awersja do straty](/slownik/awersja-do-straty/) w inwestowaniu** — skłonność do odczuwania straty mocniej niż zysku tej samej wielkości. Badania sugerują, że przeciętnie strata „waży” mniej więcej dwa razy więcej niż równy jej zysk. Ten mechanizm nie jest wadą charakteru, tylko stałym elementem ludzkiej psychiki. Problem zaczyna się wtedy, gdy zaczyna podejmować decyzje za ciebie.
 
 **W skrócie**
 
@@ -58,7 +58,7 @@ Wniosek z tabeli jest niewygodny. Emocjonalnie potrzebujesz zysków dwa razy wi�
 
 Najczęściej na trzy sposoby: każe trzymać stratne pozycje zbyt długo, każe sprzedawać w panice po gwałtownym spadku i każe za często sprawdzać portfel. Wspólny mianownik jest jeden — decyzja przestaje dotyczyć przyszłości aktywa, a zaczyna dotyczyć ucieczki od bólu.
 
-**Pierwsze przebranie: „sprzedam, jak wróci”.** Dopóki nie sprzedasz, strata jest „tylko na papierze”. Sprzedaż zamienia ją w fakt, a fakt boli. Dlatego wielu inwestorów czeka, aż kurs wróci do ceny zakupu, choć rynek nie wie, po ile kupiłeś. Ten wątek — i to, jak łączy się z dumą oraz efektem utopionych kosztów — rozwinęliśmy w tekście [Dlaczego tak trudno przyznać się do błędu, gdy inwestycja traci na wartości?](/artykuly/strata-i-duma/).
+**Pierwsze przebranie: „sprzedam, jak wróci”.** Dopóki nie sprzedasz, strata jest „tylko na papierze”. Sprzedaż zamienia ją w fakt, a fakt boli. Dlatego wielu inwestorów czeka, aż kurs wróci do ceny zakupu, choć rynek nie wie, po ile kupiłeś. Ten wątek — i to, jak łączy się z dumą oraz [efektem utopionych kosztów](/slownik/efekt-utopionych-kosztow/) — rozwinęliśmy w tekście [Dlaczego tak trudno przyznać się do błędu, gdy inwestycja traci na wartości?](/artykuly/strata-i-duma/).
 
 **Drugie przebranie: panika.** Ten sam mechanizm, który każe czekać, potrafi nagle odwrócić kierunek. Gdy strata rośnie szybko, ból staje się nie do zniesienia i człowiek sprzedaje nie dlatego, że coś przeanalizował, ale żeby przestało boleć. Przy pożyczonych pieniądzach decyzję podejmuje za niego giełda — o tym w tekście o [dźwigni w krypto](/artykuly/dzwignia-w-krypto-lawina-spadkow/).
 
@@ -70,13 +70,13 @@ Ten wniosek potwierdzał później eksperyment Uriego Gneezy'ego i Jana Pottersa
 
 Bitcoin to dobry poligon, bo jego zmienność wyostrza każdy mechanizm psychologiczny. Liczby z ostatnich czternastu miesięcy pokazują to dobitnie.
 
-6 października 2025 roku kurs Bitcoina dotknął według danych The Block [126,2 tys. dolarów](https://www.theblock.co/post/373570) — wtedy nowego rekordu wszech czasów. 4 grudnia 2026 roku, jak podał [CoinDesk](https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed), kurs spadł późnym wieczorem do ok. 41,7 tys. dolarów. Część drogi z ok. 47,5 tys. do poniżej 42 tys. zajęła mniej więcej pół godziny, a indeks strachu i chciwości pokazał 8, czyli skrajny strach.
+6 października 2025 roku kurs Bitcoina dotknął według danych The Block [126,2 tys. dolarów](https://www.theblock.co/post/373570) — wtedy nowego rekordu wszech czasów. 4 grudnia 2026 roku, jak podał [CoinDesk](https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed), kurs spadł późnym wieczorem do ok. 41,7 tys. dolarów. Część drogi z ok. 47,5 tys. do poniżej 42 tys. zajęła mniej więcej pół godziny, a [indeks strachu i chciwości](/narzedzia/indeks-strachu-i-chciwosci/) pokazał 8, czyli skrajny strach.
 
 Policzmy, co to znaczy dla kogoś, kto kupił na szczycie. Spadek ze 126,2 do 41,7 tys. dolarów to ok. 67%. Żeby wrócić do ceny zakupu, kurs musiałby urosnąć o ok. 203%, czyli mniej więcej się potroić. To zwykła arytmetyka: im głębszy spadek, tym większy wzrost potrzebny do odrobienia.
 
 Teraz dołóż do tej arytmetyki psychikę. Osoba z rekordem w głowie ma przed sobą dwa bolesne wyjścia. Może sprzedać i „zrealizować” 67% straty, co przy współczynniku awersji ok. 2 jest jednym z najboleśniejszych możliwych przeżyć finansowych. Może też trzymać i czekać na powrót do 126 tys., co oznacza miesiące albo lata życia z otwartą raną. Żadna z tych decyzji nie wynika z oceny, ile Bitcoin jest wart dziś i co się z nim może dziać dalej. Obie wynikają z tego, gdzie leży punkt odniesienia.
 
-Jest też trzecia, cicha szkoda: krótkowzroczność. Ktoś, kto przy spadku sprawdza aplikację kilkanaście razy dziennie, przeżywa ten sam spadek kilkanaście razy. Każde spojrzenie na czerwony wynik to nowa porcja bólu — a decyzje podejmowane w tym stanie rzadko są chłodne.
+Jest też trzecia, cicha szkoda: [krótkowzroczność](/slownik/krotkowzroczna-awersja-do-straty/). Ktoś, kto przy spadku sprawdza aplikację kilkanaście razy dziennie, przeżywa ten sam spadek kilkanaście razy. Każde spojrzenie na czerwony wynik to nowa porcja bólu — a decyzje podejmowane w tym stanie rzadko są chłodne.
 
 ## Czy awersja do straty to zawsze błąd?
 

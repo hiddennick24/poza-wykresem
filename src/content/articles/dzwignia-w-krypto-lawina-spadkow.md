@@ -32,7 +32,7 @@ Dźwignia w krypto, czyli inwestowanie za pożyczone pieniądze, sprawia, że sp
 
 W piątek 4 grudnia 2026 roku Bitcoin, według serwisu CoinDesk, po raz pierwszy od 2024 roku spadł poniżej 46 tys. dolarów i tracił około 13 proc. w ciągu doby. Serwis zauważył, że kurs oddał wszystkie wzrosty od startu amerykańskich funduszy ETF na Bitcoina w styczniu 2024 roku.
 
-Późnym wieczorem tego samego dnia czasu amerykańskiego (w Polsce była już noc z 4 na 5 grudnia) przyszła druga fala. Jak opisał [CoinDesk](https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed), cena zjechała z okolic 47,5 tys. do poniżej 42 tys. dolarów w mniej więcej pół godziny, a najniżej dotknęła około 41,7 tys. Potem odbiła w okolice 44,6 tys., wciąż o około 16,5 proc. niżej niż dobę wcześniej. Według stanu na 4 grudnia 2026 popularny indeks strachu i chciwości spadł do 8 w skali 0–100, czyli do poziomu „skrajnego strachu”.
+Późnym wieczorem tego samego dnia czasu amerykańskiego (w Polsce była już noc z 4 na 5 grudnia) przyszła druga fala. Jak opisał [CoinDesk](https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed), cena zjechała z okolic 47,5 tys. do poniżej 42 tys. dolarów w mniej więcej pół godziny, a najniżej dotknęła około 41,7 tys. Potem odbiła w okolice 44,6 tys., wciąż o około 16,5 proc. niżej niż dobę wcześniej. Według stanu na 4 grudnia 2026 popularny [indeks strachu i chciwości](/narzedzia/indeks-strachu-i-chciwosci/) spadł do 8 w skali 0–100, czyli do poziomu „skrajnego strachu”.
 
 Najciekawsza liczba tego dnia nie dotyczy jednak ceny. Według danych CoinGlass przytoczonych przez CoinDesk od czwartkowego poranka na rynku kontraktów terminowych sprzedano per saldo około 8,3 mld dolarów, a na zwykłym rynku natychmiastowym, gdzie kupuje się i sprzedaje same monety, tylko około 349 mln dolarów. Serwis opisał tę sprzedaż jako zamykanie zakładów finansowanych pożyczonymi pieniędzmi, często automatyczne.
 
@@ -76,7 +76,7 @@ Przy dźwigni na kontraktach rachunek jest jeszcze ostrzejszy. Przy dźwigni 5:1
 
 Krótka odpowiedź: bo decyzję o dźwigni podejmujemy w zupełnie innym stanie emocjonalnym niż ten, w którym przychodzi jej rachunek. Dźwignię bierze się zwykle po okresie wzrostów, w nastroju pewności siebie. Płaci się za nią w dniu paniki.
 
-Pierwszy mechanizm to nadmierna pewność siebie. Po serii udanych decyzji łatwo uznać, że to umiejętności, a nie sprzyjający rynek. Dźwignia wydaje się wtedy logicznym krokiem: skoro mam rację, dlaczego nie zarobić na niej więcej?
+Pierwszy mechanizm to [nadmierna pewność siebie](/slownik/nadmierna-pewnosc-siebie/). Po serii udanych decyzji łatwo uznać, że to umiejętności, a nie sprzyjający rynek. Dźwignia wydaje się wtedy logicznym krokiem: skoro mam rację, dlaczego nie zarobić na niej więcej?
 
 Drugi to złudzenie kontroli. Ustawiasz próg likwidacji, liczysz, że w razie czego dopłacisz albo zamkniesz pozycję wcześniej. Ale lawina w ciągu 30 minut nie zostawia czasu na spokojną decyzję. Gdy cena przelatuje przez kolejne progi w nocy, twój plan wykonuje za ciebie algorytm.
 

@@ -20,7 +20,7 @@ cover: "/okladki/efekt-zakotwiczenia-cena-bitcoina.jpg"
 coverAlt: "Stara, zardzewiała kotwica okrętowa wykopana na terenie stoczni w Nowym Jorku w 1913 roku."
 ---
 
-Efekt zakotwiczenia to skłonność do oceniania każdej nowej liczby przez pryzmat pierwszej liczby, która utkwiła ci w głowie. Na rynku Bitcoina taką kotwicą jest dziś rekord z października 2025 roku: ponad 126 tys. dolarów. Dlatego cena w okolicach 45 tys. wielu osobom wydaje się „przeceną” albo „katastrofą”, choć sama w sobie nie mówi ani jednego, ani drugiego. Nasza teza: dopóki nie zauważysz własnej kotwicy, to ona, a nie twoja analiza, podpowiada ci, co myśleć o cenie.
+[Efekt zakotwiczenia](/slownik/efekt-zakotwiczenia/) to skłonność do oceniania każdej nowej liczby przez pryzmat pierwszej liczby, która utkwiła ci w głowie. Na rynku Bitcoina taką kotwicą jest dziś rekord z października 2025 roku: ponad 126 tys. dolarów. Dlatego cena w okolicach 45 tys. wielu osobom wydaje się „przeceną” albo „katastrofą”, choć sama w sobie nie mówi ani jednego, ani drugiego. Nasza teza: dopóki nie zauważysz własnej kotwicy, to ona, a nie twoja analiza, podpowiada ci, co myśleć o cenie.
 
 ## W skrócie
 
