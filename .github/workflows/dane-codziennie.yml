@@ -1,0 +1,45 @@
+# Codziennie rano dociąga świeże dane rynkowe (cena BTC, indeks strachu, kursy NBP)
+# i zapisuje je w src/data/. Jeśli coś się zmieniło, wysyła zmianę na main,
+# a Cloudflare sam przebudowuje stronę (wykresy i kalkulatory mają dane z wczoraj).
+name: Dane rynkowe codziennie
+
+on:
+  schedule:
+    - cron: '15 3 * * *' # 3:15 UTC = 4:15 w Polsce zimą, 5:15 latem
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dane-codziennie
+  cancel-in-progress: false
+
+jobs:
+  dane:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Pobierz świeże dane
+        run: node skrypty/aktualizuj-dane.mjs
+      - name: Zapisz zmiany
+        run: |
+          if git diff --quiet -- src/data; then
+            echo "Brak nowych danych."
+            exit 0
+          fi
+          git config user.name "dane-poza-wykresem"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data
+          git commit -m "Dane rynkowe: aktualizacja $(date -u +%Y-%m-%d)"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 15
+          done
+          exit 1
