@@ -13,3 +13,4 @@ Tylko zdjęcia z domeny publicznej lub CC0, przerobione skryptem skrypty/okladka
 | efekt-zakotwiczenia-cena-bitcoina.jpg | Wikimedia Commons: „Old Anchor Excavated Near Building Number 225 (19-3), Looking Northeast.jpg” | domena publiczna |
 | awersja-do-straty-w-inwestowaniu.jpg | Wikimedia Commons: „Weighing scales Ulan-Yde.JPG” | domena publiczna |
 | jak-dlugo-trwa-bessa-bitcoina.jpg | Wikimedia Commons: „Hourglass 1.jpg” | CC0 |
+| podatek-od-kryptowalut-pit-38.jpg | Wikimedia Commons: „Ledger of the fur trader Dedo from Leipzig, 1876-1885 017.jpg” | domena publiczna |
