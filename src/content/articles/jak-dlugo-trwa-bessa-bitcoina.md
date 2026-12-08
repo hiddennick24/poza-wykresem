@@ -75,7 +75,7 @@ Uczciwie trzeba dodać, czego te dane nie mówią. Nie wiemy, czy 6 grudnia był
 
 ## Czy skrajny strach oznacza koniec bessy?
 
-Nie zawsze, a dane z naszej strony pokazują to wyraźnie. Według indeksu strachu i chciwości publikowanego przez Alternative.me (skala 0–100, gdzie 0 to skrajny strach) w bessie 2021–2022 najniższy odczyt, 6 punktów, padł po raz pierwszy 18 czerwca 2022 roku przy cenie około 20,4 tys. dolarów. Dno ceny przyszło pięć miesięcy później, 22 listopada, gdy indeks pokazywał 22.
+Nie zawsze, a dane z naszej strony pokazują to wyraźnie. Według [indeksu strachu i chciwości](/narzedzia/indeks-strachu-i-chciwosci/) publikowanego przez Alternative.me (skala 0–100, gdzie 0 to skrajny strach) w bessie 2021–2022 najniższy odczyt, 6 punktów, padł po raz pierwszy 18 czerwca 2022 roku przy cenie około 20,4 tys. dolarów. Dno ceny przyszło pięć miesięcy później, 22 listopada, gdy indeks pokazywał 22.
 
 W obecnym spadku najniższy odczyt, 5 punktów, padł po raz pierwszy 12 lutego 2026 roku przy cenie około 67 tys. dolarów. 6 grudnia 2026 roku, przy cenie około 43 tys. dolarów, indeks wynosił 8. Skrajny strach może więc trwać miesiącami, a cena może w tym czasie spaść jeszcze o kilkadziesiąt procent.
 

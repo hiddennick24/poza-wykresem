@@ -26,7 +26,7 @@ Bitcoin i komputery kwantowe to od kilku dni temat, który porusza rynkiem bardz
 ## W skrócie
 
 - Amerykańskie agencje ostrzegły przed postępami w łamaniu szyfrów, ale nie podały, których systemów to dotyczy, i podkreśliły, że nie ma bezpośredniego, szerokiego zagrożenia.
-- Psychologia od lat 60. pokazuje, że ludzie wolą unikać niewiadomej, nawet gdy nie mają powodu sądzić, że jest gorsza od znanego ryzyka. Rynek z dużą dźwignią zamienia tę niechęć w gwałtowną sprzedaż.
+- Psychologia od lat 60. pokazuje, że ludzie wolą unikać niewiadomej, nawet gdy nie mają powodu sądzić, że jest gorsza od znanego ryzyka. Rynek z [dużą dźwignią](/artykuly/dzwignia-w-krypto-lawina-spadkow/) zamienia tę niechęć w gwałtowną sprzedaż.
 - Pytanie dla ciebie brzmi nie „czy komputery kwantowe są groźne”, ale „czy wiem, czego właściwie się boję, i czy moja reakcja pasuje do faktów”.
 
 ## Co się właściwie wydarzyło?
@@ -63,7 +63,7 @@ Drugi trop daje psycholog Paul Slovic. W głośnym artykule w „Science” z 19
 
 ## Bitcoin i komputery kwantowe: kiedy strach staje się FUD-em?
 
-FUD to skrót od angielskich słów *fear, uncertainty, doubt*, czyli strach, niepewność i wątpliwości. W żargonie rynku kryptowalut oznacza informacje lub nastroje, które wywołują niepokój szybciej, niż pojawiają się fakty. FUD nie zawsze jest fałszywy. Czasem stoi za nim prawdziwy problem, tylko opowiedziany w sposób, który wyprzedza dowody.
+[FUD](/artykuly/co-to-jest-fud-w-krypto/) to skrót od angielskich słów *fear, uncertainty, doubt*, czyli strach, niepewność i wątpliwości. W żargonie rynku kryptowalut oznacza informacje lub nastroje, które wywołują niepokój szybciej, niż pojawiają się fakty. FUD nie zawsze jest fałszywy. Czasem stoi za nim prawdziwy problem, tylko opowiedziany w sposób, który wyprzedza dowody.
 
 Tak było i tym razem. Problem kryptografii postkwantowej jest realny, co potwierdzają standardy NIST i plany NSA. Ale między „trzeba się przygotować” a „Bitcoin jest złamany” jest ogromna przestrzeń. CoinDesk zaznaczył, że nic, co upubliczniono, nie pokazuje, by zabezpieczenia Bitcoina zostały złamane. Jonas Nick, współautor standardu podpisów Schnorra w Bitcoinie, nazwał dowody „bardzo cienkimi”.
 

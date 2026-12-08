@@ -19,7 +19,7 @@ xPosts:
 sources: []
 ---
 
-Na rynku kryptowalut FOMO — *fear of missing out*, czyli strach przed przegapieniem okazji — potrafi być silniejsze niż chłodna analiza. Nie trzeba nawet znać projektu. Wystarczy zobaczyć serię zielonych wykresów, entuzjastyczne wpisy i komentarze o tym, że „tym razem jest inaczej”.
+Na rynku kryptowalut [FOMO](/slownik/fomo/) — *fear of missing out*, czyli strach przed przegapieniem okazji — potrafi być silniejsze niż chłodna analiza. Nie trzeba nawet znać projektu. Wystarczy zobaczyć serię zielonych wykresów, entuzjastyczne wpisy i komentarze o tym, że „tym razem jest inaczej”.
 
 To nie jest wyłącznie problem początkujących. Doświadczony inwestor również może ulec presji, zwłaszcza gdy rynek porusza się szybko, a media społecznościowe pokazują głównie spektakularne sukcesy.
 

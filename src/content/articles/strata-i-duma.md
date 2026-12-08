@@ -52,7 +52,7 @@ Przyznanie się do błędu nie musi być porażką. Może być dowodem, że proc
 
 ## Dlaczego inwestorzy trzymają stratne pozycje zbyt długo?
 
-Bo sprzedaż zamienia stratę „na papierze” w stratę prawdziwą, a to boli bardziej niż czekanie. Zjawisko ma nazwę: efekt dyspozycji. Ludzie za szybko sprzedają to, co zarabia, i za długo trzymają to, co traci.
+Bo sprzedaż zamienia stratę „na papierze” w stratę prawdziwą, a to boli bardziej niż czekanie. Zjawisko ma nazwę: [efekt dyspozycji](/slownik/efekt-dyspozycji/). Ludzie za szybko sprzedają to, co zarabia, i za długo trzymają to, co traci.
 
 Opisali je [Hersh Shefrin i Meir Statman](https://doi.org/10.1111/j.1540-6261.1985.tb05002.x), a [Terrance Odean](https://doi.org/10.1111/0022-1082.00072) potwierdził na danych z tysięcy rachunków maklerskich. Co ważne, w jego badaniu akcje sprzedane z zyskiem radziły sobie potem lepiej niż te zatrzymane ze stratą. Inwestorzy pozbywali się więc akurat nie tych akcji, co trzeba.
 

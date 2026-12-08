@@ -98,7 +98,7 @@ Na rynku z dużą dźwignią dochodzi jeszcze czwarty element, który nie jest p
 
 ### Indeks strachu i chciwości jako lustro
 
-Ilość strachu na rynku da się częściowo zmierzyć. Najpopularniejszym przybliżeniem jest Crypto Fear & Greed Index, czyli indeks strachu i chciwości dla Bitcoina w skali od 0 do 100. Mierzy on nastroje, a nie prawdę, więc pokazuje, ile jest strachu, ale nie mówi, czy jest uzasadniony.
+Ilość strachu na rynku da się częściowo zmierzyć. Najpopularniejszym przybliżeniem jest Crypto Fear & Greed Index, czyli [indeks strachu i chciwości](/narzedzia/indeks-strachu-i-chciwosci/) dla Bitcoina w skali od 0 do 100. Mierzy on nastroje, a nie prawdę, więc pokazuje, ile jest strachu, ale nie mówi, czy jest uzasadniony.
 
 Według opisu metody opublikowanego przez twórców indeksu, firmę Alternative.me, 0 oznacza skrajny strach, a 100 skrajną chciwość. Indeks składa się z kilku elementów: zmienności ceny (25 proc.), siły i wolumenu ruchu (25 proc.), aktywności w mediach społecznościowych (15 proc.), ankiet (15 proc., obecnie wstrzymanych), udziału Bitcoina w rynku kryptowalut (10 proc.) i trendów w wyszukiwarce (10 proc.). Twórcy zaznaczają, że indeks dotyczy wyłącznie Bitcoina.
 
