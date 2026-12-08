@@ -12,3 +12,4 @@ Tylko zdjęcia z domeny publicznej lub CC0, przerobione skryptem skrypty/okladka
 | bitcoin-komputery-kwantowe-strach.jpg | Wikimedia Commons: „Glen Beck and Betty Snyder program the ENIAC in building 328 at the Ballistic Research Laboratory.jpg” | domena publiczna |
 | efekt-zakotwiczenia-cena-bitcoina.jpg | Wikimedia Commons: „Old Anchor Excavated Near Building Number 225 (19-3), Looking Northeast.jpg” | domena publiczna |
 | awersja-do-straty-w-inwestowaniu.jpg | Wikimedia Commons: „Weighing scales Ulan-Yde.JPG” | domena publiczna |
+| jak-dlugo-trwa-bessa-bitcoina.jpg | Wikimedia Commons: „Hourglass 1.jpg” | CC0 |
