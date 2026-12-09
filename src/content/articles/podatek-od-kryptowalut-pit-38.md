@@ -35,7 +35,7 @@ Liczysz jedną prostą rzecz: dochód = przychód minus koszty uzyskania przycho
 
 Przychodem jest „odpłatne zbycie”, czyli trzy sytuacje: sprzedaż kryptowaluty za złotówki lub inną walutę tradycyjną, wymiana jej na towar, usługę albo prawo majątkowe oraz zapłata kryptowalutą innego zobowiązania. Wymiana jednej kryptowaluty na drugą, na giełdzie lub poza nią, nie podlega opodatkowaniu.
 
-Kosztem są udokumentowane wydatki na zakup kryptowalut i koszty ich zbycia, w tym opłaty dla pośredników. Kosztem nie są koszty kredytów i pożyczek wziętych na zakup, opłaty za zamianę jednej kryptowaluty na drugą ani sprzęt i prąd do kopania.
+Kosztem są udokumentowane wydatki na zakup kryptowalut i koszty ich zbycia, w tym opłaty dla pośredników. Kosztem nie są koszty kredytów i pożyczek wziętych na zakup, opłaty za zamianę jednej kryptowaluty na drugą ani sprzęt i [prąd do kopania](/artykuly/kopalnie-bitcoina-przechodza-na-ai/).
 
 Jest jeszcze jedna rzecz, której wielu ludzi nie wie: pośrednicy w transakcjach kryptowalutami nie mają ustawowego obowiązku przygotowania dla ciebie informacji podatkowej (PIT-8C). Wszystko liczysz sam, z własnych wyciągów i historii transakcji.
 

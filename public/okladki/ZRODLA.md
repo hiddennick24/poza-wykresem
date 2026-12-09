@@ -14,3 +14,4 @@ Tylko zdjęcia z domeny publicznej lub CC0, przerobione skryptem skrypty/okladka
 | awersja-do-straty-w-inwestowaniu.jpg | Wikimedia Commons: „Weighing scales Ulan-Yde.JPG” | domena publiczna |
 | jak-dlugo-trwa-bessa-bitcoina.jpg | Wikimedia Commons: „Hourglass 1.jpg” | CC0 |
 | podatek-od-kryptowalut-pit-38.jpg | Wikimedia Commons: „Ledger of the fur trader Dedo from Leipzig, 1876-1885 017.jpg” | domena publiczna |
+| kopalnie-bitcoina-przechodza-na-ai.jpg | Wikimedia Commons: „GENERATORS -1 THRU -4, LOOKING NORTHEAST - Columbia Canal and Power Plant, Waterfront of Broad River, Columbia, Richland County, SC HAER SC,40-COLUM,18-22.tif” | domena publiczna |
