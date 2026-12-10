@@ -84,7 +84,7 @@ Takie liczby tłumaczą, dlaczego zarządy wolą długą umowę najmu w dolarach
 
 Do tego dochodzi skala popytu na prąd. Międzynarodowa Agencja Energetyczna szacuje w [raporcie „Energy and AI”](https://www.iea.org/reports/energy-and-ai/executive-summary), że centra danych zużyły w 2024 roku około 415 TWh, czyli 1,5% prądu na świecie, i że do 2030 roku zużycie ma się więcej niż podwoić, do około 945 TWh. To prognoza IEA. Jeśli się sprawdzi, o tani prąd będzie walczyć coraz więcej chętnych, a górnicy bitcoina są w tej kolejce tylko jednym z graczy.
 
-Historia każe przy tym zachować ostrożność wobec drugiej strony. Ponad 100 mld $ ujawnionych kontraktów górników na AI dawało we wrześniu 2026 roku tylko około 1,1 mld $ rocznego przychodu, bo większość mocy jeszcze nie jest podłączona (CoinShares, II kwartał 2026). Ten, kto dziś sprzedaje bitcoina, żeby budować centrum danych, zakłada, że popyt na AI utrzyma się latami. To też jest narracja, a jak działają narracje na rynku, pisaliśmy w tekście [wykres pokazuje cenę, narracja mówi, co o niej myśleć](/artykuly/wykres-i-opowiesc/).
+Historia każe przy tym zachować ostrożność wobec drugiej strony. Ponad 100 mld $ ujawnionych kontraktów górników na AI dawało we wrześniu 2026 roku tylko około 1,1 mld $ rocznego przychodu, bo większość mocy jeszcze nie jest podłączona (CoinShares, II kwartał 2026). Ten, kto dziś sprzedaje bitcoina, żeby budować centrum danych, zakłada, że [popyt na AI](/artykuly/wyniki-broadcom-iv-kwartal-2026/) utrzyma się latami. To też jest narracja, a jak działają narracje na rynku, pisaliśmy w tekście [wykres pokazuje cenę, narracja mówi, co o niej myśleć](/artykuly/wykres-i-opowiesc/).
 
 ## Co z tego wynika dla ciebie
 
