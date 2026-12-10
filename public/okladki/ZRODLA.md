@@ -17,3 +17,4 @@ Tylko zdjęcia z domeny publicznej lub CC0, przerobione skryptem skrypty/okladka
 | kopalnie-bitcoina-przechodza-na-ai.jpg | Wikimedia Commons: „GENERATORS -1 THRU -4, LOOKING NORTHEAST - Columbia Canal and Power Plant, Waterfront of Broad River, Columbia, Richland County, SC HAER SC,40-COLUM,18-22.tif” | domena publiczna |
 | obligacje-indeksowane-inflacja-marza.jpg | Wikimedia Commons: „19th century money box.jpg” | CC0 |
 | wyniki-broadcom-iv-kwartal-2026.jpg | Wikimedia Commons: „Silicon wafer researcher.jpg” | domena publiczna |
+| ike-czy-ikze-wyliczenie.jpg | Wikimedia Commons: „Fork in the road.jpg” | CC0 |
