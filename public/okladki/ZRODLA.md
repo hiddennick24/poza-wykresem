@@ -18,3 +18,4 @@ Tylko zdjęcia z domeny publicznej lub CC0, przerobione skryptem skrypty/okladka
 | obligacje-indeksowane-inflacja-marza.jpg | Wikimedia Commons: „19th century money box.jpg” | CC0 |
 | wyniki-broadcom-iv-kwartal-2026.jpg | Wikimedia Commons: „Silicon wafer researcher.jpg” | domena publiczna |
 | ike-czy-ikze-wyliczenie.jpg | Wikimedia Commons: „Fork in the road.jpg” | CC0 |
+| dlug-publiczny-polski-2026-progi.jpg | Wikimedia Commons: „Stacks of Coins.jpg” | CC0 |
