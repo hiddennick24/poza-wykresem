@@ -14,3 +14,17 @@
     if (e.key === 'Escape' && nav.classList.contains('open')) { setOpen(false); toggle.focus(); }
   });
 })();
+
+// Telefon: lista narzędzi w menu rozwija się po dotknięciu strzałki ▾ obok „Narzędzia”.
+(() => {
+  const drop = document.querySelector('.nav-drop');
+  const btn = drop && drop.querySelector('.nav-drop-btn');
+  if (!btn) return;
+  btn.addEventListener('click', (e) => {
+    e.stopPropagation();
+    const open = !drop.classList.contains('open');
+    drop.classList.toggle('open', open);
+    btn.setAttribute('aria-expanded', String(open));
+    btn.setAttribute('aria-label', open ? 'Zwiń listę narzędzi' : 'Pokaż listę narzędzi');
+  });
+})();
