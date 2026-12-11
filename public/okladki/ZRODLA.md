@@ -19,3 +19,4 @@ Tylko zdjęcia z domeny publicznej lub CC0, przerobione skryptem skrypty/okladka
 | wyniki-broadcom-iv-kwartal-2026.jpg | Wikimedia Commons: „Silicon wafer researcher.jpg” | domena publiczna |
 | ike-czy-ikze-wyliczenie.jpg | Wikimedia Commons: „Fork in the road.jpg” | CC0 |
 | dlug-publiczny-polski-2026-progi.jpg | Wikimedia Commons: „Stacks of Coins.jpg” | CC0 |
+| etf-czy-fundusz-inwestycyjny-koszty.jpg | Wikimedia Commons: „Hourglass 1.jpg” | CC0 |

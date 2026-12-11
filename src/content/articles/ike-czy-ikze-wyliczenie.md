@@ -53,7 +53,7 @@ Limity rosną co roku, bo są powiązane z prognozą przeciętnego wynagrodzenia
 
 Przy stawce 32% IKZE wygrywa wyraźnie, przy stawce 12% wygrywa minimalnie albo przegrywa. Wszystko zależy od tego, co robisz ze zwrotem podatku. Poniżej nasze wyliczenie.
 
-**Jak liczyliśmy.** Co roku na początku roku wpłacasz 10 000 zł, przez 20 lat. Ta kwota mieści się w limicie IKZE na 2026 i 2027 rok. Przyjęliśmy dwa scenariusze stałej stopy zwrotu: 3% i 6% rocznie, przed opłatami. To założenia do porównania, a nie prognoza. Zwrot podatku z IKZE przychodzi rok po wpłacie (przy rozliczeniu PIT) i w wariancie „zwrot inwestowany” trafia na IKE. Na zwykłym rachunku zakładamy, że podatek Belki płacisz raz, na końcu, od całego zysku, jak przy funduszu, który nie wypłaca dywidend. Zakładamy też, że przez 20 lat zostajesz w tym samym progu podatkowym.
+**Jak liczyliśmy.** Co roku na początku roku wpłacasz 10 000 zł, przez 20 lat. Ta kwota mieści się w limicie IKZE na 2026 i 2027 rok. Przyjęliśmy dwa scenariusze stałej stopy zwrotu: 3% i 6% rocznie, [przed opłatami](/artykuly/etf-czy-fundusz-inwestycyjny-koszty/). To założenia do porównania, a nie prognoza. Zwrot podatku z IKZE przychodzi rok po wpłacie (przy rozliczeniu PIT) i w wariancie „zwrot inwestowany” trafia na IKE. Na zwykłym rachunku zakładamy, że podatek Belki płacisz raz, na końcu, od całego zysku, jak przy funduszu, który nie wypłaca dywidend. Zakładamy też, że przez 20 lat zostajesz w tym samym progu podatkowym.
 
 | Wariant | 3% rocznie | 6% rocznie |
 |---|---|---|
