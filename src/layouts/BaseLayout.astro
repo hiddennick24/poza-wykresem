@@ -1,6 +1,7 @@
 ---
 import { SITE_NAME, SITE_TAGLINE, SITE_DESCRIPTION, SITE_SLOGAN_ALT, navHref } from '../config/site';
 import { getArticles, visibleNav } from '../lib/articles';
+import { NARZEDZIA } from '../data/narzedzia';
 import { documentTitle, abs, DEFAULT_OG_IMAGE, DEFAULT_OG_IMAGE_ALT } from '../lib/seo';
 import { ADSENSE_CLIENT, reklamyWlaczone } from '../config/reklamy';
 // title = sam tytuł strony (bez nazwy serwisu — dopisuje się automatycznie, jeśli się zmieści).
@@ -48,7 +49,7 @@ import '../styles.css';
   <div class="topline"><span>NOTATKI Z RYNKU</span><span class="topline-right">{SITE_SLOGAN_ALT.toUpperCase()}</span></div>
   <header class="site-header wrap">
     <a class="brand" href="/" aria-label={`${SITE_NAME} — strona główna`}><span class="brand-mark">P<span>.</span></span><span class="brand-name">{brandFirst} <span>{brandRest.join(' ')}</span><small>PSYCHOLOGIA RYNKU</small></span></a>
-    <nav id="site-nav">{nav.map((item) => <a href={navHref(item)}>{item.label}</a>)}<a href="/narzedzia/">Narzędzia</a><a href="/slownik/">Słownik</a><a href="/o-projekcie/">O projekcie</a></nav>
+    <nav id="site-nav">{nav.map((item) => <a href={navHref(item)}>{item.label}</a>)}<div class="nav-drop"><a class="nav-drop-top" href="/narzedzia/">Narzędzia<span class="nav-drop-arrow" aria-hidden="true">▾</span></a><div class="nav-drop-menu">{NARZEDZIA.map((n) => <a href={`/narzedzia/${n.slug}/`}><b aria-hidden="true">{n.znak}</b><span>{n.nazwa}<small>{n.krotko}</small></span></a>)}<a class="nav-drop-all" href="/narzedzia/">Wszystkie narzędzia →</a></div></div><a href="/slownik/">Słownik</a><a href="/o-projekcie/">O projekcie</a></nav>
     <a class="header-cta" href="/#najnowsze">Czytaj świadomie <span>↗</span></a>
     <button class="menu-toggle" aria-label="Otwórz menu" aria-controls="site-nav" aria-expanded="false">☰</button>
   </header>
