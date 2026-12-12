@@ -20,3 +20,4 @@ Tylko zdjęcia z domeny publicznej lub CC0, przerobione skryptem skrypty/okladka
 | ike-czy-ikze-wyliczenie.jpg | Wikimedia Commons: „Fork in the road.jpg” | CC0 |
 | dlug-publiczny-polski-2026-progi.jpg | Wikimedia Commons: „Stacks of Coins.jpg” | CC0 |
 | etf-czy-fundusz-inwestycyjny-koszty.jpg | Wikimedia Commons: „Hourglass 1.jpg” | CC0 |
+| korelacja-bitcoina-z-nasdaq.jpg | Wikimedia Commons: „Laysan albatross courtship dance (6977068314).jpg” | domena publiczna |

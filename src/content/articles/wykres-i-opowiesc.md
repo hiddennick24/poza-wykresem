@@ -42,7 +42,7 @@ To nie odbiera rynkowi emocji. Pomaga jedynie nie mylić emocji z analizą.
 
 ## Czym jest narracja rynkowa?
 
-To popularna opowieść, która tłumaczy, dlaczego cena „musi” rosnąć albo spadać. Przykłady: „Bitcoin to cyfrowe złoto”, „AI zmieni wszystko”, „tym razem jest inaczej”. Narracja nie jest kłamstwem — to uproszczenie, które łatwo powtórzyć i trudno sprawdzić.
+To popularna opowieść, która tłumaczy, dlaczego cena „musi” rosnąć albo spadać. Przykłady: „[Bitcoin to cyfrowe złoto](/artykuly/korelacja-bitcoina-z-nasdaq/)”, „AI zmieni wszystko”, „tym razem jest inaczej”. Narracja nie jest kłamstwem — to uproszczenie, które łatwo powtórzyć i trudno sprawdzić.
 
 Noblista [Robert Shiller](https://doi.org/10.1257/aer.107.4.967) nazwał badanie takich opowieści ekonomią narracji. Jego zdaniem narracje rozchodzą się podobnie jak choroby zakaźne: szybko rosną, osiągają szczyt i wygasają — a po drodze zmieniają decyzje milionów ludzi.
 
