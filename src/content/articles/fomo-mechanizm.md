@@ -1,5 +1,6 @@
 ---
 title: "FOMO na rynku krypto: dlaczego kupujemy wtedy, gdy robi się najgłośniej?"
+seoTitle: "FOMO w krypto: dlaczego kupujemy, gdy jest najgłośniej?"
 description: "Mechanizm strachu przed przegapieniem okazji sprawia, że cudze zyski zaczynają wyglądać jak nasza strata. Zobacz, jak rozpoznać ten impuls."
 category: "Psychologia rynku"
 format: "analiza"

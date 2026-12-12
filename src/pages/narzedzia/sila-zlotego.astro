@@ -8,7 +8,7 @@ const rynek = await daneRynkowe();
 const usdDzis = rynek.usd[rynek.usd.length - 1][1];
 const eurDzis = rynek.eur[rynek.eur.length - 1][1];
 ---
-<BaseLayout title="Siła złotego: ile dolarów, euro i Bitcoina kupisz za swoją pensję" seoTitle="Siła złotego — pensja w dolarach, euro i Bitcoinie dziś i 5 lat temu" description={`Wpisz kwotę w złotych i zobacz, ile to dolarów, euro i Bitcoina dziś, rok temu i 5 lat temu. Kursy NBP, dziś: 1 USD = ${zl(usdDzis, 4)} zł.`} jsonLd={breadcrumbs([['Strona główna', '/'], ['Narzędzia', '/narzedzia/'], ['Siła złotego']], Astro.site)}>
+<BaseLayout title="Siła złotego: ile dolarów, euro i Bitcoina kupisz za swoją pensję" seoTitle="Siła złotego: pensja w dolarach, euro i Bitcoinie" description={`Wpisz kwotę w złotych i zobacz, ile to dolarów, euro i Bitcoina dziś, rok temu i 5 lat temu. Kursy NBP, dziś: 1 USD = ${zl(usdDzis, 4)} zł.`} jsonLd={breadcrumbs([['Strona główna', '/'], ['Narzędzia', '/narzedzia/'], ['Siła złotego']], Astro.site)}>
   <section class="tool-page wrap">
     <a class="back-link" href="/narzedzia/">← WSZYSTKIE NARZĘDZIA</a>
     <span class="eyebrow">NARZĘDZIE / KURSY NBP Z {dataPL(rynek.koniecNbp)}</span>

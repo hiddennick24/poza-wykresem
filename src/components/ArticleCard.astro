@@ -1,6 +1,7 @@
 ---
 import { getCategory } from '../config/site';
 import { readingTime } from '../lib/articles';
+import Okladka from './Okladka.astro';
 const { article, index = 0, as: Heading = 'h3' } = Astro.props;
 const { title, description, category, publishedAt, keyNumber, keyNumberLabel, cover, coverAlt } = article.data;
 const date = publishedAt.toLocaleDateString('pl-PL',{day:'2-digit',month:'long',year:'numeric'});
@@ -30,7 +31,7 @@ const gid = `g-${article.id}-${index}`;
 ---
 <a class={`article-card card-${index % 3}`} href={`/artykuly/${article.id}/`} data-c={cat.color}>
   <div class={`card-art card-chart-art${cover ? ' card-has-cover' : ''}`}>
-    {cover && <img class="cover-img" src={cover} alt={coverAlt ?? ''} decoding="async" width="1600" height="900" />}
+    {cover && <Okladka src={cover} alt={coverAlt ?? ''} lazy maly />}
     {!cover && <svg class="card-chart" viewBox="0 0 300 150" preserveAspectRatio="none" aria-hidden="true">
       <defs><linearGradient id={gid} x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color={kolor} stop-opacity=".22" /><stop offset="1" stop-color={kolor} stop-opacity="0" /></linearGradient></defs>
       <line class="chart-frame" x1="0" x2="300" y1="30" y2="30" /><line class="chart-frame" x1="0" x2="300" y1="120" y2="120" />

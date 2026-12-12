@@ -4,6 +4,8 @@ import ArticleCard from '../../components/ArticleCard.astro';
 import { CATEGORIES, SITE_NAME } from '../../config/site';
 import { getArticles, articlesInCategory } from '../../lib/articles';
 import { breadcrumbs } from '../../lib/seo';
+import WstepListy from '../../components/WstepListy.astro';
+import { WSTEPY_DZIALOW } from '../../data/wstepy';
 
 // Strony powstają tylko dla działów, w których są artykuły.
 export async function getStaticPaths() {
@@ -15,6 +17,7 @@ export async function getStaticPaths() {
 }
 
 const { cat, posts } = Astro.props;
+const w = WSTEPY_DZIALOW[cat.slug];
 ---
 
 <BaseLayout title={cat.name} jsonLd={breadcrumbs([['Strona główna','/'],[cat.name]], Astro.site)} description={cat.description}>
@@ -23,8 +26,10 @@ const { cat, posts } = Astro.props;
     <span class="eyebrow">ARCHIWUM / DZIAŁ</span>
     <h1>{cat.name}<em>.</em></h1>
     <p class="listing-intro">{cat.description}</p>
+    <WstepListy w={w} czesc="wstep" />
     <div class="article-grid">
       {posts.map((article, i) => <ArticleCard article={article} index={i} as="h2" />)}
     </div>
+    <WstepListy w={w} czesc="linki" />
   </section>
 </BaseLayout>

@@ -13,6 +13,8 @@ export type Haslo = {
   artykul?: [string, string]; // [adres, tytuł] naszego tekstu
   narzedzie?: [string, string];
   powiazane: string[]; // slugi innych haseł
+  liczby?: string; // przykład z prawdziwego badania, z liczbami
+  pytania?: [string, string][]; // najczęstsze pytania: [pytanie, odpowiedź]
 };
 
 export const SLOWNIK: Haslo[] = [
@@ -119,9 +121,15 @@ export const SLOWNIK: Haslo[] = [
     jak: 'Gdy obie nagrody są daleko w przyszłości, potrafimy cierpliwie wybrać większą. Gdy jedna z nich jest na wyciągnięcie ręki, cierpliwość znika. Dlatego planujemy rozsądnie, a w chwili decyzji wybieramy natychmiastową przyjemność.',
     rynek: 'Plan „odkładam co miesiąc i nie ruszam przez 10 lat” przegrywa z pokusą szybkiego zysku na dźwigni albo nowej monecie, która „może urosnąć 10x w tydzień”. Szybka nagroda wygrywa w głowie, nawet jeśli matematyka stoi po stronie cierpliwości.',
     obrona: 'Ustaw decyzje długoterminowe tak, żeby działały same — stałe zlecenie, automatyczny zakup, brak dostępu do aplikacji „na szybko”. Im mniej decyzji w chwili emocji, tym mniej okazji dla tej pułapki.',
-    zrodlo: 'David Laibson, „Golden Eggs and Hyperbolic Discounting”, The Quarterly Journal of Economics, 1997.',
+    zrodlo: 'David Laibson, „Golden Eggs and Hyperbolic Discounting”, The Quarterly Journal of Economics, 1997.; Richard Thaler, „Some Empirical Evidence on Dynamic Inconsistency”, Economics Letters, 1981.',
     narzedzie: ['/narzedzia/kalkulator-inflacji/', 'Kalkulator inflacji'],
+    artykul: ['/artykuly/ike-czy-ikze-wyliczenie/', 'IKE czy IKZE: policzyliśmy, ile zostaje po 20 latach przy progu 12% i 32%'],
     powiazane: ['fomo', 'efekt-status-quo', 'ksiegowosc-mentalna'],
+    liczby: 'W klasycznym badaniu Richarda Thalera z 1981 roku ludzie mówili, ile musieliby dostać później, żeby zrezygnować z 15 dolarów dziś. Typowe odpowiedzi: 20 dolarów za miesiąc, 50 dolarów za rok i 100 dolarów za 10 lat. Po przeliczeniu na roczną stopę wychodzi ok. 345% przy czekaniu miesiąc, ok. 120% przy roku i ok. 19% przy 10 latach. Im bliżej jest nagroda, tym drożej „kosztuje” nas czekanie. Zwykła matematyka odsetek liczy każdy rok tak samo, mózg nie.',
+    pytania: [
+      ['Czym to się różni od zwykłego dyskontowania?', 'Zwykłe dyskontowanie zakłada, że każdy rok czekania kosztuje tyle samo. Hiperboliczne oznacza, że najbardziej bolą pierwsze dni i tygodnie czekania, a różnica między 10. a 11. rokiem prawie nie ma znaczenia. Stąd zmiany zdania: plan na przyszłość jest cierpliwy, decyzja na dziś już nie.'],
+      ['Jak to dotyczy oszczędzania na emeryturę?', 'Korzyść z IKE czy IKZE przychodzi za kilkadziesiąt lat, a wydatek jest dziś. Dlatego tak wiele osób przesuwa decyzję o oszczędzaniu na „od przyszłego miesiąca”. Pomaga automatyczny przelew zaraz po wypłacie, zanim pojawi się pokusa.'],
+    ],
   },
   {
     slug: 'efekt-autorytetu',
@@ -157,6 +165,11 @@ export const SLOWNIK: Haslo[] = [
     zrodlo: 'Hersh Shefrin, Meir Statman, „The Disposition to Sell Winners Too Early and Ride Losers Too Long”, The Journal of Finance, 1985; Terrance Odean, „Are Investors Reluctant to Realize Their Losses?”, The Journal of Finance, 1998.',
     artykul: ['/artykuly/strata-i-duma/', 'Dlaczego tak trudno przyznać się do błędu, gdy inwestycja traci na wartości?'],
     powiazane: ['awersja-do-straty', 'efekt-utopionych-kosztow', 'efekt-zakotwiczenia'],
+    liczby: 'Terrance Odean przeanalizował 10 000 rachunków w amerykańskim domu maklerskim z lat 1987–1993. Inwestorzy realizowali ok. 14,8% dostępnych zysków, ale tylko ok. 9,8% dostępnych strat, czyli zyski sprzedawali mniej więcej półtora raza chętniej. Do tego akcje sprzedane z zyskiem w kolejnym roku radziły sobie średnio o ok. 3,4 punktu procentowego lepiej niż stratne akcje, które inwestorzy zatrzymali. Trzymanie stratnych pozycji „aż odrobią” kosztowało ich więc podwójnie.',
+    pytania: [
+      ['Czy efekt dyspozycji dotyczy też kryptowalut?', 'Tak, bo wynika z emocji, a nie z rodzaju aktywa: sprzedaż z zyskiem daje poczucie racji, a sprzedaż ze stratą zmusza do przyznania się do błędu. Przy dużej zmienności krypto stratne pozycje potrafią jednak spaść dużo głębiej niż akcje, więc czekanie „aż odrobi” może trwać latami.'],
+      ['Jak sprawdzić, czy mnie to dotyczy?', 'Przejrzyj historię sprzedaży z ostatniego roku. Policz, ile pozycji zamknąłeś z zyskiem, a ile ze stratą, i porównaj to z tym, co wciąż trzymasz. Jeśli sprzedawałeś prawie same zyskowne, a w portfelu zostały głównie stratne, to właśnie efekt dyspozycji.'],
+    ],
   },
   {
     slug: 'efekt-dunninga-krugera',
@@ -169,6 +182,11 @@ export const SLOWNIK: Haslo[] = [
     zrodlo: 'Justin Kruger, David Dunning, „Unskilled and Unaware of It”, Journal of Personality and Social Psychology, 1999.',
     artykul: ['/artykuly/dzwignia-w-krypto-lawina-spadkow/', 'Dźwignia w krypto: dlaczego pożyczone pieniądze zamieniają spadek w lawinę?'],
     powiazane: ['nadmierna-pewnosc-siebie', 'iluzja-kontroli', 'efekt-pieniedzy-kasyna'],
+    liczby: 'W pierwszym badaniu z 1999 roku studenci rozwiązywali testy, m.in. z logicznego myślenia i gramatyki, a potem oceniali, jak wypadli na tle innych. Osoby z najsłabszej ćwiartki wypadały średnio w okolicach 12. percentyla, ale same umieszczały się powyżej przeciętnej, w okolicach 60. percentyla. Przeszacowały się więc o kilkadziesiąt punktów. Najlepsi mieli odwrotny kłopot: lekko się niedoszacowali, bo zakładali, że innym zadanie poszło równie łatwo.',
+    pytania: [
+      ['Czy efekt Dunninga-Krugera naprawdę istnieje?', 'Kierunek się potwierdza: początkujący częściej przeceniają swoje umiejętności. Spór dotyczy skali. Część badaczy pokazała, że duży fragment efektu wyjaśnia statystyka: prawie wszyscy oceniamy się „trochę powyżej średniej”, a najsłabsi mają najwięcej miejsca na pomyłkę. Warto go więc traktować jako ostrzeżenie, a nie prawo natury.'],
+      ['Jak to wygląda u inwestorów?', 'Najgroźniejszy jest czas po pierwszych zyskach w okresie wzrostów. Rynek rośnie, więc trudno odróżnić umiejętności od szczęścia. Prosty test: porównaj swój wynik z tym, co dałoby samo trzymanie Bitcoina albo indeksu przez ten sam czas.'],
+    ],
   },
   {
     slug: 'efekt-halo',
@@ -343,8 +361,13 @@ export const SLOWNIK: Haslo[] = [
     jak: 'Richard Thaler opisał, jak ludzie przypisują pieniądze do kategorii: na rachunki, na przyjemności, „z premii”, „z zysku”. Każda szufladka ma własne zasady. Przez to ta sama kwota może być wydana rozsądnie albo lekkomyślnie — zależnie od tego, z której szuflady pochodzi.',
     rynek: 'Ktoś ma kredyt na 9%, a jednocześnie „pieniądze na krypto”, którymi gra ryzykownie, bo to „osobna kieszeń”. Inny trzyma stratną pozycję, bo w jego głowie to osobne konto, które „musi wyjść na zero”.',
     obrona: 'Patrz na majątek jako całość: wszystkie konta, długi i inwestycje razem. Zadaj pytanie: gdybym miał te pieniądze w jednym miejscu, jak bym je ułożył?',
-    zrodlo: 'Richard H. Thaler, „Mental Accounting and Consumer Choice”, Marketing Science, 1985.',
+    zrodlo: 'Richard H. Thaler, „Mental Accounting and Consumer Choice”, Marketing Science, 1985.; Amos Tversky, Daniel Kahneman, „The Framing of Decisions and the Psychology of Choice”, Science, 1981.',
     powiazane: ['efekt-pieniedzy-kasyna', 'iluzja-pieniadza', 'efekt-ramowania'],
+    liczby: 'Daniel Kahneman i Amos Tversky zadali ludziom dwa pytania. Pierwsze: idziesz do teatru i przy kasie okazuje się, że zgubiłeś banknot wart tyle, co bilet. Czy kupisz bilet? Tak odpowiedziało 88% osób. Drugie: kupiłeś bilet wcześniej i go zgubiłeś. Czy kupisz nowy? Tak odpowiedziało tylko 46%. Strata jest identyczna, ale w drugim przypadku „konto na teatr” jest już wydane, więc nowy bilet wydaje się kosztować podwójnie.',
+    pytania: [
+      ['Czy księgowość mentalna zawsze szkodzi?', 'Nie. Osobne konto na czarną godzinę albo na wakacje pomaga trzymać się planu. Kłopot zaczyna się wtedy, gdy przez „szufladki” płacisz więcej: trzymasz oszczędności na niskim oprocentowaniu, a jednocześnie spłacasz drogi kredyt, albo ryzykujesz „pieniędzmi z zysku”, bo wydają się mniej prawdziwe.'],
+      ['Co to są „pieniądze z zysku”?', 'To szufladka, do której trafiają pieniądze zarobione na rynku. Wiele osób ryzykuje nimi śmielej niż wpłaconym kapitałem, choć to te same złotówki. Ten mechanizm ma własną nazwę: efekt pieniędzy kasyna.'],
+    ],
   },
   {
     slug: 'nadmierna-pewnosc-siebie',

@@ -1,5 +1,6 @@
 ---
 title: "Wykres pokazuje cenę. Narracja mówi ludziom, co mają o niej myśleć"
+seoTitle: "Wykres pokazuje cenę, narracja mówi, co o niej myśleć"
 description: "Dlaczego historie o rewolucji, adopcji i łatwym bogactwie potrafią wpływać na nastroje równie mocno jak same dane rynkowe."
 category: "Perspektywa i felietony"
 format: "felieton"
