@@ -21,3 +21,4 @@ Tylko zdjęcia z domeny publicznej lub CC0, przerobione skryptem skrypty/okladka
 | dlug-publiczny-polski-2026-progi.jpg | Wikimedia Commons: „Stacks of Coins.jpg” | CC0 |
 | etf-czy-fundusz-inwestycyjny-koszty.jpg | Wikimedia Commons: „Hourglass 1.jpg” | CC0 |
 | korelacja-bitcoina-z-nasdaq.jpg | Wikimedia Commons: „Laysan albatross courtship dance (6977068314).jpg” | domena publiczna |
+| etf-na-bitcoina-co-zmienil.jpg | Wikimedia Commons: „Floor of the Stock Exchange - DPLA - 63920b71a4803d6682d39e4acbfe5284.jpg” | domena publiczna |

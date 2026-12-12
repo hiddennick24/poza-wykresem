@@ -30,7 +30,7 @@ Dźwignia w krypto, czyli inwestowanie za pożyczone pieniądze, sprawia, że sp
 
 ## Co się wydarzyło na rynku Bitcoina na początku grudnia?
 
-W piątek 4 grudnia 2026 roku Bitcoin, według serwisu CoinDesk, po raz pierwszy od 2024 roku spadł poniżej 46 tys. dolarów i tracił około 13 proc. w ciągu doby. Serwis zauważył, że kurs oddał wszystkie wzrosty od startu amerykańskich funduszy ETF na Bitcoina w styczniu 2024 roku.
+W piątek 4 grudnia 2026 roku Bitcoin, według serwisu CoinDesk, po raz pierwszy od 2024 roku spadł poniżej 46 tys. dolarów i tracił około 13 proc. w ciągu doby. Serwis zauważył, że kurs oddał wszystkie wzrosty od startu amerykańskich [funduszy ETF na Bitcoina](/artykuly/etf-na-bitcoina-co-zmienil/) w styczniu 2024 roku.
 
 Późnym wieczorem tego samego dnia czasu amerykańskiego (w Polsce była już noc z 4 na 5 grudnia) przyszła druga fala. Jak opisał [CoinDesk](https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed), cena zjechała z okolic 47,5 tys. do poniżej 42 tys. dolarów w mniej więcej pół godziny, a najniżej dotknęła około 41,7 tys. Potem odbiła w okolice 44,6 tys., wciąż o około 16,5 proc. niżej niż dobę wcześniej. Według stanu na 4 grudnia 2026 popularny [indeks strachu i chciwości](/narzedzia/indeks-strachu-i-chciwosci/) spadł do 8 w skali 0–100, czyli do poziomu „skrajnego strachu”.
 
