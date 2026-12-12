@@ -1,0 +1,17 @@
+---
+// Wstęp na stronie tematu albo działu (src/data/wstepy.ts) i linki do słownika i narzędzi.
+import type { Wstep } from '../data/wstepy';
+import { hasloPoSlugu } from '../data/slownik';
+import { NARZEDZIA } from '../data/narzedzia';
+interface Props { w?: Wstep; czesc: 'wstep' | 'linki' }
+const { w, czesc } = Astro.props;
+const hasla = (w?.slownik ?? []).map(hasloPoSlugu).filter((h) => !!h);
+const narz = (w?.narzedzia ?? []).map((s) => NARZEDZIA.find((n) => n.slug === s)).filter((n) => !!n);
+---
+{w && czesc === 'wstep' && <div class="listing-wstep">{w.wstep.map((p) => <p>{p}</p>)}</div>}
+{w && czesc === 'linki' && (hasla.length > 0 || narz.length > 0) && (
+  <div class="listing-linki">
+    {hasla.length > 0 && <div><span class="eyebrow">POJĘCIA ZE SŁOWNIKA</span><div class="tag-list">{hasla.map((h) => <a href={`/slownik/${h!.slug}/`}>{h!.nazwa}</a>)}</div></div>}
+    {narz.length > 0 && <div><span class="eyebrow">SPRAWDŹ NA SWOICH LICZBACH</span><div class="tag-list">{narz.map((n) => <a href={`/narzedzia/${n!.slug}/`}>{n!.nazwa}</a>)}</div></div>}
+  </div>
+)}

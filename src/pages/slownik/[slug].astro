@@ -15,6 +15,18 @@ const poprz = posortowane[(i - 1 + posortowane.length) % posortowane.length];
 const nast = posortowane[(i + 1) % posortowane.length];
 const powiazane = h.powiazane.map(hasloPoSlugu).filter((x): x is Haslo => !!x);
 const opis = h.krotko.length > 150 ? h.krotko.slice(0, h.krotko.lastIndexOf(' ', 147)) + '…' : h.krotko;
+// Tytuł dla Google: najdłuższa wersja, która mieści się w 60 znakach (dłuższe Google obcina).
+const seoTytul = [
+  `${h.nazwa} (${h.ang}) — co to jest? Przykład z rynku`,
+  `${h.nazwa} (${h.ang}): co to jest?`,
+  `${h.nazwa}: co to jest? Przykład z rynku`,
+  `${h.nazwa}: co to jest?`,
+].find((t) => t.length <= 60) ?? h.nazwa;
+// Opis dla Google: maks. 155 znaków, żeby nie był ucięty w połowie zdania.
+const DOPISEK = ' Przykład z rynku i źródło naukowe.';
+const opisSeo = h.krotko.length + DOPISEK.length <= 155 ? h.krotko + DOPISEK
+  : h.krotko.length <= 155 ? h.krotko
+  : h.krotko.slice(0, h.krotko.lastIndexOf(' ', 152)).replace(/[,;:—–-]$/, '') + '…';
 const termin = {
   '@context': 'https://schema.org',
   '@type': 'DefinedTerm',
@@ -25,7 +37,7 @@ const termin = {
   inDefinedTermSet: abs('/slownik/', Astro.site),
 };
 ---
-<BaseLayout title={`${h.nazwa}: co to jest i jak działa na rynku?`} seoTitle={`${h.nazwa} (${h.ang}) — co to jest? Przykład z rynku`} description={`${opis} Przykład z rynku, jak to u siebie złapać i źródło naukowe.`} jsonLd={[breadcrumbs([['Strona główna', '/'], ['Słownik błędów poznawczych', '/slownik/'], [h.nazwa]], Astro.site), termin]}>
+<BaseLayout title={`${h.nazwa}: co to jest i jak działa na rynku?`} seoTitle={seoTytul} description={opisSeo} jsonLd={[breadcrumbs([['Strona główna', '/'], ['Słownik błędów poznawczych', '/slownik/'], [h.nazwa]], Astro.site), termin]}>
   <article class="tool-page wrap sl sl-entry">
     <a class="back-link" href="/slownik/">← SŁOWNIK BŁĘDÓW POZNAWCZYCH</a>
     <span class="eyebrow">SŁOWNIK / BŁĄD POZNAWCZY · ANG. {h.ang.toUpperCase()}</span>
@@ -37,10 +49,12 @@ const termin = {
       <p>{h.jak}</p>
       <h2>Jak {nazwaM} wygląda na rynku?</h2>
       <p>{h.rynek}</p>
+      {h.liczby && <><h2>Przykład w liczbach</h2><p>{h.liczby}</p></>}
       <h2>Jak złapać to u siebie?</h2>
       <p>{h.obrona}</p>
       <h2>Skąd to wiemy?</h2>
       <p class="sl-zrodlo">{h.zrodlo}</p>
+      {h.pytania && h.pytania.length > 0 && <><h2>Najczęstsze pytania</h2>{h.pytania.map(([q, a]) => <><h3>{q}</h3><p>{a}</p></>)}</>}
 
       {(h.artykul || h.narzedzie) && (
         <div class="sl-dalej">

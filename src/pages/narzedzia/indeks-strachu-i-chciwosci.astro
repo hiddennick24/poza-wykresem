@@ -43,7 +43,7 @@ const data = koniec.toISOString().slice(0, 10).split('-').reverse().join('.');
 const tytul = `Indeks strachu i chciwości dziś: ${dzis}/100 (${nazwaStrefy[strefaDzis].toLowerCase()})`;
 const opis = `Indeks strachu i chciwości dla Bitcoina na dziś (${data}): ${dzis}/100. Historia od 2018 r. i to, co działo się z ceną BTC 30 i 90 dni po podobnych odczytach.`;
 ---
-<BaseLayout title={tytul} seoTitle={`Indeks strachu i chciwości dziś — Bitcoin, aktualny odczyt i historia`} description={opis} jsonLd={breadcrumbs([['Strona główna', '/'], ['Narzędzia', '/narzedzia/'], ['Indeks strachu i chciwości']], Astro.site)}>
+<BaseLayout title={tytul} seoTitle={`Indeks strachu i chciwości dziś: Bitcoin, odczyt i historia`} description={opis} jsonLd={breadcrumbs([['Strona główna', '/'], ['Narzędzia', '/narzedzia/'], ['Indeks strachu i chciwości']], Astro.site)}>
   <section class="tool-page wrap">
     <a class="back-link" href="/narzedzia/">← WSZYSTKIE NARZĘDZIA</a>
     <span class="eyebrow">NARZĘDZIE / AKTUALIZACJA: {data}</span>

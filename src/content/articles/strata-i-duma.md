@@ -1,5 +1,6 @@
 ---
 title: "Dlaczego tak trudno przyznać się do błędu, gdy inwestycja traci na wartości?"
+seoTitle: "Dlaczego trudno przyznać się do błędu w inwestowaniu?"
 description: "Awersja do straty, efekt utopionych kosztów i potrzeba obrony własnego ego mogą utrudniać racjonalną ocenę pozycji."
 category: "Psychologia rynku"
 format: "analiza"

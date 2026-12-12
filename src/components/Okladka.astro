@@ -1,0 +1,16 @@
+---
+// Okładka artykułu: lekki WebP (gdy istnieje w public/okladki), JPG jako zapas.
+// lazy = ładuj dopiero przy przewijaniu (kafelki niżej na stronie).
+// maly = kafelek: przeglądarka weźmie wersję 640 px, gdy wystarczy.
+import { existsSync } from 'node:fs';
+interface Props { src: string; alt?: string; lazy?: boolean; maly?: boolean }
+const { src, alt = '', lazy = false, maly = false } = Astro.props;
+const baza = src.replace(/\.jpe?g$/i, '');
+const jestWebp = baza !== src && existsSync(`public${baza}.webp`);
+const jestMaly = jestWebp && existsSync(`public${baza}-640.webp`);
+const srcset = jestMaly ? `${baza}-640.webp 640w, ${baza}.webp 1600w` : `${baza}.webp`;
+const sizes = maly ? '(max-width: 900px) 100vw, 380px' : '(max-width: 900px) 100vw, 900px';
+---
+{jestWebp
+  ? <picture><source type="image/webp" srcset={srcset} sizes={jestMaly ? sizes : undefined} /><img class="cover-img" src={src} alt={alt} width="1600" height="900" decoding="async" loading={lazy ? 'lazy' : undefined} /></picture>
+  : <img class="cover-img" src={src} alt={alt} width="1600" height="900" decoding="async" loading={lazy ? 'lazy' : undefined} />}
