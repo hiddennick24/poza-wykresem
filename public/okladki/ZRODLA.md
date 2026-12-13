@@ -23,3 +23,4 @@ Tylko zdjęcia z domeny publicznej lub CC0, przerobione skryptem skrypty/okladka
 | korelacja-bitcoina-z-nasdaq.jpg | Wikimedia Commons: „Laysan albatross courtship dance (6977068314).jpg” | domena publiczna |
 | etf-na-bitcoina-co-zmienil.jpg | Wikimedia Commons: „Floor of the Stock Exchange - DPLA - 63920b71a4803d6682d39e4acbfe5284.jpg” | domena publiczna |
 | etf-z-dzwignia-bitcoin-erozja.jpg | Wikimedia Commons: „1968 wereldrecord wippen bij speeltuin Haarlem-Oost.jpg” | CC0 |
+| jak-kupic-bitcoina-bezpiecznie.jpg | Wikimedia Commons: „Safe deposit vault 1908.jpg” | domena publiczna |

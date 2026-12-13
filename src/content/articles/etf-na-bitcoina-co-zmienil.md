@@ -104,7 +104,7 @@ Nie. Masz jednostki funduszu, które śledzą cenę, ale nie możesz wypłacić 
 
 ### Czy ETF na Bitcoina jest bezpieczniejszy niż giełda kryptowalut?
 
-Chroni przed innymi ryzykami, nie przed spadkiem ceny. Fundusz jest nadzorowany jak inne fundusze, więc znika np. ryzyko zgubienia kluczy. Przed bessą nie chroni wcale, co dobrze widać na tle tego, jak [dźwignia w krypto](/artykuly/dzwignia-w-krypto-lawina-spadkow/) przyspieszyła spadki w grudniu 2026 roku.
+Chroni przed innymi ryzykami, nie przed spadkiem ceny. Fundusz jest nadzorowany jak inne fundusze, więc znika np. [ryzyko zgubienia kluczy](/artykuly/jak-kupic-bitcoina-bezpiecznie/). Przed bessą nie chroni wcale, co dobrze widać na tle tego, jak [dźwignia w krypto](/artykuly/dzwignia-w-krypto-lawina-spadkow/) przyspieszyła spadki w grudniu 2026 roku.
 
 ## Źródła
 
