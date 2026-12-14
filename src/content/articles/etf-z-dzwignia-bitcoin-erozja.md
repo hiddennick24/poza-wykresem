@@ -86,7 +86,7 @@ Drugi powód to chęć odrobienia strat. Kto stracił na spadku, szuka narzędzi
 
 ## Nasze zdanie
 
-ETF z dźwignią to narzędzie do zakładu na krótki, równy ruch, a nie sposób na „więcej Bitcoina”. Nasze wyliczenie pokazuje, że przy zmienności Bitcoina kosztem nie jest głównie opłata funduszu, tylko sama huśtawka kursu: prawie trzy lata praktycznie bez zmiany ceny wystarczyły, żeby teoretyczny fundusz 3x stracił 86,6%. Uważamy, że pojawienie się funduszu 3x na Bitcoina w samym środku bessy więcej mówi o apetycie na szybkie odbicie niż o dojrzałości rynku.
+ETF z dźwignią to [narzędzie do zakładu](/artykuly/czy-inwestowanie-to-hazard/) na krótki, równy ruch, a nie sposób na „więcej Bitcoina”. Nasze wyliczenie pokazuje, że przy zmienności Bitcoina kosztem nie jest głównie opłata funduszu, tylko sama huśtawka kursu: prawie trzy lata praktycznie bez zmiany ceny wystarczyły, żeby teoretyczny fundusz 3x stracił 86,6%. Uważamy, że pojawienie się funduszu 3x na Bitcoina w samym środku bessy więcej mówi o apetycie na szybkie odbicie niż o dojrzałości rynku.
 
 ## Najczęstsze pytania
 
