@@ -31,7 +31,7 @@ Nasza teza: marża to nie jest twój realny zysk, tylko górna granica tego zysk
 
 ## Obligacje indeksowane inflacją: jak działa ich oprocentowanie?
 
-Przez pierwszy rok dostajesz stałą stopę ogłoszoną w dniu zakupu. Od drugiego roku oprocentowanie na cały kolejny rok to suma marży i inflacji z GUS. Marża jest stała przez całe życie obligacji, a inflacja zmienia się co roku.
+Przez pierwszy rok dostajesz stałą stopę ogłoszoną w dniu zakupu. Od drugiego roku oprocentowanie na cały kolejny rok to suma marży i [inflacji z GUS](/artykuly/inflacja-bazowa-a-cpi-rpp/). Marża jest stała przez całe życie obligacji, a inflacja zmienia się co roku.
 
 Ministerstwo Finansów w [opisie bieżącej oferty](https://www.gov.pl/web/finanse/biezaca-oferta2) podaje, że chodzi o inflację za 12 miesięcy, ogłaszaną przez prezesa GUS w miesiącu poprzedzającym pierwszy miesiąc danego okresu odsetkowego. W praktyce to wskaźnik sprzed około dwóch miesięcy. Okres odsetkowy, który zaczyna się w grudniu 2026 roku, dostaje inflację za październik, a ta według [GUS](https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/) wyniosła 3,5% rok do roku. Dla EDO z marżą 2,00% daje to 5,50% na kolejny rok.
 

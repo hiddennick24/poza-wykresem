@@ -25,3 +25,4 @@ Tylko zdjęcia z domeny publicznej lub CC0, przerobione skryptem skrypty/okladka
 | etf-z-dzwignia-bitcoin-erozja.jpg | Wikimedia Commons: „1968 wereldrecord wippen bij speeltuin Haarlem-Oost.jpg” | CC0 |
 | jak-kupic-bitcoina-bezpiecznie.jpg | Wikimedia Commons: „Safe deposit vault 1908.jpg” | domena publiczna |
 | czy-inwestowanie-to-hazard.jpg | Wikimedia Commons: „Roulette-Tisch.jpg” | domena publiczna |
+| inflacja-bazowa-a-cpi-rpp.jpg | Wikimedia Commons: „1920 Grocery Store.jpg” | domena publiczna |
