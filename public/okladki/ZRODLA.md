@@ -26,3 +26,4 @@ Tylko zdjęcia z domeny publicznej lub CC0, przerobione skryptem skrypty/okladka
 | jak-kupic-bitcoina-bezpiecznie.jpg | Wikimedia Commons: „Safe deposit vault 1908.jpg” | domena publiczna |
 | czy-inwestowanie-to-hazard.jpg | Wikimedia Commons: „Roulette-Tisch.jpg” | domena publiczna |
 | inflacja-bazowa-a-cpi-rpp.jpg | Wikimedia Commons: „1920 Grocery Store.jpg” | domena publiczna |
+| sezonowosc-bitcoina-miesiace.jpg | Wikimedia Commons: „Calendar of Wurmprecht, February and March.jpg” | domena publiczna |

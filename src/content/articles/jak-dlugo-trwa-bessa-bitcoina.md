@@ -95,7 +95,7 @@ Czerwone flagi: pieniądze potrzebne w ciągu roku albo dwóch, inwestycja za po
 
 ## Nasze zdanie
 
-Bessę na Bitcoinie mierzy się w dniach, nie w procentach, i to czas łamie ludzi częściej niż głębokość spadku. Dane z trzech cykli pokazują, że najdłuższa część bessy to cierpliwy powrót, a nie dramatyczny spadek, o którym mówią nagłówki. Obecny spadek już teraz trwa od szczytu dłużej niż poprzednie, więc wcześniejsze doświadczenia słabo nadają się na kalendarz. Lepiej używać ich jako miary własnej odporności niż jako prognozy.
+Bessę na Bitcoinie mierzy się w dniach, nie w procentach, i to czas łamie ludzi częściej niż głębokość spadku. Dane z trzech cykli pokazują, że najdłuższa część bessy to cierpliwy powrót, a nie dramatyczny spadek, o którym mówią nagłówki. Obecny spadek już teraz trwa od szczytu dłużej niż poprzednie, więc wcześniejsze doświadczenia słabo nadają się na [kalendarz](/artykuly/sezonowosc-bitcoina-miesiace/). Lepiej używać ich jako miary własnej odporności niż jako prognozy.
 
 ## Najczęstsze pytania
 
