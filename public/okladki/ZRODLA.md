@@ -27,3 +27,4 @@ Tylko zdjęcia z domeny publicznej lub CC0, przerobione skryptem skrypty/okladka
 | czy-inwestowanie-to-hazard.jpg | Wikimedia Commons: „Roulette-Tisch.jpg” | domena publiczna |
 | inflacja-bazowa-a-cpi-rpp.jpg | Wikimedia Commons: „1920 Grocery Store.jpg” | domena publiczna |
 | sezonowosc-bitcoina-miesiace.jpg | Wikimedia Commons: „Calendar of Wurmprecht, February and March.jpg” | domena publiczna |
+| kapitulacja-na-rynku-bitcoina.jpg | Wikimedia Commons: „The Great Financial Panic - View in Broad St., near the Stock Exchange, on Saturaday noon, Sept. 20th, after the closing of the Exchange doors LCCN2004678736.tif” | domena publiczna |

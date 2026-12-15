@@ -91,7 +91,7 @@ Pytania, które warto sobie zadać:
 - **Czy twoim punktem odniesienia jest szczyt?** Jeśli myślisz „wrócę, jak będzie 120 tys.”, to działa efekt opisany w tekście o [zakotwiczeniu na cenie Bitcoina](/artykuly/efekt-zakotwiczenia-cena-bitcoina/). Stara cena nie jest obietnicą.
 - **Czy masz plan na drugie uderzenie?** Odbicie w środku bessy, jak to z lata 2026 roku, potrafi uśpić czujność tuż przed kolejną falą spadków.
 
-Czerwone flagi: pieniądze potrzebne w ciągu roku albo dwóch, inwestycja za pożyczone środki i przekonanie, że skrajny strach na wykresie oznacza, że „już nie może być gorzej”.
+Czerwone flagi: pieniądze potrzebne w ciągu roku albo dwóch, inwestycja za pożyczone środki i przekonanie, że [skrajny strach na wykresie](/artykuly/kapitulacja-na-rynku-bitcoina/) oznacza, że „już nie może być gorzej”.
 
 ## Nasze zdanie
 
