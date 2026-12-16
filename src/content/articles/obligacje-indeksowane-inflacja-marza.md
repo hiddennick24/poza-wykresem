@@ -91,7 +91,7 @@ Przy obecnej inflacji (3,1% w listopadzie 2026 roku według [szybkiego szacunku 
 
 ## Czym różnią się COI, EDO, ROS i ROD w praktyce?
 
-Różnią się trzema rzeczami: czasem, marżą i tym, co dzieje się z odsetkami. COI wypłacają odsetki co roku, więc dostajesz gotówkę, ale podatek płacisz co roku. EDO, ROS i ROD dopisują odsetki do kapitału, więc procent składany działa na kwocie brutto, a podatek przychodzi raz, na końcu.
+Różnią się trzema rzeczami: czasem, marżą i tym, co dzieje się z odsetkami. COI wypłacają odsetki co roku, więc dostajesz gotówkę, ale podatek płacisz co roku. EDO, ROS i ROD dopisują odsetki do kapitału, więc [procent składany](/artykuly/ile-urosna-oszczednosci-przez-20-lat/) działa na kwocie brutto, a podatek przychodzi raz, na końcu.
 
 Ta różnica wygląda na techniczną, ale w liczbach jest widoczna. W naszych scenariuszach 10-letnie EDO dają realnie więcej niż COI: przy inflacji 2,5–3,5% o około 0,4–0,6 punktu procentowego rocznie, a im wyższa inflacja, tym przewaga większa (przy 8% ponad 1 punkt). Mniej więcej dwie trzecie tej przewagi to wyższa marża (2,00% zamiast 1,50%), a resztę daje odroczony podatek. Ceną jest czas: EDO trzeba trzymać 10 lat, żeby ten efekt zadziałał w pełni.
 
