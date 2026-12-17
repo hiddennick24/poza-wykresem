@@ -30,3 +30,4 @@ Tylko zdjęcia z domeny publicznej lub CC0, przerobione skryptem skrypty/okladka
 | kapitulacja-na-rynku-bitcoina.jpg | Wikimedia Commons: „The Great Financial Panic - View in Broad St., near the Stock Exchange, on Saturaday noon, Sept. 20th, after the closing of the Exchange doors LCCN2004678736.tif” | domena publiczna |
 | dlaczego-nbp-kupuje-zloto.jpg | Wikimedia Commons: „Gold bullion bars.jpg” | CC0 |
 | ile-urosna-oszczednosci-przez-20-lat.jpg | Wikimedia Commons: „Lucklum hoard, jar with 120 coins, c. 1240 AD, earthenware and silver - Braunschweigisches Landesmuseum - DSC04589.JPG” | domena publiczna |
+| ile-big-tech-wydaje-na-ai.jpg | Wikimedia Commons: „Computer Room-Christopher Kraft's personal copies - NARA - 278195.tif” | domena publiczna |

@@ -83,7 +83,7 @@ Dla rynku oznacza to, że sam fakt „pobicia” niewiele mówi. Gdy spółka re
 
 ## Co wyniki Broadcom mówią o narracji wokół AI?
 
-Raport wzmacnia opowieść, że wielkie firmy technologiczne nie zwalniają z wydatkami na AI. Według zestawienia Nasdaq zarząd Broadcom zapowiadał, że przychody z chipów AI mają rosnąć mniej więcej dwukrotnie co rok, z około 58 mld dolarów w roku 2026 do około 230 mld dolarów w roku 2028. To prognoza spółki, nie fakt, i będzie zależeć od budżetów kilku klientów.
+Raport wzmacnia opowieść, że wielkie firmy technologiczne nie zwalniają z [wydatkami na AI](/artykuly/ile-big-tech-wydaje-na-ai/). Według zestawienia Nasdaq zarząd Broadcom zapowiadał, że przychody z chipów AI mają rosnąć mniej więcej dwukrotnie co rok, z około 58 mld dolarów w roku 2026 do około 230 mld dolarów w roku 2028. To prognoza spółki, nie fakt, i będzie zależeć od budżetów kilku klientów.
 
 Ten sam boom widzieliśmy z drugiej strony przy [kopalniach bitcoina, które przechodzą na AI](/artykuly/kopalnie-bitcoina-przechodza-na-ai/): prąd i hale, które wcześniej zarabiały na kopaniu, dziś są warte więcej jako centra danych. Broadcom jest po stronie, która na tych wydatkach zarabia.
 
