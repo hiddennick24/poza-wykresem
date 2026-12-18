@@ -38,7 +38,7 @@ Bezpieczny zakup to siedem kroków, z których tylko dwa (czwarty i piąty) doty
 3. **Sprawdź listę ostrzeżeń KNF.** To osobna lista firm, wobec których Komisja zawiadomiła prokuraturę. Brak na niej nie dowodzi, że firma jest w porządku, ale obecność na niej kończy temat.
 4. **Załóż konto i przejdź weryfikację tożsamości.** Legalny pośrednik zawsze o nią poprosi. Kto obiecuje zakup „bez weryfikacji” za duże kwoty, ten zwykle nie ma licencji.
 5. **Policz pełny koszt i złóż zlecenie.** Prowizja to tylko część. Druga część to spread, czyli różnica między ceną kupna a ceną sprzedaży. Wyliczenie poniżej.
-6. **Zdecyduj o przechowywaniu.** Bitcoiny na koncie u pośrednika to w praktyce jego obietnica oddania ci monet. Przeniesienie ich do własnego portfela, którego klucze masz tylko ty, usuwa ryzyko pośrednika, ale dokłada ryzyko twojego błędu (zgubione hasło odzyskiwania to zgubione monety).
+6. **Zdecyduj o przechowywaniu.** Bitcoiny na koncie u pośrednika to w praktyce jego obietnica oddania ci monet. Przeniesienie ich do [własnego portfela](/artykuly/zimny-portfel-kryptowalut/), którego klucze masz tylko ty, usuwa ryzyko pośrednika, ale dokłada ryzyko twojego błędu (zgubione hasło odzyskiwania to zgubione monety).
 7. **Zapisz zakup dla urzędu skarbowego.** Sam zakup bez sprzedaży też wykazujesz w PIT-38, inaczej koszt nie przejdzie na kolejne lata. Opisaliśmy to w tekście o [podatku od kryptowalut](/artykuly/podatek-od-kryptowalut-pit-38/).
 
 Jeśli nie chcesz w ogóle trzymać monet, istnieje też droga przez fundusz notowany na giełdzie. Jak działa i co zmienił na rynku, pokazaliśmy w analizie [ETF na Bitcoina](/artykuly/etf-na-bitcoina-co-zmienil/).

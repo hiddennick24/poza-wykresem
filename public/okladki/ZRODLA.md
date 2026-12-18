@@ -33,3 +33,4 @@ Tylko zdjęcia z domeny publicznej lub CC0, przerobione skryptem skrypty/okladka
 | ile-big-tech-wydaje-na-ai.jpg | Wikimedia Commons: „Computer Room-Christopher Kraft's personal copies - NARA - 278195.tif” | domena publiczna |
 | czy-stablecoin-moze-stracic-powiazanie.jpg | Wikimedia Commons: „Crowds gathering outside New York Stock Exchange (3).jpg” | domena publiczna |
 | oki-czy-zwykly-rachunek-maklerski.jpg | Wikimedia Commons: „David Teniers - A tax collector writing; and A woman counting money 2017 CKS 13674 0117 035020.jpg” | domena publiczna |
+| zimny-portfel-kryptowalut.jpg | Wikimedia Commons: „Bowery Savings Bank Architecture and Building 1923 p 331 (vault door).jpg” | domena publiczna |
