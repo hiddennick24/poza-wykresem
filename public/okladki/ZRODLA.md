@@ -32,3 +32,4 @@ Tylko zdjęcia z domeny publicznej lub CC0, przerobione skryptem skrypty/okladka
 | ile-urosna-oszczednosci-przez-20-lat.jpg | Wikimedia Commons: „Lucklum hoard, jar with 120 coins, c. 1240 AD, earthenware and silver - Braunschweigisches Landesmuseum - DSC04589.JPG” | domena publiczna |
 | ile-big-tech-wydaje-na-ai.jpg | Wikimedia Commons: „Computer Room-Christopher Kraft's personal copies - NARA - 278195.tif” | domena publiczna |
 | czy-stablecoin-moze-stracic-powiazanie.jpg | Wikimedia Commons: „Crowds gathering outside New York Stock Exchange (3).jpg” | domena publiczna |
+| oki-czy-zwykly-rachunek-maklerski.jpg | Wikimedia Commons: „David Teniers - A tax collector writing; and A woman counting money 2017 CKS 13674 0117 035020.jpg” | domena publiczna |

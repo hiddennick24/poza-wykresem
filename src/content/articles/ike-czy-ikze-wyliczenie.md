@@ -27,7 +27,7 @@ Nasza teza: IKZE nie jest prezentem od państwa, tylko odroczeniem podatku. Pań
 
 - Limity na 2027 rok: 30 099 zł na IKE i 12 039,60 zł na IKZE (18 059,40 zł dla osób prowadzących działalność). Tyle podają obwieszczenia ministra w Monitorze Polskim.
 - 20 lat wpłat po 10 000 zł przy 6% rocznie: IKE daje około 389 900 zł, IKZE ze zwrotem podatku inwestowanym w progu 32% około 468 600 zł, a w progu 12% około 395 100 zł.
-- Jeśli zwrot podatku z IKZE wydajesz, w wieku 65 lat masz o około 10% mniej niż na IKE i nawet mniej niż na zwykłym rachunku z podatkiem Belki.
+- Jeśli zwrot podatku z IKZE wydajesz, w wieku 65 lat masz o około 10% mniej niż na IKE i nawet mniej niż na [zwykłym rachunku z podatkiem Belki](/artykuly/oki-czy-zwykly-rachunek-maklerski/).
 
 ## Czym różnią się IKE i IKZE w podatkach, limitach i wypłacie?
 
