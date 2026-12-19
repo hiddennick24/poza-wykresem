@@ -35,3 +35,4 @@ Tylko zdjęcia z domeny publicznej lub CC0, przerobione skryptem skrypty/okladka
 | oki-czy-zwykly-rachunek-maklerski.jpg | Wikimedia Commons: „David Teniers - A tax collector writing; and A woman counting money 2017 CKS 13674 0117 035020.jpg” | domena publiczna |
 | zimny-portfel-kryptowalut.jpg | Wikimedia Commons: „Bowery Savings Bank Architecture and Building 1923 p 331 (vault door).jpg” | domena publiczna |
 | podwyzka-stop-w-japonii-a-bitcoin.jpg | Wikimedia Commons: „Illuminated buildings and Tokyo Tower at night - Cityscape in Minato-ku, Tokyo (2017-03 by Walkerssk @Pixabay 2138168).jpg” | CC0 |
+| ile-zabiera-podatek-belki.jpg | Wikimedia Commons: „Reymerswaele Two tax collectors (detail) 01.jpg” | domena publiczna |

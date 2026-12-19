@@ -19,7 +19,7 @@ cover: "/okladki/obligacje-indeksowane-inflacja-marza.jpg"
 coverAlt: "Stara metalowa kasetka na pieniądze z uchwytem i kluczykiem w zamku."
 ---
 
-Obligacje indeksowane inflacją (COI, EDO, ROS i ROD) w pierwszym roku mają stałe oprocentowanie, a w kolejnych latach płacą inflację z GUS plus stałą marżę, w grudniu 2026 roku od 1,50 do 2,50 punktu procentowego. Nie chronią jednak w pełni przed inflacją z dwóch powodów: odsetki liczone są z inflacji sprzed około dwóch miesięcy, a od całych odsetek, także od części „inflacyjnej”, płacisz 19% podatku Belki. Policzyliśmy, że przy inflacji 3,5% marża 2% w 10-letnich EDO zamienia się realnie w około 1% rocznie.
+Obligacje indeksowane inflacją (COI, EDO, ROS i ROD) w pierwszym roku mają stałe oprocentowanie, a w kolejnych latach płacą inflację z GUS plus stałą marżę, w grudniu 2026 roku od 1,50 do 2,50 punktu procentowego. Nie chronią jednak w pełni przed inflacją z dwóch powodów: odsetki liczone są z inflacji sprzed około dwóch miesięcy, a od całych odsetek, także od części „inflacyjnej”, płacisz [19% podatku Belki](/artykuly/ile-zabiera-podatek-belki/). Policzyliśmy, że przy inflacji 3,5% marża 2% w 10-letnich EDO zamienia się realnie w około 1% rocznie.
 
 Nasza teza: marża to nie jest twój realny zysk, tylko górna granica tego zysku. Podatek zabiera część rekompensaty za inflację, więc im wyższa inflacja, tym mniej z marży zostaje. Przy obligacjach z coroczną wypłatą odsetek (COI) i inflacji powyżej około 6,4% realny zysk po podatku znika całkowicie.
 
