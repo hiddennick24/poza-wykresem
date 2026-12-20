@@ -102,7 +102,7 @@ Ten rok dobrze pokazuje słabość sezonowości. W 2026 roku „mocny” paździ
 
 - **Sprawdzaj medianę, nie średnią.** Gdy widzisz „Bitcoin rośnie w listopadzie średnio o 35%”, zapytaj, czy jeden rok nie robi całej roboty. Tu robi: 2013.
 - **Pytaj o liczbę lat.** 14 obserwacji to mało. Przy rzucie monetą też zdarza się seria 10 orłów na 14 rzutów.
-- **Uważaj na hasła z kalendarza.** „Uptober”, „sell in May” („sprzedaj w maju i odejdź”), „rajd świętego Mikołaja” (wzrosty pod koniec grudnia) to łatwe opowieści. Im łatwiej się je powtarza, tym mocniej siedzą w głowie, choć w danych Bitcoina nie znajdują potwierdzenia.
+- **Uważaj na hasła z kalendarza.** „Uptober”, „sell in May” („sprzedaj w maju i odejdź”), „[rajd świętego Mikołaja](/artykuly/rajd-swietego-mikolaja-bitcoin/)” (wzrosty pod koniec grudnia) to łatwe opowieści. Im łatwiej się je powtarza, tym mocniej siedzą w głowie, choć w danych Bitcoina nie znajdują potwierdzenia.
 - **Zadaj sobie pytanie:** czy zrobiłbyś to samo, gdyby był inny miesiąc? Jeśli nie, decyzję podejmuje kalendarz, a nie twój plan.
 
 Czerwona flaga: decyzja oparta na tym, że „w tym miesiącu zawsze rośnie”. W latach 2025–2026 październik dwa razy pokazał, że „zawsze” w krótkiej historii Bitcoina nie istnieje.

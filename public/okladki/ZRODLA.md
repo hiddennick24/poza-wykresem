@@ -36,3 +36,4 @@ Tylko zdjęcia z domeny publicznej lub CC0, przerobione skryptem skrypty/okladka
 | zimny-portfel-kryptowalut.jpg | Wikimedia Commons: „Bowery Savings Bank Architecture and Building 1923 p 331 (vault door).jpg” | domena publiczna |
 | podwyzka-stop-w-japonii-a-bitcoin.jpg | Wikimedia Commons: „Illuminated buildings and Tokyo Tower at night - Cityscape in Minato-ku, Tokyo (2017-03 by Walkerssk @Pixabay 2138168).jpg” | CC0 |
 | ile-zabiera-podatek-belki.jpg | Wikimedia Commons: „Reymerswaele Two tax collectors (detail) 01.jpg” | domena publiczna |
+| rajd-swietego-mikolaja-bitcoin.jpg | Wikimedia Commons: „Rose O'Neill - When We All Believe (Santa Claus and children illustration from the 1903 December 2 issue of Puck).jpg” | domena publiczna |
