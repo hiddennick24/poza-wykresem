@@ -37,3 +37,4 @@ Tylko zdjęcia z domeny publicznej lub CC0, przerobione skryptem skrypty/okladka
 | podwyzka-stop-w-japonii-a-bitcoin.jpg | Wikimedia Commons: „Illuminated buildings and Tokyo Tower at night - Cityscape in Minato-ku, Tokyo (2017-03 by Walkerssk @Pixabay 2138168).jpg” | CC0 |
 | ile-zabiera-podatek-belki.jpg | Wikimedia Commons: „Reymerswaele Two tax collectors (detail) 01.jpg” | domena publiczna |
 | rajd-swietego-mikolaja-bitcoin.jpg | Wikimedia Commons: „Rose O'Neill - When We All Believe (Santa Claus and children illustration from the 1903 December 2 issue of Puck).jpg” | domena publiczna |
+| efekt-utopionych-kosztow-inwestowanie.jpg | Wikimedia Commons: „Johan Christian Dahl - Shipwreck on the Coast of Norway - Google Art Project.jpg” | domena publiczna |

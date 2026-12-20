@@ -67,7 +67,7 @@ Zjawisko opisali [Daniel Kahneman i Amos Tversky](https://doi.org/10.2307/191418
 
 To kontynuowanie czegoś tylko dlatego, że już dużo w to włożyłeś. Pieniądze, które wydałeś, nie wrócą bez względu na to, co zrobisz teraz — a mimo to wpływają na decyzję.
 
-[Hal Arkes i Catherine Blumer](https://doi.org/10.1016/0749-5978(85)90049-4) pokazali to w eksperymencie z karnetami do teatru: osoby, które zapłaciły pełną cenę, chodziły na przedstawienia częściej niż te, które dostały zniżkę. Na rynku ten sam mechanizm każe „uśredniać w dół” tylko po to, żeby nie przyznać się do pierwszego błędu.
+[Hal Arkes i Catherine Blumer](https://doi.org/10.1016/0749-5978(85)90049-4) pokazali to w eksperymencie z karnetami do teatru: osoby, które zapłaciły pełną cenę, chodziły na przedstawienia częściej niż te, które dostały zniżkę. Na rynku ten sam mechanizm każe [„uśredniać w dół”](/artykuly/efekt-utopionych-kosztow-inwestowanie/) tylko po to, żeby nie przyznać się do pierwszego błędu.
 
 ## Jak przestać bronić złej inwestycji?
 
