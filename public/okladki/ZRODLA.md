@@ -38,3 +38,4 @@ Tylko zdjęcia z domeny publicznej lub CC0, przerobione skryptem skrypty/okladka
 | ile-zabiera-podatek-belki.jpg | Wikimedia Commons: „Reymerswaele Two tax collectors (detail) 01.jpg” | domena publiczna |
 | rajd-swietego-mikolaja-bitcoin.jpg | Wikimedia Commons: „Rose O'Neill - When We All Believe (Santa Claus and children illustration from the 1903 December 2 issue of Puck).jpg” | domena publiczna |
 | efekt-utopionych-kosztow-inwestowanie.jpg | Wikimedia Commons: „Johan Christian Dahl - Shipwreck on the Coast of Norway - Google Art Project.jpg” | domena publiczna |
+| pump-and-dump-na-gieldzie.jpg | Wikimedia Commons: „Curb market.jpg” | domena publiczna |
