@@ -37,7 +37,7 @@ W tym oświadczeniu, według relacji CoinDesk, padła informacja, że firmy rozw
 
 Rynek zareagował tak, jakby przeczytał coś zupełnie innego. Według danych godzinowych CoinGecko kurs Bitcoina spadł z około 59 tys. dolarów o 4:00 czasu uniwersalnego do około 51,3 tys. dolarów o 13:00 tego samego dnia, czyli o mniej więcej 13 proc. CoinDesk podał, że był to najniższy poziom od sierpnia 2024 roku. Jasper De Maere, trader firmy Wintermute zajmujący się transakcjami poza giełdą, napisał w komentarzu przesłanym temu serwisowi, że w trakcie spadku zlikwidowano ponad miliard dolarów pozycji z dźwignią, czyli zakładów na wzrost finansowanych pożyczonymi pieniędzmi, które giełda zamyka automatycznie, gdy cena spadnie za nisko.
 
-Warto dodać, że tego dnia na rynek działały też inne czynniki. CoinDesk zwracał uwagę na rosnącą rentowność dziesięcioletnich obligacji USA, powyżej 5 proc., i na wracające spekulacje o podwyżce stóp przez Fed. To ważne zastrzeżenie: rynek rzadko spada z jednego powodu. Ale to strach przed komputerami kwantowymi zdominował opowieść o tym dniu.
+Warto dodać, że tego dnia na rynek działały też inne czynniki. CoinDesk zwracał uwagę na rosnącą rentowność dziesięcioletnich obligacji USA, powyżej 5 proc., i na wracające spekulacje o podwyżce stóp przez Fed. To ważne zastrzeżenie: [rynek rzadko spada z jednego powodu](/artykuly/dlaczego-bitcoin-spada/). Ale to strach przed komputerami kwantowymi zdominował opowieść o tym dniu.
 
 ## Dlaczego to ostrzeżenie dotyczyło Bitcoina, choć go nie wymieniało?
 
