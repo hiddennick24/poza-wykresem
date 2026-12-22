@@ -91,7 +91,7 @@ Częściowo tak, i warto to widzieć bez emocji. Według EBC banki centralne kup
 
 EBC dodaje jednak ważne zastrzeżenie: duża część tego wzrostu to efekt samej ceny złota, która w 2025 roku urosła o około 60%. Gdy policzyć złoto po cenach z końca 2023 roku, ma ono tyle samo udziału co euro, po 16%. Rosnąca cena podnosi wartość rezerw, a wysoka wartość rezerw zachęca do dalszych zakupów. To mechanizm podobny do [efektu tłumu](/slownik/efekt-tlumu/) na zwykłym rynku, tylko w skali państw.
 
-Różnica polega na celu. Inwestor w tłumie kupuje, bo liczy na dalszy wzrost ceny. Bank centralny kupuje, bo boi się świata, w którym inne rezerwy mogą zostać zamrożone albo stracić wartość. Ten sam strach napędza zresztą narrację o Bitcoinie jako „cyfrowym złocie”. Dane pokazują jednak, że w 2026 roku Bitcoin chodził raczej razem z giełdą technologiczną: policzyliśmy to w tekście o [korelacji Bitcoina z Nasdaq](/artykuly/korelacja-bitcoina-z-nasdaq/).
+Różnica polega na celu. Inwestor w tłumie kupuje, bo liczy na dalszy wzrost ceny. Bank centralny kupuje, bo boi się świata, w którym inne rezerwy mogą zostać zamrożone albo stracić wartość. Ten sam strach napędza zresztą narrację o Bitcoinie jako „[cyfrowym złocie](/artykuly/bitcoin-czy-zloto-w-zlotowkach/)”. Dane pokazują jednak, że w 2026 roku Bitcoin chodził raczej razem z giełdą technologiczną: policzyliśmy to w tekście o [korelacji Bitcoina z Nasdaq](/artykuly/korelacja-bitcoina-z-nasdaq/).
 
 ## Co z tego wynika dla ciebie
 

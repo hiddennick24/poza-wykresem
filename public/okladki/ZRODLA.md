@@ -40,3 +40,4 @@ Tylko zdjęcia z domeny publicznej lub CC0, przerobione skryptem skrypty/okladka
 | efekt-utopionych-kosztow-inwestowanie.jpg | Wikimedia Commons: „Johan Christian Dahl - Shipwreck on the Coast of Norway - Google Art Project.jpg” | domena publiczna |
 | pump-and-dump-na-gieldzie.jpg | Wikimedia Commons: „Curb market.jpg” | domena publiczna |
 | dlaczego-bitcoin-spada.jpg | Wikimedia Commons: „Match directly after ignition.JPG” | CC0 |
+| bitcoin-czy-zloto-w-zlotowkach.jpg | Wikimedia Commons: „Marinus van Reymerswale - The Merchant and his Wife - KMSsp334 - Statens Museum for Kunst.jpg” | domena publiczna |
