@@ -41,3 +41,4 @@ Tylko zdjęcia z domeny publicznej lub CC0, przerobione skryptem skrypty/okladka
 | pump-and-dump-na-gieldzie.jpg | Wikimedia Commons: „Curb market.jpg” | domena publiczna |
 | dlaczego-bitcoin-spada.jpg | Wikimedia Commons: „Match directly after ignition.JPG” | CC0 |
 | bitcoin-czy-zloto-w-zlotowkach.jpg | Wikimedia Commons: „Marinus van Reymerswale - The Merchant and his Wife - KMSsp334 - Statens Museum for Kunst.jpg” | domena publiczna |
+| odczuwana-inflacja-a-gus.jpg | Wikimedia Commons: „Bartlett - Cabbage market watercolor 1900.jpg” | domena publiczna |
