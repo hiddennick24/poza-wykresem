@@ -94,7 +94,7 @@ Wniosek jest skromny. W latach 2019–2026 przez gospodarkę przeszła pandemia,
 
 Nie. Za jedzenie, prąd i paliwo płacisz naprawdę, więc [twój portfel czuje CPI, a często nawet więcej](/artykuly/odczuwana-inflacja-a-gus/), jeśli te wydatki są u ciebie wyższe niż w koszyku GUS. Inflacja bazowa mówi coś innego: czy drożyzna rozlewa się na resztę gospodarki.
 
-To ma znaczenie dla twoich pieniędzy w trzech miejscach. Raty kredytu zależą od stóp, a stopy od inflacji bazowej i prognoz. Oprocentowanie [obligacji indeksowanych inflacją](/artykuly/obligacje-indeksowane-inflacja-marza/) liczy się od CPI, nie od inflacji bazowej. Stopy procentowe wpływają też na to, ile państwo płaci za obsługę swojego zadłużenia, o czym pisaliśmy przy [długu publicznym Polski](/artykuly/dlug-publiczny-polski-2026-progi/).
+To ma znaczenie dla twoich pieniędzy w trzech miejscach. [Raty kredytu zależą od stóp](/artykuly/decyzja-rpp-a-rynek-i-kredyty/), a stopy od inflacji bazowej i prognoz. Oprocentowanie [obligacji indeksowanych inflacją](/artykuly/obligacje-indeksowane-inflacja-marza/) liczy się od CPI, nie od inflacji bazowej. Stopy procentowe wpływają też na to, ile państwo płaci za obsługę swojego zadłużenia, o czym pisaliśmy przy [długu publicznym Polski](/artykuly/dlug-publiczny-polski-2026-progi/).
 
 ## Co z tego wynika dla ciebie
 

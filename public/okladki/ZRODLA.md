@@ -43,3 +43,4 @@ Tylko zdjęcia z domeny publicznej lub CC0, przerobione skryptem skrypty/okladka
 | bitcoin-czy-zloto-w-zlotowkach.jpg | Wikimedia Commons: „Marinus van Reymerswale - The Merchant and his Wife - KMSsp334 - Statens Museum for Kunst.jpg” | domena publiczna |
 | odczuwana-inflacja-a-gus.jpg | Wikimedia Commons: „Bartlett - Cabbage market watercolor 1900.jpg” | domena publiczna |
 | wyplata-z-ppk-przed-60.jpg | Wikimedia Commons: „Java, Majapahit Dynasty - Piggy Bank - 1980.16 - Cleveland Museum of Art.tif” | CC0 |
+| decyzja-rpp-a-rynek-i-kredyty.jpg | Wikimedia Commons: „Gertrude Koch, Running Horse Weather Vane, c. 1940, NGA 28770.jpg” | CC0 |
