@@ -45,3 +45,4 @@ Tylko zdjęcia z domeny publicznej lub CC0, przerobione skryptem skrypty/okladka
 | wyplata-z-ppk-przed-60.jpg | Wikimedia Commons: „Java, Majapahit Dynasty - Piggy Bank - 1980.16 - Cleveland Museum of Art.tif” | CC0 |
 | decyzja-rpp-a-rynek-i-kredyty.jpg | Wikimedia Commons: „Gertrude Koch, Running Horse Weather Vane, c. 1940, NGA 28770.jpg” | CC0 |
 | sprzedaz-akcji-ze-strata-koniec-roku.jpg | Wikimedia Commons: „Pieter Brueghel II, The Tax Collector, 1616, oil on panel, 51.7 x 83.7 (Museu Medeiros e Almeida) (cropped).jpg” | domena publiczna |
+| podwyzka-a-inflacja-ile-realnie.jpg | Wikimedia Commons: „Sisyphus - Le Roman de la Rose.jpeg” | domena publiczna |

@@ -132,7 +132,7 @@ Lista kontrolna do twojego wyliczenia:
 
 - **Sprawdzaj obie liczby.** Roczna inflacja mówi, jak szybko ceny rosną teraz. Zmianę od wybranego roku pokaże nasz [kalkulator inflacji](/narzedzia/kalkulator-inflacji/).
 - **Nie planuj oszczędności na podstawie samego wrażenia.** Kto zakłada inflację 15%, gdy wynosi ona 3%, może łatwiej uwierzyć w ofertę, która „ratuje pieniądze przed drożyzną”. Czerwona flaga to reklama, która zaczyna się od straszenia cenami.
-- **Własną inflację porównuj z własnymi dochodami.** Dopiero wtedy widać, czy stać cię na więcej, czy na mniej. To, co po inflacji zostaje z odkładanych pieniędzy, policzyliśmy w tekście o [oszczędzaniu przez 20 lat](/artykuly/ile-urosna-oszczednosci-przez-20-lat/).
+- **Własną inflację porównuj z własnymi dochodami.** Dopiero wtedy widać, [czy stać cię na więcej, czy na mniej](/artykuly/podwyzka-a-inflacja-ile-realnie/). To, co po inflacji zostaje z odkładanych pieniędzy, policzyliśmy w tekście o [oszczędzaniu przez 20 lat](/artykuly/ile-urosna-oszczednosci-przez-20-lat/).
 
 ## Nasze zdanie
 
