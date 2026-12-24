@@ -62,7 +62,7 @@ Tak. Podatek dotyczy odsetek, a nie wyniku po inflacji, więc płacisz go nawet 
 
 Obligacje OTS dają 2% w skali roku. Z 10 000 zł po trzech miesiącach masz 50 zł odsetek i oddajesz 9,50 zł. W tym samym czasie, przy inflacji 3,1% rocznie, koszyk zakupów drożeje bardziej. Wynik po podatku i inflacji to około 36 zł straty w dzisiejszych pieniądzach. Podatek tej straty nie spowodował, ale ją powiększył.
 
-Przy akcjach i ETF-ach jest inaczej: podatek liczy się od dochodu, czyli różnicy między ceną sprzedaży a kosztem zakupu. Gdy sprzedasz ze stratą, podatku nie ma. Stratę możesz też odliczyć od dochodu w kolejnych latach, ale [nie więcej niż z ostatnich 5 lat](https://podatki.gov.pl/twoj-e-pit/pytania-i-odpowiedzi/ulgi-i-odliczenia/98-w-poprzednich-latach-ponioslem-strate-ze-sprzedazy-akcji), jak wyjaśnia Ministerstwo Finansów. Przy lokacie i obligacjach takiej możliwości nie ma.
+Przy akcjach i ETF-ach jest inaczej: podatek liczy się od dochodu, czyli różnicy między ceną sprzedaży a kosztem zakupu. Gdy [sprzedasz ze stratą](/artykuly/sprzedaz-akcji-ze-strata-koniec-roku/), podatku nie ma. Stratę możesz też odliczyć od dochodu w kolejnych latach, ale [nie więcej niż z ostatnich 5 lat](https://podatki.gov.pl/twoj-e-pit/pytania-i-odpowiedzi/ulgi-i-odliczenia/98-w-poprzednich-latach-ponioslem-strate-ze-sprzedazy-akcji), jak wyjaśnia Ministerstwo Finansów. Przy lokacie i obligacjach takiej możliwości nie ma.
 
 ## Czy ma znaczenie, kiedy płacisz podatek Belki?
 
