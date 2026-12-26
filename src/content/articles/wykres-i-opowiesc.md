@@ -21,7 +21,7 @@ sources: []
 
 Wykres jest prosty: cena rośnie albo spada. Znacznie trudniej zrozumieć, jaką historię uczestnicy rynku dopisują do tego ruchu.
 
-Narracja może opisywać użyteczność technologii, zmianę regulacji, zainteresowanie instytucji albo wizję przyszłości. Potrafi porządkować skomplikowane informacje i przyciągać uwagę. Ale może też działać jak filtr: fakty pasujące do opowieści są eksponowane, a te niewygodne spychane na margines.
+Narracja może opisywać użyteczność technologii, zmianę regulacji, zainteresowanie instytucji albo wizję przyszłości. Potrafi porządkować skomplikowane informacje i przyciągać uwagę. Ale może też działać jak filtr: [fakty pasujące do opowieści](/artykuly/efekt-potwierdzenia-na-gieldzie/) są eksponowane, a te niewygodne spychane na margines.
 
 ## Opowieść nie jest dowodem
 

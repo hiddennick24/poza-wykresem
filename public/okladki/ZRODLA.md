@@ -47,3 +47,4 @@ Tylko zdjęcia z domeny publicznej lub CC0, przerobione skryptem skrypty/okladka
 | sprzedaz-akcji-ze-strata-koniec-roku.jpg | Wikimedia Commons: „Pieter Brueghel II, The Tax Collector, 1616, oil on panel, 51.7 x 83.7 (Museu Medeiros e Almeida) (cropped).jpg” | domena publiczna |
 | podwyzka-a-inflacja-ile-realnie.jpg | Wikimedia Commons: „Sisyphus - Le Roman de la Rose.jpeg” | domena publiczna |
 | ile-gotowki-trzymac-w-domu.jpg | Wikimedia Commons: „Rembrandt - The Parable of the Rich Fool.jpg” | domena publiczna |
+| efekt-potwierdzenia-na-gieldzie.jpg | Wikimedia Commons: „Blind monks examining an elephant.jpg” | domena publiczna |
