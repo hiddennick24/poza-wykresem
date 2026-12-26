@@ -46,3 +46,4 @@ Tylko zdjęcia z domeny publicznej lub CC0, przerobione skryptem skrypty/okladka
 | decyzja-rpp-a-rynek-i-kredyty.jpg | Wikimedia Commons: „Gertrude Koch, Running Horse Weather Vane, c. 1940, NGA 28770.jpg” | CC0 |
 | sprzedaz-akcji-ze-strata-koniec-roku.jpg | Wikimedia Commons: „Pieter Brueghel II, The Tax Collector, 1616, oil on panel, 51.7 x 83.7 (Museu Medeiros e Almeida) (cropped).jpg” | domena publiczna |
 | podwyzka-a-inflacja-ile-realnie.jpg | Wikimedia Commons: „Sisyphus - Le Roman de la Rose.jpeg” | domena publiczna |
+| ile-gotowki-trzymac-w-domu.jpg | Wikimedia Commons: „Rembrandt - The Parable of the Rich Fool.jpg” | domena publiczna |

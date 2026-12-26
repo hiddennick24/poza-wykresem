@@ -76,7 +76,7 @@ Policzyliśmy też dokładnie, gdzie leży ta granica. Przy podatku płaconym na
 
 ## Co się stało z 500 zł odkładanymi co miesiąc w latach 2006–2025?
 
-Jeśli ktoś od stycznia 2006 do grudnia 2025 odkładał 500 zł miesięcznie w gotówce, ma 120 000 zł. Te same wpłaty, przeliczone na ceny z końca 2025 roku, były warte około 183 500 zł. Pieniądze w szufladzie straciły więc około 35% siły nabywczej.
+Jeśli ktoś od stycznia 2006 do grudnia 2025 odkładał 500 zł miesięcznie w gotówce, ma 120 000 zł. Te same wpłaty, przeliczone na ceny z końca 2025 roku, były warte około 183 500 zł. [Pieniądze w szufladzie](/artykuly/ile-gotowki-trzymac-w-domu/) straciły więc około 35% siły nabywczej.
 
 Metoda: każdą roczną sumę wpłat (6000 zł) przeliczyliśmy na ceny z 2025 roku wskaźnikami GUS. Przyjęliśmy, że wpłaty z danego roku tracą połowę inflacji tego roku (bo wpływały przez cały rok) i całą inflację kolejnych lat. Największą stratę przyniosły lata 2022 i 2023, kiedy ceny wzrosły o 14,4% i o 11,4%. W 2015 i 2016 ceny lekko spadły, ale to nie odrobiło strat z innych lat.
 
