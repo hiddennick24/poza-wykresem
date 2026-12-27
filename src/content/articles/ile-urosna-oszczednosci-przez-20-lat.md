@@ -98,7 +98,7 @@ Patrz na wynik po inflacji, a nie na sumę z kalkulatora. Kwota 200 tys. zł za 
 
 ## Nasze zdanie
 
-Procent składany jest prawdziwy, ale w polskich warunkach dużą część jego pracy zjada inflacja, a kolejną część podatek. Dlatego najważniejsza decyzja oszczędzającego to nie wybór „najlepszej lokaty”. Liczą się trzy rzeczy: realny zysk powyżej inflacji, odroczenie lub uniknięcie podatku i podnoszenie wpłat razem z cenami. Kalkulator, który nie pokazuje wyniku po inflacji, pokazuje połowę prawdy.
+Procent składany jest prawdziwy, ale w polskich warunkach dużą część jego pracy zjada inflacja, a kolejną część podatek. Dlatego najważniejsza decyzja oszczędzającego to nie wybór „[najlepszej lokaty](/artykuly/nadplata-kredytu-czy-lokata/)”. Liczą się trzy rzeczy: realny zysk powyżej inflacji, odroczenie lub uniknięcie podatku i podnoszenie wpłat razem z cenami. Kalkulator, który nie pokazuje wyniku po inflacji, pokazuje połowę prawdy.
 
 ## Najczęstsze pytania
 

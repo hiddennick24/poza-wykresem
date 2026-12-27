@@ -48,3 +48,4 @@ Tylko zdjęcia z domeny publicznej lub CC0, przerobione skryptem skrypty/okladka
 | podwyzka-a-inflacja-ile-realnie.jpg | Wikimedia Commons: „Sisyphus - Le Roman de la Rose.jpeg” | domena publiczna |
 | ile-gotowki-trzymac-w-domu.jpg | Wikimedia Commons: „Rembrandt - The Parable of the Rich Fool.jpg” | domena publiczna |
 | efekt-potwierdzenia-na-gieldzie.jpg | Wikimedia Commons: „Blind monks examining an elephant.jpg” | domena publiczna |
+| nadplata-kredytu-czy-lokata.jpg | Wikimedia Commons: „Quinten Massijs (I) - The Moneylender and his Wife (detail) - WGA14282.jpg” | domena publiczna |
