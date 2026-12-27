@@ -54,7 +54,7 @@ Tak, w szeroko rozłożonym portfelu akcji czas historycznie pomagał. Policzyli
 
 Przez całe 96 lat średni wynik wyniósł 9,8% rocznie. Sto dolarów z początku 1928 roku urosło do około 787 tys. dolarów na koniec 2023 roku. Po drodze były jednak lata bardzo bolesne: w 1931 roku indeks stracił 43,8%, a w 2022 roku 18%.
 
-Ta tabela ma dwa ważne zastrzeżenia. Po pierwsze, to giełda USA, czyli rynek, który w XX wieku poradził sobie wyjątkowo dobrze. Patrzenie tylko na zwycięzcę to [błąd przetrwania](/slownik/blad-przetrwania/): są kraje, w których giełda przez dekady nie wróciła do szczytu. Po drugie, liczby są w dolarach i bez inflacji. Mimo to kierunek jest wyraźny: im dłużej trzymasz szeroki rynek, tym rzadziej kończysz na minusie.
+Ta tabela ma dwa ważne zastrzeżenia. Po pierwsze, to giełda USA, czyli rynek, który w XX wieku poradził sobie wyjątkowo dobrze. Patrzenie tylko na zwycięzcę to [błąd przetrwania](/slownik/blad-przetrwania/): są kraje, w których giełda przez dekady nie wróciła do szczytu. Po drugie, liczby są w dolarach i bez inflacji. Mimo to kierunek jest wyraźny: im [dłużej trzymasz szeroki rynek](/artykuly/strategia-kup-i-trzymaj-psychika/), tym rzadziej kończysz na minusie.
 
 ## Dlaczego w hazardzie czas działa przeciw tobie?
 
