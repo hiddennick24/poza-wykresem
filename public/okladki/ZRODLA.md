@@ -51,3 +51,4 @@ Tylko zdjęcia z domeny publicznej lub CC0, przerobione skryptem skrypty/okladka
 | nadplata-kredytu-czy-lokata.jpg | Wikimedia Commons: „Quinten Massijs (I) - The Moneylender and his Wife (detail) - WGA14282.jpg” | domena publiczna |
 | strategia-kup-i-trzymaj-psychika.jpg | Wikimedia Commons: „John William Waterhouse - Ulysses and the Sirens - Google Art Project.jpg” | domena publiczna |
 | efekt-swiezosci-w-inwestowaniu.jpg | Wikimedia Commons: „Ivan Konstantinovich Aivazovsky - A ship in peril, 1894.jpg” | domena publiczna |
+| wynajem-czy-kredyt-na-mieszkanie.jpg | Wikimedia Commons: „Moving Day (in Little Old New York) cleaned.jpg” | domena publiczna |

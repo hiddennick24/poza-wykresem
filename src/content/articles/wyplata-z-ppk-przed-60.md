@@ -106,7 +106,7 @@ Jest też ryzyko, którego nie widać w tabeli. Te 152,60 zł znika z wypłaty c
 
 ## Czy można wyjąć pieniądze z PPK bez potrąceń?
 
-Tak, ustawa przewiduje dwa takie przypadki przed 60. rokiem życia. Pierwszy to wkład własny do kredytu na mieszkanie lub dom, drugi to poważna choroba.
+Tak, ustawa przewiduje dwa takie przypadki przed 60. rokiem życia. Pierwszy to wkład własny do [kredytu na mieszkanie](/artykuly/wynajem-czy-kredyt-na-mieszkanie/) lub dom, drugi to poważna choroba.
 
 - **Wkład własny:** przed 45. urodzinami możesz wyjąć nawet całość. To jednak pożyczka od samego siebie. Zwracasz tę samą kwotę, zaczynasz najpóźniej po 5 latach i kończysz w ciągu 15 lat od wypłaty. Od części, której nie oddasz w terminie, zapłacisz [podatek od zysku](https://www.dziennikustaw.gov.pl/DU/2026/592).
 - **Poważna choroba:** twoja, małżonka lub dziecka. Możesz wypłacić do 25% konta i nie musisz tego oddawać.
