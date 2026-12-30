@@ -52,7 +52,7 @@ Jak liczyliśmy: wybraliśmy wszystkie dni, w których [indeks strachu i chciwo�
 
 *Źródło: wyliczenie redakcji na indeksie strachu i chciwości (Alternative.me) i dziennych cenach Bitcoina (Blockchain.com), ceny do 9.12.2026. W 2023 roku nie było ani jednego dnia z odczytem 20 lub niższym.*
 
-Ktoś, kto zaczął inwestować w 2020 roku, ma w głowie 96% trafień. Ktoś, kto zaczął w 2022 roku, pamięta głównie porażki. Obaj mówią prawdę o swoim kawałku danych i obaj się mylą, gdy robią z niego regułę.
+Ktoś, kto zaczął inwestować w 2020 roku, ma w głowie 96% trafień. Ktoś, kto zaczął w 2022 roku, [pamięta głównie porażki](/artykuly/efekt-swiezosci-w-inwestowaniu/). Obaj mówią prawdę o swoim kawałku danych i obaj się mylą, gdy robią z niego regułę.
 
 To jest nasza teza: na rynku problemem rzadko jest brak dowodów. Problemem jest to, że dowodów na każdą tezę jest za dużo. Dlatego samo pytanie „czy mam argumenty?” niczego nie rozstrzyga.
 
