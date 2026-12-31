@@ -87,7 +87,7 @@ Raport wzmacnia opowieść, że wielkie firmy technologiczne nie zwalniają z [w
 
 Ten sam boom widzieliśmy z drugiej strony przy [kopalniach bitcoina, które przechodzą na AI](/artykuly/kopalnie-bitcoina-przechodza-na-ai/): prąd i hale, które wcześniej zarabiały na kopaniu, dziś są warte więcej jako centra danych. Broadcom jest po stronie, która na tych wydatkach zarabia.
 
-W historii rynku taka sytuacja ma swój znany schemat. Gdy jedna opowieść tłumaczy większość wzrostu, łatwo przejść w [ekstrapolację](/slownik/ekstrapolacja/): przyjąć, że skoro przychody podwoiły się w rok, podwoją się znowu. O tym, jak narracja zaczyna kierować odczytem liczb, pisaliśmy w tekście [Wykres pokazuje cenę. Narracja mówi ludziom, co mają o niej myśleć](/artykuly/wykres-i-opowiesc/). Wyniki Broadcom nie przesądzają, czy to bańka. Pokazują, jak bardzo dziś jedna firma, a z nią część indeksu, zależy od decyzji kilku kupujących.
+W historii rynku taka sytuacja ma swój znany schemat. Gdy jedna opowieść tłumaczy większość wzrostu, łatwo przejść w [ekstrapolację](/slownik/ekstrapolacja/): przyjąć, że skoro przychody podwoiły się w rok, podwoją się znowu. O tym, jak narracja zaczyna kierować odczytem liczb, pisaliśmy w tekście [Wykres pokazuje cenę. Narracja mówi ludziom, co mają o niej myśleć](/artykuly/wykres-i-opowiesc/). Wyniki Broadcom nie przesądzają, [czy to bańka](/artykuly/jak-rozpoznac-banke-spekulacyjna/). Pokazują, jak bardzo dziś jedna firma, a z nią część indeksu, zależy od decyzji kilku kupujących.
 
 ## Co to znaczy dla posiadacza ETF na Nasdaq-100?
 
