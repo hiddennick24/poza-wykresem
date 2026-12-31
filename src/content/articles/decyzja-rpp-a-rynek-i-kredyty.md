@@ -104,7 +104,7 @@ Policzyliśmy to dla 400 000 zł na 25 lat, z równymi ratami i marżą 2%. Przy
 
 Działa to też w drugą stronę. Gdy obniżka w końcu przychodzi, rata może spaść mniej, niż liczysz, bo część ruchu już w niej jest. Stąd częste rozczarowanie: „stopy w dół, a u mnie prawie nic”.
 
-Ten mechanizm będzie słabł w nowych umowach. Od początku 2027 r. nowych kredytów nie będzie już można opierać na WIBOR. [Zastąpi go POLSTR, liczony z transakcji jednodniowych](https://www.knf.gov.pl/dla_rynku/Wskazniki_referencyjne/aktualnosci?articleId=101207&p_id=18), a stare umowy mogą korzystać z WIBOR do końca 2036 r. WIBOR patrzy w przyszłość, a POLSTR pokazuje cenę pieniądza na jeden dzień. Nasz wniosek: rata oparta na POLSTR powinna słabiej reagować na konferencje, a mocniej na same decyzje.
+Ten mechanizm będzie słabł w nowych umowach. Od początku 2027 r. nowych kredytów nie będzie już można opierać na WIBOR. [Zastąpi go POLSTR, liczony z transakcji jednodniowych](https://www.knf.gov.pl/dla_rynku/Wskazniki_referencyjne/aktualnosci?articleId=101207&p_id=18), a stare umowy mogą korzystać z WIBOR do końca 2036 r. WIBOR patrzy w przyszłość, a POLSTR pokazuje cenę pieniądza na jeden dzień. Nasz wniosek: [rata oparta na POLSTR](/artykuly/polstr-czy-wibor-rata-kredytu/) powinna słabiej reagować na konferencje, a mocniej na same decyzje.
 
 ## Czy WIBOR przewiduje decyzje RPP?
 

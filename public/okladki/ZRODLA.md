@@ -52,3 +52,4 @@ Tylko zdjęcia z domeny publicznej lub CC0, przerobione skryptem skrypty/okladka
 | strategia-kup-i-trzymaj-psychika.jpg | Wikimedia Commons: „John William Waterhouse - Ulysses and the Sirens - Google Art Project.jpg” | domena publiczna |
 | efekt-swiezosci-w-inwestowaniu.jpg | Wikimedia Commons: „Ivan Konstantinovich Aivazovsky - A ship in peril, 1894.jpg” | domena publiczna |
 | wynajem-czy-kredyt-na-mieszkanie.jpg | Wikimedia Commons: „Moving Day (in Little Old New York) cleaned.jpg” | domena publiczna |
+| polstr-czy-wibor-rata-kredytu.jpg | Wikimedia Commons: „After Charles Severin, Peytona and Fashion - In Their Great Match for $20,000. Over the Union Course L.I. May 13th. 1845, Won by Peytona. Time 7 -39 3-4, 7 -45 1-4, c. 1845, NGA 66573.jpg” | CC0 |
