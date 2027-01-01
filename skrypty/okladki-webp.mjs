@@ -1,5 +1,5 @@
 // Lżejsze okładki: z każdej public/okladki/<nazwa>.jpg robi <nazwa>.webp (1600 px)
-// i <nazwa>-640.webp (do kafelków). Robi tylko brakujące pliki. JPG zostaje
+// oraz mniejsze wersje <nazwa>-400/-640/-960.webp (kafelki, telefon, główny tekst). Robi tylko brakujące pliki. JPG zostaje
 // (dla podglądów w social media i jako zapas dla starych przeglądarek).
 // Gdy biblioteki sharp nie ma, nic się nie psuje: strona pokaże same JPG.
 import { readdirSync, existsSync } from 'node:fs';
@@ -15,7 +15,9 @@ for (const f of readdirSync(DIR)) {
   const baza = join(DIR, f.replace(/\.jpe?g$/i, ''));
   try {
     if (!existsSync(baza + '.webp')) { await sharp(join(DIR, f)).resize({ width: 1600, withoutEnlargement: true }).webp({ quality: 72 }).toFile(baza + '.webp'); zrobione++; }
-    if (!existsSync(baza + '-640.webp')) { await sharp(join(DIR, f)).resize({ width: 640, withoutEnlargement: true }).webp({ quality: 70 }).toFile(baza + '-640.webp'); zrobione++; }
+    for (const w of [400, 640, 960]) {
+      if (!existsSync(`${baza}-${w}.webp`)) { await sharp(join(DIR, f)).resize({ width: w, withoutEnlargement: true }).webp({ quality: 70 }).toFile(`${baza}-${w}.webp`); zrobione++; }
+    }
   } catch (e) { console.log('[okladki-webp] pominięto', f, e.message); }
 }
 console.log(`[okladki-webp] nowych plików: ${zrobione}`);

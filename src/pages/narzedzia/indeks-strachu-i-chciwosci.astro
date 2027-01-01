@@ -1,4 +1,5 @@
 ---
+import { js } from '../../lib/js';
 // Narzędzie: Indeks strachu i chciwości dziś + co działo się z ceną BTC po podobnych odczytach.
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import HeroBarometr from '../../components/HeroBarometr.astro';
@@ -51,7 +52,7 @@ const opis = `Indeks strachu i chciwości dla Bitcoina na dziś (${data}): ${dzi
     <p class="listing-intro">Ten wskaźnik mierzy nastrój na rynku Bitcoina w skali od 0 (skrajny strach) do 100 (skrajna chciwość). Przesuń palcem albo myszką po wykresie, żeby zobaczyć dowolny tydzień od 2018 roku.</p>
 
     <div class="tool-wide"><HeroBarometr /></div>
-    <script is:inline src="/js/barometr.js" defer></script>
+    <script is:inline src={js('barometr.js')} defer></script>
 
     <h2 class="tool-h2">Co działo się z ceną po takim odczycie jak dziś?</h2>
     <p class="tool-lead">Wzięliśmy wszystkie dni od 2018 r., w których indeks był między {lo} a {hi}, i sprawdziliśmy cenę Bitcoina 30 i 90 dni później.</p>

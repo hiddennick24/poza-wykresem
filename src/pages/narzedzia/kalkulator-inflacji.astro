@@ -1,4 +1,5 @@
 ---
+import { js } from '../../lib/js';
 // Narzędzie: kalkulator inflacji na rocznych wskaźnikach GUS (+ porównanie z dolarem po średnich kursach NBP).
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { breadcrumbs } from '../../lib/seo';
@@ -57,6 +58,6 @@ const rokOpcje = lata.filter((r) => r < ostatni && r >= 1996).reverse();
       <p>Ekonomiści nazywają to iluzją pieniądza. Mózg patrzy na liczbę na koncie, a nie na to, co za nią kupisz. Podwyżka o 10% przy inflacji 11% to w praktyce obniżka pensji, ale rzadko tak ją odczuwamy. Ten kalkulator pokazuje drugą stronę: ile kosztuje życie w tej iluzji.</p>
     </div>
   </section>
-  <script is:inline src="/js/wykres.js" defer></script>
-  <script is:inline src="/js/narzedzie-inflacja.js" defer></script>
+  <script is:inline src={js('wykres.js')} defer></script>
+  <script is:inline src={js('narzedzie-inflacja.js')} defer></script>
 </BaseLayout>
