@@ -54,3 +54,4 @@ Tylko zdjęcia z domeny publicznej lub CC0, przerobione skryptem skrypty/okladka
 | wynajem-czy-kredyt-na-mieszkanie.jpg | Wikimedia Commons: „Moving Day (in Little Old New York) cleaned.jpg” | domena publiczna |
 | polstr-czy-wibor-rata-kredytu.jpg | Wikimedia Commons: „After Charles Severin, Peytona and Fashion - In Their Great Match for $20,000. Over the Union Course L.I. May 13th. 1845, Won by Peytona. Time 7 -39 3-4, 7 -45 1-4, c. 1845, NGA 66573.jpg” | CC0 |
 | jak-rozpoznac-banke-spekulacyjna.jpg | Wikimedia Commons: „Flora's Wagon of Fools (Flora's Mallewagen) tulipomania, Hendrik Gerritsz Pot c1637.jpg” | domena publiczna |
+| czy-mozna-stracic-na-obligacjach.jpg | Wikimedia Commons: „Hendrick Avercamp - The Pleasures of Winter.jpg” | domena publiczna |

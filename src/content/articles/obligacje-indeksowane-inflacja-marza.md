@@ -103,7 +103,7 @@ Zanim uznasz obligacje indeksowane inflacją za „pełną ochronę”, zadaj so
 
 - Czy znasz swój realny zysk, a nie tylko marżę? Odejmij podatek od całego oprocentowania, a potem inflację.
 - Czy wytrzymasz rok, w którym obligacja płaci mniej, niż rosną ceny? Tak było przez cały okres od marca 2022 roku.
-- Czy pieniądze mogą leżeć do końca okresu? Warunki wcześniejszego wykupu każdej serii opisuje jej list emisyjny.
+- Czy pieniądze mogą leżeć do końca okresu? Warunki [wcześniejszego wykupu](/artykuly/czy-mozna-stracic-na-obligacjach/) każdej serii opisuje jej list emisyjny.
 - Czy przysługuje ci wyższa marża w ROS lub ROD (program „Rodzina 800 plus”)?
 - Czy kupujesz w ramach [konta, na którym podatek Belki nie obowiązuje](/artykuly/ike-czy-ikze-wyliczenie/)? To zmienia rachunek bardziej niż wybór serii. Ten sam podatek 19% od zysków kapitałowych opisaliśmy też przy [rozliczaniu kryptowalut w PIT-38](/artykuly/podatek-od-kryptowalut-pit-38/).
 
