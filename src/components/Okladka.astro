@@ -1,16 +1,16 @@
 ---
 // Okładka artykułu: lekki WebP (gdy istnieje w public/okladki), JPG jako zapas.
 // lazy = ładuj dopiero przy przewijaniu (kafelki niżej na stronie).
-// maly = kafelek. Przeglądarka sama wybiera najmniejszy wystarczający rozmiar (400/640/960/1600 px).
+// maly = kafelek, szer = szerokość zdjęcia na komputerze w px. Przeglądarka sama wybiera najmniejszy wystarczający rozmiar (400/640/960/1600 px).
 import { existsSync } from 'node:fs';
-interface Props { src: string; alt?: string; lazy?: boolean; maly?: boolean }
-const { src, alt = '', lazy = false, maly = false } = Astro.props;
+interface Props { src: string; alt?: string; lazy?: boolean; maly?: boolean; szer?: number }
+const { src, alt = '', lazy = false, maly = false, szer = maly ? 380 : 900 } = Astro.props;
 const baza = src.replace(/\.jpe?g$/i, '');
 const jestWebp = baza !== src && existsSync(`public${baza}.webp`);
 const mniejsze = jestWebp ? [400, 640, 960].filter((w) => existsSync(`public${baza}-${w}.webp`)) : [];
 const jestMaly = mniejsze.length > 0;
 const srcset = jestMaly ? [...mniejsze.map((w) => `${baza}-${w}.webp ${w}w`), `${baza}.webp 1600w`].join(', ') : `${baza}.webp`;
-const sizes = maly ? '(max-width: 900px) 100vw, 380px' : '(max-width: 900px) 100vw, 900px';
+const sizes = `(max-width: 900px) 100vw, ${szer}px`;
 ---
 {jestWebp
   ? <picture><source type="image/webp" srcset={srcset} sizes={jestMaly ? sizes : undefined} /><img class="cover-img" src={src} alt={alt} width="1600" height="900" decoding="async" loading={lazy ? 'lazy' : undefined} /></picture>
