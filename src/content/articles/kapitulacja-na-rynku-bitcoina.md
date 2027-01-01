@@ -102,7 +102,7 @@ Kapitulację na rynku Bitcoina da się opisać, ale nie da się jej z góry rozp
 
 ### Czym różni się kapitulacja od zwykłej korekty?
 
-Korekta to spokojniejszy spadek, przy którym większość posiadaczy czeka. Przy kapitulacji wiele osób naraz sprzedaje ze stratą, często w panice albo z przymusu. W naszych danych takim tygodniom towarzyszył spadek o co najmniej 25% w 7 dni i indeks strachu na poziomie 6–19.
+[Korekta](/artykuly/korekta-czy-bessa-roznice/) to spokojniejszy spadek, przy którym większość posiadaczy czeka. Przy kapitulacji wiele osób naraz sprzedaje ze stratą, często w panice albo z przymusu. W naszych danych takim tygodniom towarzyszył spadek o co najmniej 25% w 7 dni i indeks strachu na poziomie 6–19.
 
 ### Ile razy od 2018 roku Bitcoin spadł o ponad 25% w tydzień?
 
