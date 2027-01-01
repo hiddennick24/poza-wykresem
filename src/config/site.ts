@@ -10,7 +10,7 @@ export const SITE_SLOGAN = 'Rynek to ludzie. Nie tylko liczby.';
 export const SITE_SLOGAN_ALT = 'Myśl samodzielnie. Patrz poza wykres.';
 export const SITE_TAGLINE = 'magazyn o psychologii rynku';
 export const SITE_DESCRIPTION =
-  'Niezależny magazyn analityczny o psychologii rynku, mechanizmach finansowych, zachowaniach inwestorów i gospodarce.';
+  'Psychologia rynku, bitcoin, gospodarka i decyzje inwestycyjne. Niezależny magazyn o tym, dlaczego rynek robi to, co robi.';
 export const SITE_MISSION = 'Zrozumieć rynek, zanim spróbujesz go przewidzieć.';
 
 // --- Działy (kategorie) -----------------------------------------------------

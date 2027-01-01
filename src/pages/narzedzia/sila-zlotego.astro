@@ -1,4 +1,5 @@
 ---
+import { js } from '../../lib/js';
 // Narzędzie: Siła złotego — ile dolarów, euro i Bitcoina za Twoją kwotę dziś i dawniej (NBP + blockchain.com).
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { breadcrumbs } from '../../lib/seo';
@@ -47,6 +48,6 @@ const eurDzis = rynek.eur[rynek.eur.length - 1][1];
       <p>Bo to najszybszy sposób, żeby zobaczyć, jak bardzo skacze jego cena. Ta sama pensja potrafi raz kupić kilka razy więcej, a raz kilka razy mniej Bitcoina w ciągu roku. Jeśli patrzysz na ten wykres i czujesz, że „trzeba było kupić wtedy”, zajrzyj do naszego tekstu o <a href="/artykuly/fomo-mechanizm/">FOMO</a>.</p>
     </div>
   </section>
-  <script is:inline src="/js/wykres.js" defer></script>
-  <script is:inline src="/js/narzedzie-sila.js" defer></script>
+  <script is:inline src={js('wykres.js')} defer></script>
+  <script is:inline src={js('narzedzie-sila.js')} defer></script>
 </BaseLayout>

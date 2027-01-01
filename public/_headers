@@ -13,6 +13,14 @@
 /favicon.svg
   Cache-Control: public, max-age=86400, s-maxage=604800
 
+# Okładki artykułów — tydzień w przeglądarce (raz opublikowane prawie się nie zmieniają).
+/okladki/*
+  Cache-Control: public, max-age=604800
+
+# Skrypty — adres ma odcisk treści (?v=..., patrz src/lib/js.ts), więc można je trzymać rok.
+/js/*
+  Cache-Control: public, max-age=31536000
+
 # Bezpieczeństwo — dla wszystkich stron.
 # CSP: strona może ładować skrypty, style, czcionki i obrazki tylko z własnego serwera.
 # Jeśli kiedyś dodasz zewnętrzną usługę (np. analitykę, newsletter), trzeba ją tu dopisać.
@@ -21,6 +29,6 @@
   X-Content-Type-Options: nosniff
   X-Frame-Options: DENY
   Referrer-Policy: strict-origin-when-cross-origin
-  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
   Strict-Transport-Security: max-age=31536000
   Cross-Origin-Opener-Policy: same-origin

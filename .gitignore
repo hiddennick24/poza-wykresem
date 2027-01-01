@@ -6,3 +6,5 @@ dist/
 .env.*
 !.env.example
 .DS_Store
+# Lżejsze wersje okładek powstają same przy budowaniu strony (skrypty/okladki-webp.mjs)
+public/okladki/*.webp
