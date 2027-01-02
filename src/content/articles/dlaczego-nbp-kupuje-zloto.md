@@ -95,7 +95,7 @@ Różnica polega na celu. Inwestor w tłumie kupuje, bo liczy na dalszy wzrost c
 
 ## Co z tego wynika dla ciebie
 
-Złoto NBP nie trafi do twojego portfela i nie obniży twojej raty kredytu. Działa pośrednio. Duże rezerwy zmniejszają ryzyko gwałtownego załamania złotego w panice, a to chroni ceny importu i oszczędności w złotych. Jak zmieniała się siła twojej pensji w dolarach i euro, sprawdzisz w naszym narzędziu [Siła złotego](/narzedzia/sila-zlotego/).
+Złoto NBP nie trafi do twojego portfela i nie obniży twojej raty kredytu. Działa pośrednio. Duże rezerwy zmniejszają ryzyko gwałtownego załamania złotego w panice, a to chroni ceny importu i [oszczędności w złotych](/artykuly/w-jakiej-walucie-trzymac-oszczednosci/). Jak zmieniała się siła twojej pensji w dolarach i euro, sprawdzisz w naszym narzędziu [Siła złotego](/narzedzia/sila-zlotego/).
 
 Kilka pytań, które warto sobie zadać, gdy czytasz kolejny nagłówek o złocie NBP:
 

@@ -56,3 +56,4 @@ Tylko zdjęcia z domeny publicznej lub CC0, przerobione skryptem skrypty/okladka
 | jak-rozpoznac-banke-spekulacyjna.jpg | Wikimedia Commons: „Flora's Wagon of Fools (Flora's Mallewagen) tulipomania, Hendrik Gerritsz Pot c1637.jpg” | domena publiczna |
 | czy-mozna-stracic-na-obligacjach.jpg | Wikimedia Commons: „Hendrick Avercamp - The Pleasures of Winter.jpg” | domena publiczna |
 | korekta-czy-bessa-roznice.jpg | Wikimedia Commons: „TheKnightAtTheCrossroads.jpg” | domena publiczna |
+| w-jakiej-walucie-trzymac-oszczednosci.jpg | Wikimedia Commons: „C. F. Sørensen, Gathering storm off the coast at Vinga lighthouse at Gothenburg, 1860..jpg” | domena publiczna |
